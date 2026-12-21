@@ -1,0 +1,8 @@
+test_progress_and_judge (test_part22.Part22.test_progress_and_judge) ... ok
+test_elite (test_part6.Part6Tests.test_elite) ... ok
+test_curriculum (test_part18.Part18.test_curriculum) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 14.680s
+
+OK

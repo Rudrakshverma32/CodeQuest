@@ -1,0 +1,3575 @@
+[
+  {
+    "id": "ruby-mastery-guide",
+    "title": "Ruby · Lending desk",
+    "sections": [
+      [
+        "First run",
+        "Begin with Variables and puts. Predict the result on paper. Open the coding lab and replace the echo in each new starter. Keep the line that reads x. The grader runs Ruby with external gems disabled."
+      ],
+      [
+        "Follow a block",
+        "For [2, 3, 4], select(&:even?) keeps 2 and 4. A following map that squares each value produces [4, 16]. Their sum is 20. Try mapping before selecting and explain when the result can change."
+      ],
+      [
+        "Watch for shared state",
+        "Assigning one array to another variable keeps both names pointing at the same object. For independent groups, give each missing key its own array through a hash default block."
+      ],
+      [
+        "Lending rules",
+        "Two copies are available. +A requests one for reader A. -A returns it. Queue new readers when both copies are out. A duplicate request or a return from someone without a copy is rejected. Every malformed field is invalid."
+      ],
+      [
+        "Worked trace",
+        "+A,+B,+C,-A,+D,-C leaves B and D borrowing. C was promoted when A returned a copy. D was promoted when C returned one. The output is BD - 2 0 0. The dash denotes an empty list."
+      ],
+      [
+        "Check the invariants",
+        "Active borrowers never exceed two. No reader appears twice or in both lists. If anyone waits, both copies must be out. Use local-ruby-lab to run the reference tests and add a cancellation rule in your own copy."
+      ]
+    ],
+    "link": "ruby-studio"
+  },
+  {
+    "id": "ruby-challenges",
+    "title": "Ruby · 24 challenges",
+    "sections": [
+      [
+        "Basics",
+        "1. Format a three-digit book code.  2. Convert minutes into hours and minutes.  3. Sum odd positions using step.  4. Distinguish zero from nil."
+      ],
+      [
+        "Text",
+        "5. Count accented characters and bytes.  6. Normalize a shelf label.  7. Keep trailing fields.  8. Validate uppercase IDs."
+      ],
+      [
+        "Collections",
+        "9. Report the most frequent reader.  10. Keep first-seen IDs in order.  11. Find the earliest duplicate.  12. Group names by initial."
+      ],
+      [
+        "Objects",
+        "13. Track available copies with a reader method.  14. Add a fee policy module.  15. Override a base policy with super.  16. Freeze a report snapshot."
+      ],
+      [
+        "Blocks",
+        "17. Yield adjacent pairs.  18. Build a counter closure.  19. Take five items from a lazy sequence.  20. Use reduce to calculate a running balance."
+      ],
+      [
+        "Library",
+        "21. Record the first rejected event.  22. Calculate maximum queue depth.  23. Export an audit as JSON.  24. Replay independent batches and compare results."
+      ]
+    ],
+    "link": "ruby-studio"
+  },
+  {
+    "id": "ruby-projects",
+    "title": "Ruby · Project assessments",
+    "sections": [
+      [
+        "Checkpoint 1 · Reader IDs",
+        "Accept exactly one uppercase ASCII letter. Test A, Z, aa, 0 and an empty field."
+      ],
+      [
+        "Checkpoint 2 · Waiting list",
+        "Append distinct IDs. Report duplicate requests without reordering the list. Include a request by the first reader."
+      ],
+      [
+        "Checkpoint 3 · Event parser",
+        "Split comma-separated commands and preserve trailing empty fields. Explain how malformed events differ from rejected events."
+      ],
+      [
+        "Final 1 · Lending desk",
+        "Complete the two-copy audit. Test a return from a waiting reader and two consecutive promotions. Explain each output field."
+      ],
+      [
+        "Final 2 · Cancellations",
+        "In a local copy allow !A to cancel a waiting request. Reject cancellation of an active borrower. Confirm that the remaining readers still advance in order."
+      ],
+      [
+        "Self-assessment",
+        "Award four points for results, two for boundary tests, two for explaining the queue invariants and two for readable methods. Resolve every failing case."
+      ]
+    ],
+    "link": "ruby-studio"
+  },
+  {
+    "id": "lua-mastery-guide",
+    "title": "Lua · Solar rover",
+    "sections": [
+      [
+        "Start here",
+        "Open Local variables. Run the example, predict the second output, then replace print(x) in the coding lab. Use Lua 5.4 and keep the input line."
+      ],
+      [
+        "Walk the track",
+        "Start on square 2 of 0 through 4 with 6 units of energy. Each R or L costs one unit and moves one square right or left. If energy is zero or the destination is outside the track, count a block and change nothing else."
+      ],
+      [
+        "Charge and validate",
+        "C restores two units up to six, even from zero. Any other ASCII character apart from L and R is invalid. Commands are case sensitive. Enter a single token without spaces."
+      ],
+      [
+        "Worked route",
+        "RRRCL? moves to 3 then 4. The third R is blocked, leaving 4 energy. C fills the battery and L moves to 3 with 5 energy. The question mark is invalid. Report position, energy, blocks and invalid commands as 3 5 1 1."
+      ],
+      [
+        "Test the rules",
+        "Try LRLRLRR and then append CL. The seventh move fails at zero energy. Recharging enables the final left move. Verify that every step stays within both bounds. See local-lua-lab for an independent project."
+      ]
+    ],
+    "link": "lua-studio"
+  },
+  {
+    "id": "lua-challenges",
+    "title": "Lua · 24 challenges",
+    "sections": [
+      [
+        "Basics",
+        "1. Swap two temperatures.  2. Split seconds into minutes and seconds.  3. Convert zero to a boolean explicitly.  4. Classify a signed altitude."
+      ],
+      [
+        "Sequences",
+        "5. Rotate three coordinates.  6. Remove a middle waypoint.  7. Reverse a dense route.  8. Find the first repeated stop."
+      ],
+      [
+        "Text",
+        "9. Validate R plus three digits.  10. Count code points in a name.  11. Compress repeated spaces.  12. Parse a signed coordinate pair."
+      ],
+      [
+        "Functions",
+        "13. Return a range and its size.  14. Build two independent counters.  15. Apply a callback three times.  16. Cache route lengths."
+      ],
+      [
+        "Objects",
+        "17. Create a fresh rover per call.  18. Add a reset method.  19. Use a default speed through __index.  20. Protect a failed charge check with pcall."
+      ],
+      [
+        "Missions",
+        "21. Yield one command at a time.  22. Log the first blocked index.  23. Count visits to each square.  24. Compare two routes by final energy."
+      ]
+    ],
+    "link": "lua-studio"
+  },
+  {
+    "id": "lua-projects",
+    "title": "Lua · Project assessments",
+    "sections": [
+      [
+        "Checkpoint 1 · Scanner",
+        "Return the first invalid index or zero. Test L, R? and r."
+      ],
+      [
+        "Checkpoint 2 · Motor",
+        "Reject moves beyond either edge. Prove LLLR ends on square 1 from square 2."
+      ],
+      [
+        "Checkpoint 3 · Battery",
+        "Implement a charging method. Verify starting levels 0, 5 and 6 all stay within limits."
+      ],
+      [
+        "Final 1 · Solar rover",
+        "Implement the four-field report. Compare the sample with the simulator and explain what happens when a move at an edge also has zero energy."
+      ],
+      [
+        "Final 2 · Flight recorder",
+        "Extend the local module to record every position, including the initial square. Verify a route of n commands produces n+1 positions and replay a failed move."
+      ],
+      [
+        "Self-assessment",
+        "Award four points for correct results, two for edge cases, two for explaining the bounds and two for readable functions."
+      ]
+    ],
+    "link": "lua-studio"
+  },
+  {
+    "id": "dart-mastery-guide",
+    "title": "Dart · Ticket kiosk",
+    "sections": [
+      [
+        "First run",
+        "Start with Variables and output. Trace the sample, predict the second output, then replace print(x) in the lab. Keep the input line. Each submission runs as one Dart command-line file."
+      ],
+      [
+        "Kiosk rules",
+        "Start with three tickets and zero credit. Each 1 or 5 deposits that many credits. Reject a deposit in full if it would exceed ten. T buys one ticket for three credits. A failed purchase counts as one rejection and preserves the balance."
+      ],
+      [
+        "Refunds and mistakes",
+        "R returns the entire balance, even zero. Any other character is invalid. Commands are case sensitive. Use a printable ASCII token without spaces. Read the five report numbers as sales, credit, total refunds, rejected operations and invalid characters."
+      ],
+      [
+        "Worked example",
+        "In 55TTR? the deposits bring credit to ten. The two purchases leave four. R returns four and the question mark counts as invalid. The report is 2 0 4 0 1. Try 515T next. Can you explain why the second five is rejected?"
+      ],
+      [
+        "Accounting check",
+        "Accepted deposits must equal three times sales plus refunds plus current credit. Test this after each operation, including rejected deposits. The standalone lab includes a test for this rule."
+      ]
+    ],
+    "link": "dart-studio"
+  },
+  {
+    "id": "dart-challenges",
+    "title": "Dart · 24 challenges",
+    "sections": [
+      [
+        "Basics",
+        "1. Print a padded ticket number.  2. Calculate a five-ride discount.  3. Wrap a time into 24 hours.  4. Separate zero from missing input."
+      ],
+      [
+        "Collections",
+        "5. Sort daily sales.  6. Find unique stops.  7. Count each command.  8. Copy and reverse a fare list."
+      ],
+      [
+        "Parsing",
+        "9. Validate two-letter routes.  10. Parse an optional price.  11. Count Unicode code points.  12. Read a JSON fare object."
+      ],
+      [
+        "Modeling",
+        "13. Create a ticket record.  14. Model stock with an enum.  15. Define an interface for pricing.  16. Build a factory that rejects negatives."
+      ],
+      [
+        "Async",
+        "17. Await a quote.  18. Combine two future prices.  19. Yield one transaction at a time.  20. Sum a finite stream of deposits."
+      ],
+      [
+        "Audit",
+        "21. Record the first failed sale.  22. Count accepted deposits.  23. Track the largest refund.  24. Find the first sold-out command."
+      ]
+    ],
+    "link": "dart-studio"
+  },
+  {
+    "id": "dart-projects",
+    "title": "Dart · Project assessments",
+    "sections": [
+      [
+        "Checkpoint 1 · Wallet",
+        "Accept 1 and 5 with a limit of ten. Verify that 515 leaves six and rejects one deposit."
+      ],
+      [
+        "Checkpoint 2 · Stock",
+        "Implement purchases with a stock of three. Check credit 2, 3 and 12. The last case must stop after three sales."
+      ],
+      [
+        "Checkpoint 3 · Refunds",
+        "Clear the balance on R. Verify 5R1RR refunds six altogether."
+      ],
+      [
+        "Final 1 · Kiosk",
+        "Implement the five-field report. Compare 55TTT5T with the simulator and explain why sufficient money cannot guarantee a ticket."
+      ],
+      [
+        "Final 2 · Receipts",
+        "Extend the standalone project with one immutable receipt per command. Preserve the original report and reconstruct every balance from the receipts."
+      ],
+      [
+        "Self-assessment",
+        "Give four points for correct reports and two each for boundary tests, explaining the accounting rule and readable functions."
+      ]
+    ],
+    "link": "dart-studio"
+  },
+  {
+    "id": "r-mastery-guide",
+    "title": "R · Sensor audit",
+    "sections": [
+      [
+        "First run",
+        "Open Vectors and assignment. Trace c(3,8,2) by numbering its entries from one. Keep the input line in the lab and use cat for plain output. The isolated grader loads base R only."
+      ],
+      [
+        "Reading rules",
+        "Split the batch at every comma. NA means missing. Accept one to three ASCII digits valued from 0 through 100. All other fields are invalid, including empty fields and signed numbers. Use a single token without spaces."
+      ],
+      [
+        "Worked example",
+        "For 80,NA,5,101,,99 the valid values are 80, 5 and 99. The missing entry is NA. Both 101 and the empty field are invalid. The three readings sum to 184. Two reach the alert threshold of 80. The report is 3 1 2 184 2."
+      ],
+      [
+        "Preserve blank fields",
+        "Base R strsplit drops a final empty field. Append ,END before splitting and remove just the final marker afterward. Verify that 100, has two fields."
+      ],
+      [
+        "Check your report",
+        "Read the five fields as valid, missing, invalid, total and alerts. The first three counts must sum to the number of fields. Alerts cannot exceed valid readings. The local project also produces an independent audit table."
+      ]
+    ],
+    "link": "r-studio"
+  },
+  {
+    "id": "r-challenges",
+    "title": "R · 24 challenges",
+    "sections": [
+      [
+        "Vectors",
+        "1. Reverse a vector.  2. Rotate the first value to the end.  3. Replace negative readings with zero.  4. Compare scalar and vector multiplication."
+      ],
+      [
+        "Quality",
+        "5. Count consecutive missing readings.  6. Distinguish a zero from NA.  7. Find the first invalid index.  8. Compare totals before and after replacement."
+      ],
+      [
+        "Matrices",
+        "9. Compute column sums.  10. Transpose a rectangular matrix.  11. Check the main diagonal.  12. Compare sums by row and column."
+      ],
+      [
+        "Tables",
+        "13. Rank tied observations by ID.  14. Calculate totals by station.  15. Keep unused factor levels.  16. Detect duplicate keys before matching."
+      ],
+      [
+        "Statistics",
+        "17. Calculate an even-sample median.  18. Compute a weighted mean with zero weights.  19. Compare range and variance.  20. Explain the effect of an outlier."
+      ],
+      [
+        "Audits",
+        "21. Validate three-digit codes.  22. Preserve trailing empty fields.  23. Compare two alert thresholds.  24. Track consecutive valid alerts."
+      ]
+    ],
+    "link": "r-studio"
+  },
+  {
+    "id": "r-projects",
+    "title": "R · Project assessments",
+    "sections": [
+      [
+        "Checkpoint 1 · Parser",
+        "Preserve empty fields in ,1,,2, and verify all five positions."
+      ],
+      [
+        "Checkpoint 2 · Validator",
+        "Classify NA, 007, -1, 100 and 101. Explain the difference between a missing observation and an invalid one."
+      ],
+      [
+        "Checkpoint 3 · Alerts",
+        "Count readings at least 80 in 79,80,81,NA. Confirm the missing value changes neither sum nor alert count."
+      ],
+      [
+        "Final 1 · Sensor audit",
+        "Implement the five-field report and compare it with the simulator. Check batches containing only missing or invalid fields."
+      ],
+      [
+        "Final 2 · Station report",
+        "Extend the local project with station IDs. Produce a report per station and confirm that adding the station reports reproduces the full report."
+      ],
+      [
+        "Self-assessment",
+        "Give four points for correct reports and two each for boundary tests, explaining the count checks and readable functions."
+      ]
+    ],
+    "link": "r-studio"
+  },
+  {
+    "id": "ds-mastery-guide",
+    "title": "Data Science · Returns audit",
+    "sections": [
+      [
+        "Start with the question",
+        "What fraction of accepted orders was returned, and how much revenue remains? Measure orders and money separately. An expensive return can account for a small fraction of orders and most of the revenue."
+      ],
+      [
+        "Input contract",
+        "Enter comma-separated records without spaces. Each must contain one uppercase ASCII letter, one to three ASCII digits and a final K for kept or R for returned. Separate fields with colons. All amounts use whole currency units."
+      ],
+      [
+        "Keep the first valid order",
+        "Invalid rows never reserve an ID. For each ID keep the first valid row and count later valid occurrences as duplicates, even when the amounts differ. A zero-value return still counts as a return."
+      ],
+      [
+        "Trace the example",
+        "A:50:K,B:20:R,A:9:R,bad accepts A and B. The second A is a duplicate and bad is invalid. Of two accepted orders, one was returned. The order return rate is 50%. The refund share is 20 out of 70, about 28.6%."
+      ],
+      [
+        "Reconcile the totals",
+        "Report accepted orders, returns, gross, refunds, net, duplicates and invalid rows in that order. The sample gives 2 1 70 20 50 1 1. Net plus refunds must equal gross. Accepted plus duplicate plus invalid must equal the input row count. A batch without accepted orders has no defined order return rate."
+      ]
+    ],
+    "link": "ds-studio"
+  },
+  {
+    "id": "ds-challenges",
+    "title": "Data Science · 24 challenges",
+    "sections": [
+      [
+        "Questions",
+        "1. Define the unit of analysis for an order file.  2. Compare customer and order counts.  3. Calculate a pooled rate.  4. Distinguish missing from zero."
+      ],
+      [
+        "Prepare",
+        "5. Validate an ID with a full match.  6. Count malformed rows.  7. Keep the latest timestamp per customer.  8. Test a join for duplicate keys."
+      ],
+      [
+        "Explore",
+        "9. Calculate the median by category.  10. Find the most variable week.  11. Flag extreme values using quartiles.  12. Explain one potential source of bias."
+      ],
+      [
+        "Visualize",
+        "13. Choose histogram edges for prices.  14. Label a count axis from zero.  15. Show weekly sales in time order.  16. Compare refund share with return rate."
+      ],
+      [
+        "Evaluate",
+        "17. Simulate a two-observation bootstrap.  18. Compute percentage-point lift.  19. Check for overlapping customer IDs.  20. Explain why correlation alone cannot establish causation."
+      ],
+      [
+        "Audit",
+        "21. Reconcile gross and net.  22. Report rejected order positions.  23. Break ties using IDs.  24. Calculate the effect of keeping the last valid row."
+      ]
+    ],
+    "link": "ds-studio"
+  },
+  {
+    "id": "ds-projects",
+    "title": "Data Science · Project assessments",
+    "sections": [
+      [
+        "Checkpoint 1 · Order validator",
+        "Classify A:007:K, A:7:Z, a:7:R and A:0:R. Explain why leading zeros are accepted."
+      ],
+      [
+        "Checkpoint 2 · Identity",
+        "Try X:?:K,X:2:R,X:8:K. Verify the invalid record does not block the first valid one."
+      ],
+      [
+        "Checkpoint 3 · Accounting",
+        "Compare one return worth 90 with nine kept orders worth 1 each. Explain the difference between the order rate and the refund share."
+      ],
+      [
+        "Final 1 · THREADLY audit",
+        "Implement the seven-field report. Include all-invalid, duplicate and zero-revenue batches. Check both reconciliation rules."
+      ],
+      [
+        "Final 2 · Decision memo",
+        "Use the local CSV and audit log. Compare the first and last valid policies, quantify the net revenue change and explain which source information would justify each policy."
+      ],
+      [
+        "Self-assessment",
+        "Give four points for correct reports and two each for edge cases, readable code and explaining the denominator and duplicate policy."
+      ]
+    ],
+    "link": "ds-studio"
+  },
+  {
+    "id": "ml-mastery-guide",
+    "title": "Machine Learning · Review policy",
+    "sections": [
+      [
+        "What gets learned",
+        "A classifier produces a score. A decision rule converts it into a review flag. Fit a model on training rows, compare cutoffs on validation rows and reserve test labels for the final report. In this simulator the scores are supplied. The local lab trains a model from synthetic features."
+      ],
+      [
+        "Batch format",
+        "Enter validation rows, a slash and test rows. Each row is an integer score from 0 through 100 followed by a colon and a binary outcome. Use commas between rows. Outcome 1 marks an actual return. An empty row or malformed field invalidates the batch."
+      ],
+      [
+        "Choose a cutoff",
+        "Flag scores at or above the cutoff. A false positive costs one unit and a false negative costs three. Correct predictions have zero cost. Minimize validation cost over 40 and 70. Choose 70 on a tie to limit the review queue."
+      ],
+      [
+        "Worked decision",
+        "For 50:1,60:0 the cutoff 40 catches the return and makes one false alarm. Cutoff 70 misses the return at cost three. Freeze 40. In the sample test batch the scores 80, 45, 20 and 10 produce one true positive, one false positive, one false negative and one true negative. Test cost is four."
+      ],
+      [
+        "Read the report",
+        "The seven fields are cutoff, validation cost, test TP, FP, TN, FN and test cost. The sample gives 40 1 1 1 1 1 4. Change a test outcome and confirm the first two fields remain fixed. These small batches illustrate mechanics and cannot establish deployment performance."
+      ]
+    ],
+    "link": "ml-studio"
+  },
+  {
+    "id": "ml-challenges",
+    "title": "Machine Learning · 24 challenges",
+    "sections": [
+      [
+        "Framing",
+        "1. Identify one feature unavailable at prediction time.  2. Count distinct customer groups.  3. Measure positive prevalence.  4. Compare with a majority rule."
+      ],
+      [
+        "Transforms",
+        "5. Fit a median on training rows.  6. Encode an unseen size.  7. Scale a constant feature safely.  8. Identify a leaking transformation."
+      ],
+      [
+        "Regression",
+        "9. Fit a mean baseline.  10. Compare MAE and RMSE after an outlier.  11. Trace a gradient update.  12. Measure shrinkage under two penalties."
+      ],
+      [
+        "Classification",
+        "13. Trace nearest-neighbor votes.  14. Calculate node impurity.  15. Score a tied ranking pair.  16. Compute balanced accuracy."
+      ],
+      [
+        "Validation",
+        "17. Create unequal fold sizes.  18. Add a gap to a time split.  19. Select a checkpoint without test labels.  20. Fit a scaler inside each fold."
+      ],
+      [
+        "Monitoring",
+        "21. Measure a mean shift.  22. Report the number of positive cases by group.  23. Audit a reliability band.  24. Compare queue sizes at two thresholds."
+      ]
+    ],
+    "link": "ml-studio"
+  },
+  {
+    "id": "ml-projects",
+    "title": "Machine Learning · Project assessments",
+    "sections": [
+      [
+        "Checkpoint 1 · Confusion table",
+        "At cutoff 40 classify 40:1,39:0,70:0,10:1. Confirm each cell is one."
+      ],
+      [
+        "Checkpoint 2 · Error costs",
+        "Compare 40 and 70 on 55:1,60:0. Repeat with a miss cost of one. Explain the tie rule."
+      ],
+      [
+        "Checkpoint 3 · Leakage check",
+        "Use the same validation batch with two opposite test outcomes. Explain which outputs may change."
+      ],
+      [
+        "Final 1 · Review policy",
+        "Implement the seven-field report. Verify exact thresholds, malformed input, absent classes and a tied validation cost."
+      ],
+      [
+        "Final 2 · Model evaluation",
+        "Run the local lab. Compare the model with a constant negative baseline and describe why synthetic scores do not establish real return risk. Design a future test using later orders."
+      ],
+      [
+        "Self-assessment",
+        "Give four points for correct reports and two each for boundary coverage, separation of data splits and clear interpretation."
+      ]
+    ],
+    "link": "ml-studio"
+  },
+  {
+    "id": "dl-mastery-guide",
+    "title": "Deep Learning · Training step",
+    "sections": [
+      [
+        "One example, two layers",
+        "Enter six integers from −10 to 10 in order a, y, w, b, v, c. The feature is a and the target is y. The first layer uses weight w and bias b. The output layer uses weight v and bias c."
+      ],
+      [
+        "Forward pass",
+        "Compute z = w × a + b, then h = max(0, z) and prediction p = v × h + c. For 2,1,1,0,2,0 the hidden value is 2 and the prediction is 4. The loss is half the squared error, or 4.5."
+      ],
+      [
+        "Backward pass",
+        "Set g = p − y. The output gradients are dv = g × h and dc = g. If z is positive, set d = g × v. Otherwise set d to zero, including at the kink. Then dw = d × a and db = d. Use the old value of v."
+      ],
+      [
+        "Update together",
+        "Subtract 0.1 times each gradient from its parameter. The example changes w, b, v, c to −0.2, −0.6, 1.4, −0.3. Recompute both layers. The hidden unit switches off so the new prediction is −0.30 and loss is 0.845."
+      ],
+      [
+        "Read the report",
+        "Print p, dw, db, dv, dc and the new prediction in that order. Only the last field has two decimals. Try 3,0,1,0,−2,0 using an ASCII minus sign. Then try 2,0,2,0,2,0. A lower loss is not guaranteed for arbitrary steps."
+      ]
+    ],
+    "link": "dl-studio"
+  },
+  {
+    "id": "dl-challenges",
+    "title": "Deep Learning · 24 challenges",
+    "sections": [
+      [
+        "Neurons",
+        "1. Trace a negative weight.  2. Count all dense biases.  3. Compare two class boundaries.  4. Find an inactive unit."
+      ],
+      [
+        "Shapes",
+        "5. Flatten a batch of RGB images.  6. Check a dense matrix product.  7. Count trainable convolution weights.  8. Compute attention head width."
+      ],
+      [
+        "Losses",
+        "9. Compare two residual distributions.  10. Shift logits by a constant.  11. Trace a confidently wrong prediction.  12. Compare mean and sum reduction."
+      ],
+      [
+        "Gradients",
+        "13. Derive the derivative of a square.  14. Check a weight numerically.  15. Test the zero ReLU convention.  16. Combine two residual paths."
+      ],
+      [
+        "Training",
+        "17. Clip a gradient by norm.  18. Track a momentum buffer.  19. Apply one fixed dropout mask.  20. Choose an early checkpoint."
+      ],
+      [
+        "Architecture",
+        "21. Build a horizontal edge filter.  22. Pool a negative activation map.  23. Mask padded elements.  24. Trace one causal attention row."
+      ]
+    ],
+    "link": "dl-studio"
+  },
+  {
+    "id": "dl-projects",
+    "title": "Deep Learning · Project assessments",
+    "sections": [
+      [
+        "Checkpoint 1 · Shapes",
+        "For 16 grayscale 5 by 5 images and a dense hidden layer of eight units, give the flattened shape and count hidden parameters. Verify the answers against the local model."
+      ],
+      [
+        "Checkpoint 2 · Gate",
+        "Compare 1,2,1,-1,2,1 with 1,2,1,0,2,1. Explain how the gate and error change."
+      ],
+      [
+        "Checkpoint 3 · Gradients",
+        "Check all four gradients on 1,0,1,0,1,0 by changing one parameter at a time. Explain why a centered difference at zero needs special treatment."
+      ],
+      [
+        "Final 1 · Training step",
+        "Implement the six-field report. Verify a zero error, a blocked unit, a gate change and an invalid input. Explain any increase in loss."
+      ],
+      [
+        "Final 2 · Image classifier",
+        "Train the two-layer NumPy classifier on synthetic bars. Compare validation results for four and eight hidden units. Select one model before looking at test accuracy. Record one limitation of the image generator."
+      ],
+      [
+        "Self-assessment",
+        "Give four points for correct results and two each for gradient checks, edge cases and a clear interpretation of held-out performance."
+      ]
+    ],
+    "link": "dl-studio"
+  },
+  {
+    "id": "ai-mastery-guide",
+    "title": "Applied AI · Support assistant",
+    "sections": [
+      [
+        "What the assistant can do",
+        "Route a question to an approved support article or send it for review. The demonstration uses a fixed word-overlap rule. It cannot inspect an actual order, issue refunds or invent a store policy."
+      ],
+      [
+        "Approved articles",
+        "A · CHECK_SIZE uses size, chart and fit. B · READ_POLICY uses return, refund and policy. C · TRACK_ORDER uses track, order and delivery. Only these action and source pairs are permitted."
+      ],
+      [
+        "Trace a query",
+        "Lowercase the text and extract distinct runs of letters a through z. For “Where is the SIZE chart?” the terms size and chart match A. Nothing matches B or C. The unique best score is two, so the result is CHECK_SIZE A 2."
+      ],
+      [
+        "Know when to stop",
+        "Require a unique highest score of at least two. Try “size size size” and “size chart return policy”. Repetition cannot create new evidence. A tie goes to REVIEW."
+      ],
+      [
+        "Limits of overlap",
+        "Try “do not track my order”. The system still selects C because it cannot understand negation. The example demonstrates why the action is only a suggestion. The separate local lab compares this method with a weighted retriever and includes challenge cases."
+      ]
+    ],
+    "link": "ai-studio"
+  },
+  {
+    "id": "ai-challenges",
+    "title": "Applied AI · 24 challenges",
+    "sections": [
+      [
+        "Language",
+        "1. Normalize repeated spaces.  2. Compare words with bigrams.  3. Measure vocabulary coverage.  4. Build a count vector."
+      ],
+      [
+        "Retrieval",
+        "5. Compute smoothed IDF.  6. Rank three cosine scores.  7. Design an overlap policy.  8. Compare two evidence budgets."
+      ],
+      [
+        "Perception",
+        "9. Compare RGB and BGR input.  10. Trace an image filter.  11. Draw two overlapping boxes.  12. Count complete audio frames."
+      ],
+      [
+        "Outputs",
+        "13. Compute stable softmax.  14. Vary temperature on the same logits.  15. Reject an unexpected JSON field.  16. Reserve response space."
+      ],
+      [
+        "Quality",
+        "17. Measure recall at three.  18. Compare reciprocal ranks.  19. Compute coverage on ambiguous queries.  20. Count supported claims."
+      ],
+      [
+        "Operations",
+        "21. Choose an allowed read-only tool.  22. Check access before ranking.  23. Remove free text from a log.  24. Test a latency requirement."
+      ]
+    ],
+    "link": "ai-studio"
+  },
+  {
+    "id": "ai-projects",
+    "title": "Applied AI · Project assessments",
+    "sections": [
+      [
+        "Checkpoint 1 · Text",
+        "Verify that SIZE, size and Size produce one term. Predict the terms in tracking-number and 24h."
+      ],
+      [
+        "Checkpoint 2 · Evidence",
+        "Score size chart fit refund policy. Explain why A wins and why removing fit makes the result ambiguous."
+      ],
+      [
+        "Checkpoint 3 · Responses",
+        "Reject unknown action IDs. Verify the action matches its source before display. Distinguish a proposed route from an executed operation."
+      ],
+      [
+        "Final 1 · THREADLY support assistant",
+        "Implement the four outputs. Evaluate correct routes, wrong routes and review requests on a fixed set of questions. Include negation, punctuation and mixed intent."
+      ],
+      [
+        "Final 2 · Retrieval comparison",
+        "Run the local lab. Compare coverage and selective accuracy of two retrievers. Identify a wrong route, propose one change and evaluate it on fresh questions without changing the original examples."
+      ],
+      [
+        "Self-assessment",
+        "Give four points for routing correctness and two each for clear evidence, test coverage and explaining failure cases."
+      ]
+    ],
+    "link": "ai-studio"
+  },
+  {
+    "id": "php-mastery-guide",
+    "title": "PHP · THREADLY returns",
+    "sections": [
+      [
+        "First run",
+        "Begin with Variables and arithmetic. Trace the examples, then use the coding lab. Most new starters already read $x. Keep the opening PHP tag and replace the echo. The grader uses PHP CLI with extensions from php.ini disabled."
+      ],
+      [
+        "Zero is a value",
+        "The string \"0\" is false in a boolean condition. Use === false when checking strpos, because zero is also the position of the first character. For named keys use array_key_exists if a stored null is meaningful."
+      ],
+      [
+        "Form to receipt",
+        "Read the form field as a string, check its format and calculate the refund using your own server-side prices. Escape customer text when rendering it into HTML. Run the separate local-php-lab to see the form and its receipt."
+      ],
+      [
+        "Return rules",
+        "Each order contains two T shirts at 49900 paise each and one C cap at 29900. Separate rows with commas. Use T or C followed by a colon and one digit from 1 to 9. Empty fields are invalid. A valid request above the remaining quantity is rejected in full."
+      ],
+      [
+        "Worked audit",
+        "T:1,T:2,C:1,X:5 refunds one shirt and one cap. The second request exceeds the remaining shirt quantity. The last product code is invalid. The report is 79800 2 1 1."
+      ],
+      [
+        "Test the balance",
+        "Add the refund to the value of all remaining units. The sum should always be 129700 paise. Check that accepted, rejected and invalid row counts add up to the total number of fields."
+      ]
+    ],
+    "link": "php-studio"
+  },
+  {
+    "id": "php-challenges",
+    "title": "PHP · 24 challenges",
+    "sections": [
+      [
+        "Numbers",
+        "1. Pad a receipt number to four digits.  2. Convert paise to an exact price.  3. Split a quantity into cartons of six.  4. Check a return window with inclusive endpoints."
+      ],
+      [
+        "Strings",
+        "5. Keep zero as a valid quantity.  6. Locate an initial letter at offset zero.  7. Preserve trailing fields.  8. Normalize an ASCII product code."
+      ],
+      [
+        "Arrays",
+        "9. Count distinct colours.  10. Group products by size.  11. Filter unavailable items while preserving keys.  12. Calculate the cheapest available price."
+      ],
+      [
+        "Functions",
+        "13. Build a variadic total.  14. Create a closure counting requests.  15. Generate rows with yield.  16. Implement two fee strategies."
+      ],
+      [
+        "Web",
+        "17. Reject an array where a string is expected.  18. Display an ampersand in HTML text.  19. Encode a product query using RFC 3986.  20. Reject JSON with a quoted quantity."
+      ],
+      [
+        "Returns",
+        "21. List rejected row numbers.  22. Explain a partially filled order.  23. Compare two independent orders.  24. Render a receipt with a remaining-balance check."
+      ]
+    ],
+    "link": "php-studio"
+  },
+  {
+    "id": "php-projects",
+    "title": "PHP · Project assessments",
+    "sections": [
+      [
+        "Checkpoint 1 · Price label",
+        "Format 0, 7 and 105 paise with exactly two fractional digits. Keep all amounts as integers."
+      ],
+      [
+        "Checkpoint 2 · Catalogue",
+        "Store the price and quantity of three products. Distinguish an unknown code from a free product."
+      ],
+      [
+        "Checkpoint 3 · Request parser",
+        "Validate T:1, C:9, T:01 and an empty row. Print the code and quantity only for valid fields."
+      ],
+      [
+        "Final 1 · Returns audit",
+        "Finish the THREADLY exercise. Explain the difference between an oversized request and an invalid quantity. Test a rejected request followed by a smaller valid one."
+      ],
+      [
+        "Final 2 · Local receipt",
+        "Extend the local PHP form to list the original row numbers. Keep the report totals unchanged. Test the form with a literal less-than sign and a valid return."
+      ],
+      [
+        "Self-assessment",
+        "Award four points for output, two for edge cases, two for explaining validation and two for readable functions. Resolve failing tests before moving on."
+      ]
+    ],
+    "link": "php-studio"
+  },
+  {
+    "id": "kotlin-mastery-guide",
+    "title": "Kotlin · Transit lab",
+    "sections": [
+      [
+        "First program",
+        "Open val, var and functions. Predict the output before running the program. In new exercises the starter already reads x. Keep the input line and replace the echo. Use a top-level fun main() without a package declaration."
+      ],
+      [
+        "Think in states",
+        "When a rider has no active trip, store null. An entry changes that value to a zone. A rejected entry must leave the earlier zone intact. An exit can charge a fare only when an origin exists."
+      ],
+      [
+        "Validate first",
+        "Split the batch at commas. Each token must be exactly I or O followed by one digit from 1 to 5. Count empty fields and malformed codes as invalid. A second entry or an exit while idle is rejected."
+      ],
+      [
+        "Calculate the fare",
+        "A completed trip costs 10 plus 5 per zone of absolute distance. A same-zone trip costs 10. Leaving a trip open costs nothing until checkout. Report fare, completed trips, rejected commands, invalid commands and the open zone or zero."
+      ],
+      [
+        "Worked audit",
+        "I2,I5,O4,X,I1 starts at 2. The second entry is rejected, so the exit at 4 costs 20. X is invalid. The final entry opens a new trip at 1. The report is 20 1 1 1 1."
+      ],
+      [
+        "Check your work",
+        "The number of valid entries equals completed trips plus one when a trip remains open. Reverse the start and finish of a single trip to check fare symmetry. Try the eight batches and 25 zone pairs in local-kotlin-lab."
+      ]
+    ],
+    "link": "kotlin-studio"
+  },
+  {
+    "id": "kotlin-challenges",
+    "title": "Kotlin · 24 challenges",
+    "sections": [
+      [
+        "Basics",
+        "1. Convert seconds to minutes and seconds.  2. Print a zero-padded label.  3. Count multiples of four using step.  4. Classify a mark with when."
+      ],
+      [
+        "Nulls and text",
+        "5. Return a fallback for a missing index.  6. Drop malformed numeric tokens.  7. Count nonempty comma fields.  8. Compare UTF-8 byte counts."
+      ],
+      [
+        "Collections",
+        "9. Keep first-seen station names.  10. Group words by initial.  11. Find repeated zone IDs.  12. Keep a rolling history of five events."
+      ],
+      [
+        "Types",
+        "13. Add an extension for valid zones.  14. Copy a fare record with a discount.  15. Implement two fare policies through an interface.  16. Model trip state with a sealed class."
+      ],
+      [
+        "Pipelines",
+        "17. Sum valid fares with mapNotNull.  18. Take two matching values lazily.  19. Use fold to track the highest balance.  20. Build a route description with apply."
+      ],
+      [
+        "Transit",
+        "21. Return the first rejection index.  22. List every completed route.  23. Group fares by origin.  24. Compare the costs of a route and its reverse."
+      ]
+    ],
+    "link": "kotlin-studio"
+  },
+  {
+    "id": "kotlin-projects",
+    "title": "Kotlin · Project assessments",
+    "sections": [
+      [
+        "Checkpoint 1 · Zone parser",
+        "Recognize only one direction and one digit from 1 to 5. Test I0, O5, I01, a lowercase letter and an empty field."
+      ],
+      [
+        "Checkpoint 2 · History",
+        "Use a deque to keep the last three accepted trips. Explain how an empty history differs from a same-zone ride."
+      ],
+      [
+        "Checkpoint 3 · Fare policies",
+        "Implement standard and flat fares behind an interface. Check symmetry and all five possible distances."
+      ],
+      [
+        "Final 1 · Transit card",
+        "Solve Transit card audit and explain the five counters. Test a double entry followed by a valid exit and a dangling entry."
+      ],
+      [
+        "Final 2 · Fleet report",
+        "Give each card its own state. Process interleaved card events and compare the reports with independent runs. Sort output by card ID."
+      ],
+      [
+        "Mark your work",
+        "Award four points for correct outputs, two for boundary cases, two for explaining state changes and two for readable functions. Fix failed cases before advancing."
+      ]
+    ],
+    "link": "kotlin-studio"
+  },
+  {
+    "id": "csharp-mastery-guide",
+    "title": "C# · Garage lab",
+    "sections": [
+      [
+        "Start with Main",
+        "Start at C# program structure. Read the output question before opening each coding lab. For the new exercises the starter reads x. Replace the echo. The editor runs single-file C# 7.2 with Mono on supported Linux installations."
+      ],
+      [
+        "Check your mental model",
+        "Assign an integer array to a second variable and write through the second name. Both names see the update. Clone the array before writing if you need an independent snapshot of its integers."
+      ],
+      [
+        "Choose a collection",
+        "A List preserves positions. A Queue serves the oldest request first. A HashSet answers whether a car is already present. Keep the commands in arrival order and use a set only for current occupancy."
+      ],
+      [
+        "Garage rules",
+        "Start empty with three spaces. Use +A to park A and -A to remove A. Accept one uppercase ASCII letter after a sign. Repeated arrivals, a full garage on arrival and absent departures are rejected. Malformed fields, including empty ones, are invalid."
+      ],
+      [
+        "Worked audit",
+        "+A,+B,+C,+D,-B,+D gives 3 5 1 0. The first three cars fill the garage. D is rejected once. B leaves, then D enters. The counters show occupancy, accepted operations, rejections and invalid fields."
+      ],
+      [
+        "Check every result",
+        "Every field increments exactly one of the three counters. Occupancy stays between zero and three. Rejections and invalid commands leave the set unchanged. The local-csharp-lab folder includes eight executable tests."
+      ]
+    ],
+    "link": "csharp-studio"
+  },
+  {
+    "id": "csharp-challenges",
+    "title": "C# · 24 challenges",
+    "sections": [
+      [
+        "Numbers",
+        "1. Pad a ticket to six digits.  2. Split seconds into minutes and seconds.  3. Find the first divisor of a composite integer.  4. Convert paise to an invariant decimal amount."
+      ],
+      [
+        "Data",
+        "5. Compare an array alias with a clone.  6. Transpose a rectangular matrix.  7. Count empty fields.  8. Build a case-insensitive tag list."
+      ],
+      [
+        "Objects",
+        "9. Protect a balance with a private setter.  10. Implement two fare policies.  11. Test a virtual method via its base class.  12. Use an event to announce the last available space."
+      ],
+      [
+        "Collections",
+        "13. Undo three edits with a stack.  14. Serve five arrivals in FIFO order.  15. Report repeated IDs with a set.  16. Count arrivals per car in a dictionary."
+      ],
+      [
+        "Queries",
+        "17. Return the two largest distinct scores.  18. Group tags by length.  19. Compare a list snapshot with a live query.  20. Yield only the first valid operation."
+      ],
+      [
+        "Tasks",
+        "21. Await a computed fare.  22. Merge results from independent tasks.  23. Keep the input order of batch reports.  24. Compare sequential and parallel audit results."
+      ]
+    ],
+    "link": "csharp-studio"
+  },
+  {
+    "id": "csharp-projects",
+    "title": "C# · Project assessments",
+    "sections": [
+      [
+        "Checkpoint 1 · Ticket printer",
+        "Validate a nonnegative ID and print a four-digit label. Check 0, 12 and 10000."
+      ],
+      [
+        "Checkpoint 2 · Fare policies",
+        "Implement a flat fee and a per-hour fee through one interface. Test zero and three hours. Reject negative durations."
+      ],
+      [
+        "Checkpoint 3 · Visitor log",
+        "Parse signed car IDs. Count visits by car and sort equal counts alphabetically. Include malformed IDs."
+      ],
+      [
+        "Final 1 · Garage",
+        "Finish Garage audit and check all eight local fixtures. Explain why a departure remains legal when full."
+      ],
+      [
+        "Final 2 · Multiple garages",
+        "Process independent batches with Task.WhenAll. Preserve report order and compare with sequential execution. Never reorder commands within a batch."
+      ],
+      [
+        "Mark your work",
+        "Award four points for output, two for boundaries, two for explaining state and two for readability. Fix every failing case."
+      ]
+    ],
+    "link": "csharp-studio"
+  },
+  {
+    "id": "rust-mastery-guide",
+    "title": "Rust · Stockroom lab",
+    "sections": [
+      [
+        "First steps",
+        "Start with Variables and mutability. Predict each output, then open the coding lab. The starter already reads x. Replace the echo and keep the input code. Grading checks output. Review your use of ownership and types separately."
+      ],
+      [
+        "Move or borrow?",
+        "After let b = a for a String, b owns the text. A later read of a fails to compile. Use let b = &a to read through a reference, or let b = a.clone() when both values need independent storage."
+      ],
+      [
+        "Parse before committing",
+        "Use split_once to separate the verb and quantity. Validate the digits, then parse the number. A malformed command is invalid. A well-formed command that would exceed capacity is rejected. Neither changes stock."
+      ],
+      [
+        "Stockroom rules",
+        "Start with 50 units and capacity 100. Separate commands with commas. Accept IN:n or OUT:n with ASCII digits representing 1 to 99. Leading zeroes are allowed. Empty rows count as invalid. Report stock, accepted, rejected and invalid in that order."
+      ],
+      [
+        "Worked audit",
+        "IN:30 reaches 80. OUT:90 would give −10 so stock stays at 80. IN:0 is invalid. OUT:05 reaches 75. The report is 75 2 1 1. The three counters sum to four commands."
+      ],
+      [
+        "Concurrency check",
+        "Move the only sender into a worker. Once it finishes, the receiver can drain all queued messages and stop. Retaining another sender in main can leave the receiver waiting forever."
+      ],
+      [
+        "Independent practice",
+        "Run the three supplied tests in local-rust-lab. Add your own fixtures for maximum capacity and empty fields. Compare sequential audits with one worker per independent batch."
+      ]
+    ],
+    "link": "rust-studio"
+  },
+  {
+    "id": "rust-challenges",
+    "title": "Rust · 24 challenges",
+    "sections": [
+      [
+        "Foundations",
+        "1. Convert minutes to hours and minutes.  2. Format paise with two decimal digits.  3. Sum odd squares up to 99.  4. Find a divisor using a loop expression."
+      ],
+      [
+        "Ownership",
+        "5. Transfer a name into a greeting.  6. Borrow a prefix without cloning.  7. Swap two disjoint slice elements.  8. Show a move error and fix it with a reference."
+      ],
+      [
+        "Collections",
+        "9. Count unique characters.  10. Find the first duplicate in a list.  11. Rotate a queue three places.  12. Sort word counts with stable tie breaking."
+      ],
+      [
+        "Validation",
+        "13. Reject signed quantities.  14. Parse a pair with two fallible steps.  15. Model a missing price with Option.  16. Distinguish a bad command from a denied change."
+      ],
+      [
+        "Abstractions",
+        "17. Write a generic minimum.  18. Implement Display for a receipt.  19. Compare two borrowed labels by length.  20. Use a closure to assign sequence numbers."
+      ],
+      [
+        "Concurrency",
+        "21. Join two independent totals.  22. Collect worker results by index.  23. Close a pipeline without a sentinel.  24. Check the accounting invariant on 100 batches."
+      ]
+    ],
+    "link": "rust-studio"
+  },
+  {
+    "id": "rust-projects",
+    "title": "Rust · Project assessments",
+    "sections": [
+      [
+        "Checkpoint 1 · Receipt",
+        "Convert nonnegative paise into a bill with two digits after the decimal point. Check 0, 7 and 109."
+      ],
+      [
+        "Checkpoint 2 · Tag index",
+        "Borrow a list of tags and emit unique names in encounter order. Include repeated Unicode tags. Explain why the owner stays usable."
+      ],
+      [
+        "Checkpoint 3 · Parser",
+        "Return a typed command or a descriptive error. Test a missing colon, an oversized number and a signed quantity."
+      ],
+      [
+        "Final 1 · Stockroom",
+        "Complete the stockroom lab. Compare all four output values. Prove that every command increases exactly one counter."
+      ],
+      [
+        "Final 2 · Parallel audits",
+        "Run independent batches on separate threads. Preserve output order by joining handles in input order. Check against the sequential implementation."
+      ],
+      [
+        "Mark your work",
+        "Award four points for correct results, two for edge cases, two for a clear explanation of ownership and two for readable functions. Resolve failed tests before advancing."
+      ]
+    ],
+    "link": "rust-studio"
+  },
+  {
+    "id": "go-mastery-guide",
+    "title": "Go · Shipment lab",
+    "sections": [
+      [
+        "Start here",
+        "No prior Go knowledge is required. Begin with Packages, variables and input. Predict each output on paper, then solve the coding task. The starter reads x. Replace the echo and import any standard packages you use."
+      ],
+      [
+        "Read a trace",
+        "For a slice [1 5 3], the view a[1:] starts at index 1. Setting view[0] to 9 leaves [1 9 3]. Copy the integers first if a snapshot must stay unchanged."
+      ],
+      [
+        "Choose a representation",
+        "A quantity can be zero while its key is present. Use v, ok := m[id] to distinguish absence. When reporting in encounter order, keep a separate slice of IDs."
+      ],
+      [
+        "Coordinate workers",
+        "One producer sends 1, 2 and 3 and then closes its channel. The receiver drains all three values for a sum of 6. A missing close leaves range waiting. Run independent batches in separate goroutines with a private map per batch."
+      ],
+      [
+        "Shipment rules",
+        "Read one token with comma-separated ID=qty rows. IDs are nonempty and case-sensitive. Quantities are decimal integers from 1 to 99. The first valid row for each ID wins. Count equal repeats as retries and changed quantities as conflicts. Invalid rows never claim an ID."
+      ],
+      [
+        "Worked batch",
+        "A=2,B=4,A=02,A=5,broken gives 6 1 1 1. A and B add six units. Leading zeroes do not change a quantity. Five conflicts with the original two. The final row lacks an equals sign."
+      ],
+      [
+        "Run the local project",
+        "Use local-go-lab with Go 1.20 or later. Run go test . and then go test -race . on a supported host with cgo. Inspect main_test.go for six batches and a concurrent test. See GO_PRACTICE.md for the assessment."
+      ]
+    ],
+    "link": "go-studio"
+  },
+  {
+    "id": "go-challenges",
+    "title": "Go · 24 independent challenges",
+    "sections": [
+      [
+        "Numbers",
+        "1. Convert seconds to hours and minutes.  2. Round a positive count up to boxes of 12.  3. Classify a leap year.  4. Find the greatest common divisor."
+      ],
+      [
+        "Text",
+        "5. Reverse runes in a token.  6. Count digit runes.  7. Compare words ignoring case.  8. Compress runs such as aaabb into a3b2."
+      ],
+      [
+        "Collections",
+        "9. Rotate an integer slice left.  10. Merge sorted slices.  11. Find the first repeated rune.  12. Print sorted distinct keys."
+      ],
+      [
+        "Design",
+        "13. Model a wallet with a withdrawal method.  14. Define a formatter interface.  15. Return a typed validation error.  16. Write a generic slice membership test."
+      ],
+      [
+        "Workers",
+        "17. Drain a closed queue.  18. Merge two sums deterministically.  19. Cancel a producer before its first send.  20. Protect a shared map with a mutex."
+      ],
+      [
+        "Shipments",
+        "21. List malformed row numbers.  22. Sort IDs by units then name.  23. Print the first conflicting pair.  24. Emit the final report as JSON."
+      ]
+    ],
+    "link": "go-studio"
+  },
+  {
+    "id": "go-projects",
+    "title": "Go · Project assessments",
+    "sections": [
+      [
+        "Checkpoint 1 · Checkout",
+        "Convert integer paise into a printable bill. Check 0, 7 and 105. Reject negative prices."
+      ],
+      [
+        "Checkpoint 2 · Scorebook",
+        "Count marks by student ID, preserving input order. Test an absent student and a zero mark."
+      ],
+      [
+        "Checkpoint 3 · Decoder",
+        "Decode a JSON array of integers and report invalid input. Cover [], null and [null]."
+      ],
+      [
+        "Final 1 · Shipment audit",
+        "Solve Shipment reconciliation without a reference. Add a fixture for one ID with two conflicts followed by a retry. Explain why the first value stays fixed."
+      ],
+      [
+        "Final 2 · Parallel reports",
+        "Process independent batches concurrently. Preserve input order using indexed slots and wait for all workers. Compare with sequential results and run the race detector."
+      ],
+      [
+        "Self-assessment",
+        "Award four points for correct outputs, two for boundary tests, two for a clear explanation of state and two for readable functions. Aim for eight out of ten and fix every failed fixture."
+      ]
+    ],
+    "link": "go-studio"
+  },
+  {
+    "id": "bash-mastery-guide",
+    "title": "Bash studio · From a line to a ledger",
+    "link": "bash-studio",
+    "sections": [
+      [
+        "Begin with one command",
+        "Open Your first Bash scripts. Run the example and read it from left to right. Identify the command, the format and the value. Before typing your solution, predict what happens to a name containing two words. Basic familiarity with a keyboard is enough to start."
+      ],
+      [
+        "Chapters 1–4 · Build confidence",
+        "Use Bash 5 for these lessons. Type one script yourself each day. Compare a blank line with a single space and a leading zero with a plain integer. Numeric labs assume small canonical base-ten integers without leading zeroes unless a task explicitly allows padded input. Never pass arbitrary user text to arithmetic."
+      ],
+      [
+        "Chapters 5–7 · Reuse and parse",
+        "Write a function that accepts one argument and a second that accepts many. Check the count before and after forwarding words with spaces. Decide whether a task works with words, whole lines or structured records before choosing read options."
+      ],
+      [
+        "Chapters 8–11 · Handle failure",
+        "Compare a missing field, an empty value and a stored zero. Ask which status your next command will overwrite. Test with a final line missing its newline. Make a small test table with a valid example, a boundary and a malformed record."
+      ],
+      [
+        "Chapter 12 · Order ledger",
+        "In My Workshop create Order ledger and choose main.sh. Run with blank input for the reference. Edit practice.sh to implement report, then run main.sh with CHECK. Use DATA on the first line followed by order rows for a custom reference run. See the assessment brief before comparing your answer with ledger.sh."
+      ],
+      [
+        "Beyond the runner",
+        "The app runs built-ins in an isolated Linux shell. The companion folder local-bash-lab covers real pipelines, grep, sed, awk, sorting, command substitution, redirection and background jobs. Open its README in an extracted copy. Run it in a local Bash terminal, outside CodeQuest."
+      ]
+    ]
+  },
+  {
+    "id": "bash-worked",
+    "title": "Worked Bash examples",
+    "link": "bash-studio",
+    "sections": [
+      [
+        "Preserve a name",
+        "Suppose the line is Red Hat. With IFS= read -r name the variable contains seven characters including the space. Calling a function with \"$name\" passes one argument. Passing the two words separately gives two. Use printf '<%s>\\\\n' \"$@\" inside the function to see the boundaries."
+      ],
+      [
+        "Convert a padded amount",
+        "The text 008 has three characters. Check its digits and length before using 10# in arithmetic. This yields eight paise. Dividing by 100 gives zero whole rupees and a remainder of eight. A width of two with zero padding turns the remainder into 08, giving 0.08."
+      ],
+      [
+        "Trace five records",
+        "A01:008 saves eight paise. A01:8 is the same sale. A01:9 conflicts with the original. A malformed line counts once as invalid. B02:15 adds fifteen paise. The final output is 2 23 1 1 1. Two accepted, one duplicate, one conflict and one invalid row account for all five inputs."
+      ],
+      [
+        "Read a fixture",
+        "The expression report < sale.txt connects the file to standard input for the duration of the function. The loop reads each row. In mixed.txt the last row has no terminating newline. The leftover-text check saves that row. Remove it in a copy and identify which expected totals change."
+      ],
+      [
+        "Debug status",
+        "If a predicate returns 1 and you print a message, a successful printf replaces the previous status with zero. Capture the original in rc=$? immediately or place the predicate directly inside if. Use a return status to communicate success and standard output for data."
+      ]
+    ]
+  },
+  {
+    "id": "bash-challenges",
+    "title": "Independent practice · 24 prompts",
+    "link": "bash-studio",
+    "sections": [
+      [
+        "Text",
+        "1. Print a literal dollar sign before an amount. 2. Surround a name in brackets without losing spaces. 3. Count ASCII characters in a blank line. 4. Make a label lowercase without changing punctuation."
+      ],
+      [
+        "Control flow",
+        "5. Validate a quantity from 1 to 99. 6. Print the first multiple of seven above a given number. 7. Stop a countdown at a configurable limit. 8. Classify filenames with case and test a dotfile."
+      ],
+      [
+        "Functions",
+        "9. Forward three arguments, one empty. 10. Return failure for missing arguments. 11. Show that a local variable does not overwrite its caller. 12. Parse a repeated -n option and document which value wins."
+      ],
+      [
+        "Data",
+        "13. Reverse a dense array without sorting it. 14. Retain the first occurrence of each word in order. 15. Find the earliest maximum in an all-negative list. 16. Split a name and city while preserving spaces in both."
+      ],
+      [
+        "Error handling",
+        "17. Reject a six-digit price. 18. Show why 008 requires explicit decimal handling. 19. Capture a failing status before logging. 20. Count a final record without a newline."
+      ],
+      [
+        "Ledger",
+        "21. Add a counter for zero-value orders. 22. Save the first conflicting line number. 23. Add two fixtures that separate a replay from a correction. 24. Verify that the four row categories reconcile to the input length."
+      ],
+      [
+        "Selected checks",
+        "3. Zero. 9. The argument count must be three. 12. Document the last valid name if following the course parser. 15. For -8 -2 -2 the first maximum is at index 1. 18. Decimal conversion gives 8. 23. A01:01 followed by A01:1 is a replay, while A01:2 conflicts."
+      ]
+    ]
+  },
+  {
+    "id": "bash-projects",
+    "title": "Bash assessments and project briefs",
+    "link": "bash-studio",
+    "sections": [
+      [
+        "Checkpoint 1 · Name formatter",
+        "Write a function that keeps internal spaces, removes outer spaces and prints a default for an empty value. Submit five cases including a literal star and a backslash. Explain why the format is constant."
+      ],
+      [
+        "Checkpoint 2 · Argument parser",
+        "Design a command accepting a verbose flag and a required short name. Reject missing values, unexpected arguments and unknown options. Demonstrate two consecutive parses with OPTIND reset."
+      ],
+      [
+        "Checkpoint 3 · Record audit",
+        "Given a file of order rows, report accepted and malformed counts and the first bad line. Include an empty row, a zero amount, a nonnumeric field and a final partial line. Explain peak memory use."
+      ],
+      [
+        "Final A · Order ledger",
+        "Complete practice.sh and pass all four fixtures through CHECK. Add two original cases. Submit the project ZIP and a short explanation of the presence test, validation order and first-wins rule. The model stores one entry per unique ID in memory."
+      ],
+      [
+        "Final B · Local event report",
+        "Use the companion lab to group successful events by ID. Add a report for failure counts. Check missing files, no matches and duplicate IDs separated by other events. Demonstrate how a failed stage can be hidden without pipefail. This task needs a local Bash terminal."
+      ],
+      [
+        "Scoring",
+        "Score each final out of 20, with five points each for correct outputs, robust input handling, independent tests and a clear explanation. Aim for 16 or higher with at least three in every category. Project design and local terminal work are self-assessed."
+      ]
+    ]
+  },
+  {
+    "id": "se-mastery-guide",
+    "title": "The last seat · design studio",
+    "link": "se-studio",
+    "sections": [
+      [
+        "Start here",
+        "Imagine you run ticket sales for a college festival. Two students see the last seat at the same time. Promise that at most one gets a confirmed booking and that refreshing a receipt never consumes another seat. Try the schedule above before you read the solution."
+      ],
+      [
+        "Prerequisites and pace",
+        "You need Python lists, loops, functions, sets and dictionaries. Start with one chapter per session. Predict each output, open the coding lab and try a boundary case before revealing a hint. Then explain one limitation of the model. The small trace may illustrate just one part of the lab."
+      ],
+      [
+        "Chapters 1–3 · Specify and test",
+        "Write a story for a buyer and one for the event organizer. For each, specify a measurable condition and link it to a test. Change one boundary in your implementation and show which test fails. Explain the difference between exercising a branch and detecting an error."
+      ],
+      [
+        "Chapters 4–6 · Draw boundaries",
+        "Sketch browser → booking service → inventory store. The browser sends intent. The service validates it. The store must enforce the decision atomically. Put receipt delivery behind an interface so that testing a booking never sends an actual email. Document one rejected alternative."
+      ],
+      [
+        "Chapters 7–9 · Size the system",
+        "State traffic in requests per second and latency in milliseconds. Calculate for a busy minute separately from the daily mean. Distinguish read traffic that can tolerate an old value from writes requiring authoritative stock. Predict dropped work before increasing the buffer."
+      ],
+      [
+        "Chapters 10–12 · Defend the design",
+        "Trace two competing buyers and one retry after a lost response. Identify the atomic write, show the original receipt on replay, then pick a metric that would expose drift. Test every recovery step before trusting it. A local model cannot prove multi-server safety."
+      ],
+      [
+        "Workshop assignment",
+        "Open My Workshop and create The last seat. Run main.py with blank input and explain why the first schedule is wrong. Implement practice.py without opening service.py. Run main.py with CHECK. Then test stock 2 with requests 7 1, 7 1, 8 1 and 9 1 on a single line. Expect OK, OK, OK, FULL and zero remaining."
+      ]
+    ]
+  },
+  {
+    "id": "se-worked",
+    "title": "Worked design examples",
+    "link": "se-studio",
+    "sections": [
+      [
+        "Trace a transaction",
+        "Stock starts at 2. Request 7 asks for 2 and succeeds. The reply is lost. A retry with key 7 and quantity 2 reads the recorded OK before testing available stock. A new request with key 8 now gets FULL. Key 7 with quantity 1 gets CONFLICT. A check for free seats before looking up the key would break the retry."
+      ],
+      [
+        "Plan a flash sale",
+        "Expect 12,000 requests in 60 seconds. The mean is 200 per second. A peak factor of 3 gives 600 per second. A worker tested at 100 per second with a 75% operating target contributes 75. Divide 600 by 75 to obtain 8 active workers. To tolerate one worker failing, provision 9 and verify database throughput under that same load."
+      ],
+      [
+        "Measure a queue",
+        "Begin empty with a waiting limit of 3. At tick one, seven arrive and two finish. Five are left, so three wait and two drop. At tick two one arrives, two finish and two wait. Eight arrivals equal four completions plus two waiting plus two dropped. Use this conservation check after every tick."
+      ],
+      [
+        "Choose a storage boundary",
+        "Put the request key and inventory update in one transaction. If the request already exists, compare the quantity and return the stored result. For a new request, update inventory only if enough remains. Save the outcome and commit. A uniqueness conflict requires reloading the winning record. Keeping a Python dictionary on each server would not enforce this across servers."
+      ],
+      [
+        "Read the incident",
+        "The old cohort failed 4 of 400 requests and the new cohort failed 3 of 100. The new build has fewer failures but a 3% failure rate versus 1%. The two percentage point increase crosses the example rollback threshold. Check traffic mix and the recovery graph after reverting."
+      ]
+    ]
+  },
+  {
+    "id": "se-challenges",
+    "title": "Independent practice · 24 prompts",
+    "link": "se-studio",
+    "sections": [
+      [
+        "Scope",
+        "1. Write a measurable requirement for cancellation. 2. Specify the answer to a repeated cancellation. 3. Map both rules to test IDs. 4. Reduce scope to a one-day demonstration and justify one cut."
+      ],
+      [
+        "Quality",
+        "5. Design three tests around the last seat. 6. Show two tests that cover every outcome of two decisions but miss a combination. 7. Replace a real clock with a fake one. 8. Give a case where bisection would mislead you."
+      ],
+      [
+        "Architecture",
+        "9. Draw a dependency cycle and remove one edge. 10. Write an adapter for a price in paise. 11. Explain when splitting receipts into a separate service helps. 12. Compare synchronous receipt delivery with an outbox after a crash."
+      ],
+      [
+        "Capacity",
+        "13. Size workers for 900 requests per second at 60 each with one spare. 14. Find the mean concurrency at 120 per second and 250 ms. 15. Compare a two-second burst with the daily mean. 16. Design a load trace that overloads one of four shards while total capacity is sufficient."
+      ],
+      [
+        "Correctness",
+        "17. Interleave two reservations that oversell. 18. Give a case where a valid retry must return FULL. 19. Show a stale replica after a successful purchase. 20. Explain why a version token cannot make a second request ID idempotent."
+      ],
+      [
+        "Operations",
+        "21. Find the failure allowance for 30,000 requests at 99.9%. 22. Give an example of acceptable data loss and excessive downtime. 23. Choose a rollback metric and a minimum sample. 24. Write a post-incident action with an owner and a test."
+      ],
+      [
+        "Check selected answers",
+        "13. Fifteen workers plus one spare. 14. Thirty concurrent requests on average. 16. With capacity 100 each, loads 150, 10, 10 and 10 drop 50 on the hot shard. 18. A previously declined request keeps its original result even if inventory later increases. 21. Thirty failures."
+      ]
+    ]
+  },
+  {
+    "id": "se-projects",
+    "title": "Design reviews and assessment",
+    "link": "se-studio",
+    "sections": [
+      [
+        "Checkpoint 1 · Contract",
+        "Deliver an acceptance table for zero, exact stock, excess, replay and changed payload. Include expected stock and response for every row. Demonstrate one failing test before a fix and the passing test afterwards."
+      ],
+      [
+        "Checkpoint 2 · Module boundary",
+        "Extract a clock and receipt sender from a booking module. Provide a fake for each and tests for expiry and failed delivery. Explain which module owns inventory and why the notification path cannot sell seats."
+      ],
+      [
+        "Checkpoint 3 · Peak plan",
+        "Given 300 requests per second, 120 ms average residence time and 45 requests per second per worker, estimate concurrency and workers with one spare. Check against 36 average requests in flight and 8 provisioned workers. Identify a bottleneck the arithmetic omits."
+      ],
+      [
+        "Final A · Reservation service",
+        "Submit the Workshop ZIP, an invariant, a retry trace and a transaction design. Pass CHECK and add two tests of your own. Show which saved information prevents a duplicate purchase after a missing response. Include limitations of the in-memory model."
+      ],
+      [
+        "Final B · Failure review",
+        "A worker fails during a flash sale and a stale read shows sold-out seats as available. Present a timeline, estimate drain time and explain how the write path remains correct. Specify an alert, a recovery check and a plan for replaying delayed receipts."
+      ],
+      [
+        "Self-assessment",
+        "Score each final out of 20. Award 5 each for a precise contract, correct reasoning with units, reproducible failure tests and a defended trade-off. Aim for at least 16 on each. Revisit the relevant chapter if any category earns less than 3. These reviews are self-assessed."
+      ]
+    ]
+  },
+  {
+    "id": "os-mastery-guide",
+    "title": "Operating Systems mastery checklist and systems lab",
+    "link": "os-studio",
+    "sections": [
+      [
+        "Start from zero",
+        "A CPU executes instructions. RAM holds the instructions and data currently in use. Persistent storage keeps a program after shutdown. Launching the same program twice normally creates two processes. An operating system decides who runs next, where each process can read or write and how devices are shared. Begin with Learn → Operating Systems → User space and kernel space."
+      ],
+      [
+        "How to use the labs",
+        "Read the rule, write the output prediction on paper and then implement the related exercise in Python. Trace one tick or one reference at a time. The prediction checks one step. The lab asks you to solve the more general problem. Record the smallest input that broke your solution."
+      ],
+      [
+        "Chapters 1–3 · CPU time",
+        "Draw a horizontal time axis and mark every arrival. At each scheduling decision write the ready queue before choosing a process. Record first start and final completion separately. Compare FCFS, shortest job first and round robin on the same jobs. Keep an idle segment whenever no job is ready."
+      ],
+      [
+        "Chapters 4–5 · Concurrency",
+        "Give each thread a column and write reads separately from writes. Identify which sequence must be atomic. For a wait-for diagram draw an arrow from waiter to holder. For a safety question write available resources, allocated resources and remaining claims separately. Never infer a current deadlock solely from an unsafe maximum claim."
+      ],
+      [
+        "Chapters 6–8 · Memory",
+        "First label bytes, pages and frames. Divide a logical address by page size. Replace the quotient through the page table and keep the remainder. A page fault is different from a CPU cache miss or a TLB miss. Start each replacement experiment with empty frames and mark every hit before updating order."
+      ],
+      [
+        "Chapters 9–10 · Files and devices",
+        "Trace a file from name to inode to data block. Count allocated bytes separately from useful bytes. Follow a disk head one request at a time. To test durability, mark the last committed journal record and recover without relying on work that was only in memory."
+      ],
+      [
+        "Chapters 11–12 · Experiments",
+        "Use the live simulator below or open index.html from the standalone project. Each job has an arrival time and a sequence of page labels. Start with the quantum example, then increase the quantum to three. Predict how long B waits and how many hits occur. Use the FIFO example with three and then four frames."
+      ],
+      [
+        "Workshop",
+        "Choose Scheduler and memory lab and select main.py. Run with blank input for the reference demonstration. Implement schedule and pages in practice.py and use CHECK as input. Copy the simulator's Workshop input to rerun any trace in Python. Prefix it with CHECK and a space to use your own code."
+      ],
+      [
+        "Scope",
+        "This course covers undergraduate OS principles and advanced models. The deterministic simulator uses one CPU, zero switch cost and shared page labels. A fault does not delay execution. Kernel programming, real-time guarantees, actual device benchmarks and administration of live systems require separate practice."
+      ]
+    ]
+  },
+  {
+    "id": "os-worked",
+    "title": "Operating Systems worked numericals",
+    "link": "os-studio",
+    "sections": [
+      [
+        "1 · Draw the queue",
+        "Use RR 2 3 LRU 0:ABAC 1:BC 4:AD. The jobs A, B and C have bursts of 4, 2 and 2. At tick 0 only A is ready. B arrives during A's slice. At tick 2 the ready order is B then A. B finishes at 4, when C arrives behind A. A finishes at 6 and C runs to 8. The timeline is AABBAACC. A tick labelled 3 covers the interval from 3 up to 4."
+      ],
+      [
+        "2 · Calculate metrics",
+        "Finish minus arrival gives turnaround of 6, 3 and 4. Subtract bursts to obtain waiting times 2, 1 and 2. Their mean is 5/3 or 1.67 ticks. First starts are 0, 2 and 6, so responses are 0, 1 and 2. A responds immediately but still waits two ticks after preemption."
+      ],
+      [
+        "3 · Connect the CPU and memory",
+        "Read the next page of the job that owns each tick. The merged stream is ABBCACAD. In three LRU frames, ordered from least to most recent, the successive states are A, AB, AB, ABC, BCA, BAC, BCA and CAD. The two B accesses at ticks 1 and 2 come from different jobs but identify the same shared page. Faults occur at ticks 0, 1, 3 and 7."
+      ],
+      [
+        "4 · Change one variable",
+        "With 0:AAA 0:BBB, one frame and quantum one, the CPU alternates ABABAB. All six accesses fault. With quantum three, AAABBB causes only two faults. B's response delay rises from one to three. The result demonstrates a tradeoff in this model. A system that blocks on a miss could choose a different next job."
+      ],
+      [
+        "5 · Translate an address",
+        "A 1 KiB page contains 1024 bytes. Logical address 2500 is page 2 with offset 452, since 2500 equals 2 × 1024 + 452. If page 2 maps to frame 7, the physical address is 7 × 1024 + 452 = 7620. If the page is absent, stop before computing a physical address."
+      ],
+      [
+        "6 · Banker's safety test",
+        "Available resources are (0,1). P holds (1,0) and may need (0,1). Q holds (0,1) and may need (1,0). P can finish first and release its allocation, making work (1,1). Q can then finish, leaving (1,2). Starting with (0,0) leaves neither claim feasible. This describes safety under maximum claims."
+      ],
+      [
+        "7 · Disk scheduling",
+        "Start at 50 and service 20, 80 and 60. Arrival order gives 30 + 60 + 20 = 110 tracks. LOOK upward visits 60, 80 and 20 for 10 + 20 + 60 = 90. This numerical omits seek acceleration, rotation, controller queues and transfer time."
+      ],
+      [
+        "8 · Ten-mark answer practice",
+        "Explain a scheduling algorithm in two sentences, list its assumptions, draw a labelled timeline and give a table of arrival, burst, start and finish. Show waiting and turnaround formulas, substitute the values and conclude with one benefit and one limitation. Use the worked example only after attempting the calculation independently."
+      ]
+    ]
+  },
+  {
+    "id": "os-challenges",
+    "title": "Operating Systems independent challenges",
+    "link": "os-studio",
+    "sections": [
+      [
+        "Process traces",
+        "1. Give an example of a mode change without a process switch. 2. Trace DBWDPDE from Ready. 3. Count owner changes in AAABBCCAA and add two ticks per change."
+      ],
+      [
+        "Scheduling",
+        "4. Schedule bursts 7, 2 and 4 at zero using FCFS and SJF. 5. Calculate average waiting in both. 6. Run RR with quantum 2 and explain when the shortest job finishes."
+      ],
+      [
+        "Synchronization",
+        "7. Show two valid schedules for two increments giving different totals. 8. Trace WWSWS from one permit. 9. Explain why a blocking pipe reader can wait after the original writer exits."
+      ],
+      [
+        "Deadlock",
+        "10. Draw edges AB, BC, CA and DA. Separate cycle members from dependents. 11. Propose a consistent order for three locks. 12. Rework the safety example if Q additionally requires a second unit of A."
+      ],
+      [
+        "Memory allocation",
+        "13. Allocate 6 bytes to holes 4, 10, 6 using first fit and best fit. 14. Calculate unused bytes for objects of sizes 1, 4 and 5 in four-byte units. 15. Find the offset for address 4095 in a 1 KiB page."
+      ],
+      [
+        "Virtual memory",
+        "16. Price a flat table with 24-bit addresses, 4 KiB pages and four-byte entries. 17. Calculate average access for a 5 ns lookup, 80 ns memory and 95 percent hits in the serial single-level model. 18. Trace ABACA in two frames for FIFO and LRU."
+      ],
+      [
+        "Storage",
+        "19. Calculate dense allocation for 8193 bytes using 4096-byte blocks. 20. Trace head movement from 40 through 10, 70 and 50 using upward LOOK. 21. Recover initial value 3 after W5 C W8 A W9."
+      ],
+      [
+        "Multicore",
+        "22. Find ideal speedup with one-quarter serial work and three cores. 23. Compare writes at byte addresses 63 and 64 for 64-byte lines. 24. Allocate jobs 8, 3, 3 and 1 to two cores with least-loaded placement."
+      ],
+      [
+        "Experiments",
+        "25. Explain the fault difference in the FIFO anomaly preset. 26. Give two traces with equal per-job service but different response time. 27. Add one idle interval to a workload and predict whether page order must change."
+      ],
+      [
+        "Selected answers",
+        "2. Exited. 3. Three changes, six overhead ticks. 5. FCFS gives 16/3 and SJF gives 8/3. 6. The two-tick job finishes at 4. 8. Zero free and zero waiting. 10. A, B and C form the cycle. D depends on A. 12. Unsafe under the stated claims. 14. Six bytes. 15. 1023. 16. 16,384 bytes. 17. 89 ns. 18. FIFO gives four faults and LRU three. 19. Three blocks. 20. 90 tracks. 21. Five. 22. Twofold. 23. Different lines. 24. Loads of eight and seven. 25. Three frames give nine faults and four give ten."
+      ]
+    ]
+  },
+  {
+    "id": "os-projects",
+    "title": "Operating Systems assessment briefs",
+    "link": "os-studio",
+    "sections": [
+      [
+        "Checkpoint 1 · A fair schedule",
+        "Compare FCFS, SJF and round robin on one long and three short jobs. Include one arrival at a quantum boundary. Submit three timelines, response and waiting totals, and a reason why the policy with the lowest mean wait might still disappoint one user."
+      ],
+      [
+        "Checkpoint 2 · Resource safety",
+        "Model three processes and two resource types. Provide one safe state with a complete finishing sequence and one unsafe state. Show how a request changes both available and remaining resources. Explain when an unsafe state is already a deadlock."
+      ],
+      [
+        "Checkpoint 3 · Memory and files",
+        "Translate three addresses including one absent page. Compare LRU and FIFO on the resident reference stream. Explain how an eviction of a dirty page differs from dropping a clean one. Compute required blocks if the dirty contents are saved to a dense file."
+      ],
+      [
+        "Final 1 · Scheduler and memory lab",
+        "Implement both functions in practice.py independently. Pass CHECK. Compare at least three traces against the interactive version. Include idle time, a same-tick arrival and repeated page hits. State one invariant per algorithm and provide a test that fails when the invariant is deliberately broken."
+      ],
+      [
+        "Final 2 · Add blocking",
+        "Extend a copy of the project. Block the running job on each missing page for two ticks, then return it to Ready. Define whether the access is retried and when a frame becomes resident. Test two jobs faulting on the same page. Separate ready waiting from blocked time and compare your schedule with the zero-delay baseline."
+      ],
+      [
+        "Self-assessment · 20 points",
+        "Award four points each for a precise model, correct CPU decisions, correct page history, independent failure tests and clear tradeoff analysis. Fix any job that runs before arrival, any missing service tick or any frame count above capacity before claiming completion."
+      ]
+    ]
+  },
+  {
+    "id": "webapi-mastery-guide",
+    "title": "Backend mastery checklist and THREADLY orders",
+    "link": "webapi-orders",
+    "sections": [
+      [
+        "Getting started",
+        "Open Learn → Backend Web Development → Anatomy of a request. You need Python functions, dictionaries, exceptions and basic SQL. Read the example, predict the trace and solve the separate lab before revealing hints. A model in a lab takes a line of input. The exported project accepts actual HTTP requests."
+      ],
+      [
+        "Chapters 1–3 · Trace a request",
+        "Type a method, path and body on paper. Separate transport details from application rules. Explain the difference between malformed JSON, unsupported media, invalid quantities and insufficient stock. Include a case where true is not a valid integer. Check what the response contains and what the database must still contain."
+      ],
+      [
+        "Chapters 4–6 · Protect state",
+        "Give a collection a stable sort order and page through it. Save an order using a server price, a guarded stock update and one receipt. Stop the transaction halfway and verify rollback. Repeat a completed request after changing the catalog price. Its original receipt must survive."
+      ],
+      [
+        "Chapters 7–8 · Separate customers and representations",
+        "Design the policy before writing a route. Draw a table of permitted actions by identity and object owner. Compare two language variants of a public catalog and decide which response headers affect reuse. The local demo has a single shared customer. Ownership exercises model policies with already verified identities."
+      ],
+      [
+        "Chapters 9–11 · Practice failure handling",
+        "Work out how much of an end-to-end deadline remains after each dependency. Compare an immediate retry with a bounded delay. Trace a duplicate job and a failed deployment. Record which symptoms appear in a metric and which require a request log."
+      ],
+      [
+        "Chapter 12 · Ship a local demo",
+        "In Workshop choose THREADLY order API. Select main.py, leave input empty and run the reference checks. Edit practice.py and use CHECK as the input for your own work. Export and extract the ZIP. The HTTP adapter needs a local port and runs outside Workshop."
+      ],
+      [
+        "Run the API",
+        "From the extracted project directory run python test_http.py --practice after solving practice.py. Then run python server.py --practice and open http://127.0.0.1:8765/ in a recent browser. Omit --practice to run the reference. Click Send order twice. Compare both responses with the displayed stock. Use Ctrl+C to stop the server."
+      ],
+      [
+        "Mastery evidence",
+        "Save a request trace, two failing tests you wrote yourself, an explanation of rollback and a passing run after the fix. Rebuild the order logic a day later from its contract. Assess the final transfer project independently. Output tests alone cannot assess design reasoning."
+      ]
+    ]
+  },
+  {
+    "id": "webapi-worked",
+    "title": "Backend worked order trace",
+    "link": "webapi-orders",
+    "sections": [
+      [
+        "1 · From a click to a handler",
+        "A customer selects two TEE units and clicks Send order. The form encodes {\"sku\":\"TEE\",\"qty\":2} as JSON and sends POST /orders with a key such as first-7. The HTTP adapter checks media type, byte count and key format before decoding the body. The service receives a database connection, the key and a decoded object. Keeping those layers separate lets main.py call the same service without opening a port."
+      ],
+      [
+        "2 · Validate meaning",
+        "With the correct media type, an unfinished JSON document fails decoding with 400. A complete object containing true as quantity fails with 422. A valid quantity for a missing SKU gives 404 in this API. An existing SKU with too few units gives 409. None should leave a partially saved receipt. These are explicit choices in the project contract."
+      ],
+      [
+        "3 · Follow the transaction",
+        "Initially TEE has three units at 49,900 paise. The writer starts a transaction, checks for a saved key and reserves two units using a predicate that requires at least two. One row changes. It stores the quantity and agreed price with the key. On commit one unit remains. The first receipt totals 99,800 paise or ₹998. The adapter returns 201 with a Location pointing to the new order."
+      ],
+      [
+        "4 · Lose the acknowledgement",
+        "Suppose the connection drops after commit. The client cannot infer whether the order exists from a timeout. Sending the same key and payload finds the committed receipt. The API returns 200 and keeps stock at one. Checking stock first would incorrectly reject this replay. A new key with quantity two now gets 409 stock. Reusing first-7 with quantity one gets 409 key_conflict."
+      ],
+      [
+        "5 · Reproduce an interruption",
+        "In practice.py, deliberately raise RuntimeError(\"interrupted\") after the stock UPDATE when fail is true. Let the exception leave the transaction context. In main.py compare the catalog before and after the call. Verify the orders table is empty too. If stock falls despite the exception, check whether an explicit transaction began before the UPDATE and whether the exception was swallowed."
+      ],
+      [
+        "6 · Inspect the competing writers",
+        "The HTTP tests release two client threads together. For the final BAG unit, distinct keys produce one 201 and one 409. Matching keys produce one 201 and one 200 with equal receipts. The SQLite writer transaction serializes the decisions. This checks two requests for the same demo customer. It does not test multiple authenticated accounts or a distributed database."
+      ],
+      [
+        "7 · Design a production boundary",
+        "For multiple customers use a verified identity, scope lookup and uniqueness by owner plus key, and filter receipt reads by owner. Keep secrets and raw order bodies out of logs. Set a retention policy for keys. Plan migrations, TLS termination, capacity limits, monitoring, backups and a restore exercise before considering a real deployment. The teaching server is loopback-only."
+      ]
+    ]
+  },
+  {
+    "id": "webapi-challenges",
+    "title": "Backend independent challenges",
+    "link": "webapi-orders",
+    "sections": [
+      [
+        "Request routing",
+        "1. Split GET /orders/7?view=short HTTP/1.1 into its method, path and query. 2. Design separate 404 and 405 examples and state the Allow field. 3. Find the UTF-8 length of ₹499 and compare it with the character count."
+      ],
+      [
+        "Validation",
+        "4. Define a response for each of an empty body, a JSON list and an object missing qty. 5. Add tests for 0, true, 1.0 and 5. 6. Write a partial update preserving the difference between omission, null and an empty note."
+      ],
+      [
+        "Collections",
+        "7. Decode tag=blue&tag=soft+tee without losing a value. 8. Sort prices with duplicate values using a secondary ID. 9. Page through IDs 2, 4, 7, 9 two at a time and insert 3 after page one. Compare offset and cursor results."
+      ],
+      [
+        "Persistence",
+        "10. Calculate the total for three units at 19,999 paise. 11. Group four line items by SKU in one SQLite query. 12. Show a stock counterexample where two individual lines pass and their combined request fails."
+      ],
+      [
+        "Transactions",
+        "13. Interrupt the service immediately before receipt insertion. 14. Replay the same order after changing price. 15. Reuse one key for two SKUs and prove one receipt survives."
+      ],
+      [
+        "Access and caching",
+        "16. Write a role-by-action table for buyer and support staff. 17. Give two distinct cache keys for English and Hindi catalog text. 18. Compute remaining freshness for lifetime 90 and age 72, then describe a matching conditional GET."
+      ],
+      [
+        "Reliability",
+        "19. Split a 700 ms budget after 270 ms of work with a 50 ms response reserve and a 300 ms dependency cap. 20. Calculate delays for five retries starting at 40 ms with a 250 ms cap. 21. Trace a queue with capacity four, service two and arrivals 5, 2, 5."
+      ],
+      [
+        "Observability",
+        "22. Compute nearest-rank p95 for 19 observations of 12 ms and one of 900 ms. 23. Calculate the remaining 99 percent budget after 14 failures in 1,000 requests. 24. Design a log entry that supports debugging without storing customer input."
+      ],
+      [
+        "Operations",
+        "25. Specify a readiness check during a database outage. 26. Compare a baseline of 4 errors in 400 requests against 3 in 150. 27. Write an expand-and-contract plan for renaming price to price_paise while previous application versions still run."
+      ],
+      [
+        "Numerical self-check",
+        "3. Six bytes and four characters. 9. Offset repeats 4 on page two while the cursor yields 7 and 9. 10. 59,997 paise. 18. Eighteen seconds. 19. 300 ms. 20. Delays of 40, 80, 160, 250 and 250 ms. 21. Four rejected and two still waiting. 22. 12 ms. Explain why the slow request disappears from that percentile. 23. Four failures over budget. 26. One percent against two percent."
+      ]
+    ]
+  },
+  {
+    "id": "webapi-projects",
+    "title": "Backend projects and assessments",
+    "link": "webapi-orders",
+    "sections": [
+      [
+        "Checkpoint 1 · Catalog contract",
+        "Design GET /products and GET /products/ID. Specify the response shape, stable ordering, page limit and missing-item policy. Supply a table of six requests with expected responses. Include a repeated query field and two products with the same price. Verify that a private cost field is absent."
+      ],
+      [
+        "Checkpoint 2 · Service behavior",
+        "Build an in-memory reservation service and then give it SQLite storage. Run the same tests against both. Include replay, key conflict, rollback and selling the last item. Compare the final stock with the sum of successful receipts. Explain why the HTTP adapter need not know SQL."
+      ],
+      [
+        "Checkpoint 3 · Failure drill",
+        "Simulate a delayed warehouse notification and a duplicated event. Record a pending event in the order transaction. Write a worker test in which the first attempt fails and the next succeeds. Show that a later duplicate does not repeat the local effect. Document how an external service would change the guarantee."
+      ],
+      [
+        "Final 1 · THREADLY orders",
+        "Complete practice.py without consulting solution.py. Pass main.py CHECK and test_http.py --practice. Capture a 201, a 200 replay and both types of 409. Add cancellation with a one-time credit. Write two tests for concurrent cancellations and a failed credit, then explain why original receipt prices must remain unchanged."
+      ],
+      [
+        "Final 2 · Transfer task",
+        "Adapt the service to campus equipment loans. A loan reserves a particular item for a date. Two different dates may succeed. Two borrowers cannot reserve the same item on the same date. Define a new uniqueness constraint, owner policy and cancellation rule. Specify how you would test a retry after a server restart."
+      ],
+      [
+        "Rubric · 20 points",
+        "Award four points each for a clear contract, exact validation, correct transactional behavior, independent failure tests and an explanation of operational limits. Treat any duplicate charge, negative stock or unauthorized disclosure as a reason to revise before claiming completion. This rubric is self-assessed."
+      ]
+    ]
+  },
+  {
+    "id": "dbms-mastery-guide",
+    "title": "DBMS mastery checklist and Campus registration",
+    "link": "dbms-campus",
+    "sections": [
+      [
+        "Start here",
+        "Read SQL joins and basic Python first. A relation is a set of rows with named attributes. A key distinguishes one row from another. The database stores those rows and a DBMS provides the rules and mechanisms for querying, updating and recovering them. In each lab read the Python model, work out its output on paper and then implement the task from the starter. A line of input is provided for each run."
+      ],
+      [
+        "Chapters 1–3 · Build the model",
+        "Interview a registrar. Can a student take the same course twice? If yes, give each offering its own identity and term. Draw two one-to-many links from Student and Offering into Enrollment. A student can have zero enrollments. Test whether an empty offering remains visible in a left join. Explain the difference between a row and a distinct student count."
+      ],
+      [
+        "Chapters 4–6 · Defend the design",
+        "Write every dependency as a sentence before calculating closure. Find all minimal keys and justify why no smaller set works. For each split check reconstruction and local rule enforcement separately. Use the worked design review and then repeat it with a new department rule."
+      ],
+      [
+        "Chapters 7–8 · Follow one read",
+        "Sketch a lookup from root to leaf, then count extra reads for fetching the base tuple. Compare an indexed lookup with a scan when most results qualify. Give your assumptions about caching, buffer count, record width and uniformity. Validate on a copy with EXPLAIN QUERY PLAN."
+      ],
+      [
+        "Chapters 9–10 · Trace competing writes",
+        "Write two columns for writers A and B. Label reads, writes and commits. Draw precedence edges for conflicts, then draw wait edges separately for blocked writers. Explain why two simultaneous attempts for one seat cannot both be confirmed in the project."
+      ],
+      [
+        "Chapters 11–12 · Recover and operate",
+        "Record the last durable log position and each dirty page position. Decide which writes are safe. Explain what happens to committed data after a lost acknowledgement. Try a restore and compare counts, keys and balances. Decide which replica can satisfy a session read."
+      ],
+      [
+        "Workshop · Campus registration",
+        "Create Campus registration in Workshop. Select main.py with empty input for the reference demonstration. Edit practice.py and use CHECK as input to test your implementation. Export your files before attempting cancellation. The tests use two connections with a controlled schedule, not a production server."
+      ],
+      [
+        "Evidence of mastery",
+        "Solve one unseen problem in each chapter without hints. Keep your schema, dependency proofs, numerical traces and failing tests. Revisit any result you cannot explain after a day. Passing the automated exercises checks outputs only. Server deployment, full recovery algorithms and distributed consensus require further study."
+      ]
+    ]
+  },
+  {
+    "id": "dbms-worked",
+    "title": "DBMS worked design review",
+    "link": "dbms-campus",
+    "sections": [
+      [
+        "1 · Identify the grain",
+        "Suppose each row is (S, O, N, C, T, G) for student ID, offering ID, student name, course code, course title and grade. Assume one grade per student and offering. The rules are S → N, O → C, C → T and SO → G. A student repeating a course gets a different offering ID. Storing a current title here would require changing many grades' rows when the course is renamed."
+      ],
+      [
+        "2 · Prove the key",
+        "Start with SO. Add N through S, C through O, T through C and G through the pair. This covers all six attributes. Neither S nor O occurs on any right side, so neither can be derived from the other attributes. Every key needs both and SO is the only candidate key under these assumptions."
+      ],
+      [
+        "3 · Decompose",
+        "Separate Student(S,N), Course(C,T), Offering(O,C) and Enrollment(S,O,G). Each listed determinant is now a key in its own relation. Rejoin Enrollment to Student on S, to Offering on O and to Course on C. Each join shares a key of the attached relation, so legal projections reconstruct the original facts. Each dependency is also enforceable inside one table."
+      ],
+      [
+        "4 · Change one assumption",
+        "If an offering has several instructors, O no longer determines an instructor ID. Add Teaching(O,I) for independent assignments. Joining grades directly to Teaching can repeat each grade once per instructor. Count enrollments before the join or deduplicate the student-offering pairs for your metric."
+      ],
+      [
+        "5 · Estimate the plan",
+        "Suppose 10,000 enrollments fit 40 per page. A table scan reads 250 pages with a cold cache. A three-level index plus one data page costs four reads for one match in this model. A thousand scattered matches can touch much of the table. Re-evaluate the scan when selectivity falls and state whether matching leaf entries cover the query."
+      ],
+      [
+        "6 · Diagnose an anomaly",
+        "Capacity is one. A and B both see one seat and each plans to store zero. Two enrollment rows and zero remaining imply two bookings for a one-seat course. A CHECK on the remaining column alone still passes. The project acquires the write transaction before deciding, tests eligibility in the UPDATE and inserts within the same transaction."
+      ],
+      [
+        "7 · Recovery exercise",
+        "A backup finished at 09:00. A failure occurs at 09:18. The latest replayable log reaches 09:15 and service returns at 09:43. The data gap is three minutes and downtime is twenty-five. A five-minute RPO succeeds but a twenty-minute RTO fails. Compare restored enrollment pairs as well as the balance equation."
+      ]
+    ]
+  },
+  {
+    "id": "dbms-challenges",
+    "title": "DBMS independent challenges",
+    "link": "dbms-campus",
+    "sections": [
+      [
+        "Modeling",
+        "1. Draw the three schema levels for a marks portal. 2. Represent two sections with the same number in different courses. 3. Decide whether archived grades should survive deletion of a student and defend a policy."
+      ],
+      [
+        "Algebra",
+        "4. Find students with no enrollment using difference. 5. Find students in all core offerings with two nested NOT EXISTS checks. 6. Add an empty requirement set and predict the result before running it."
+      ],
+      [
+        "Keys",
+        "7. Find all keys for ABCD with A → B, B → A and C → D. 8. Derive A → D from A → B, AB → C and C → D. 9. Give the smallest counterexample to C → D."
+      ],
+      [
+        "Design",
+        "10. Split an invoice into customer, header and line tables. 11. Show a lossless join that loses a dependency. 12. Give a counterexample to a student-language and student-hobby split when hobbies depend on language."
+      ],
+      [
+        "Storage",
+        "13. Pack 57 records of 180 bytes into 1024-byte pages with a 24-byte header. 14. Trace LRU on ABACDB at capacity three. 15. Compare range scans in a hash file and linked B+ tree."
+      ],
+      [
+        "Plans",
+        "16. Compare both block join orientations for 12 and 19 pages with six buffers. 17. Count materialized sort transfers for 25 pages with five buffers. 18. Build a skewed equality dataset and measure uniform estimation error."
+      ],
+      [
+        "Transactions",
+        "19. Add a cancellation that can be retried. 20. Simulate a failure after deleting an enrollment. 21. Keep an earlier change while reverting a later one with a savepoint."
+      ],
+      [
+        "Schedules",
+        "22. Construct a three-transaction conflict cycle. 23. Give a two-phase locking schedule that deadlocks. 24. Explain why both doctors can leave under a shared snapshot."
+      ],
+      [
+        "Operations",
+        "25. Select flushable pages at durable position 42 for positions 41, 42 and 45. 26. Detect a stale replica after a write at 51. 27. Find minimum intersection for seven replicas with four reads and five writes."
+      ],
+      [
+        "Self-check",
+        "7. AC and BC. 13. Five records fit, giving twelve pages. 14. Five misses. 16. The costs are 69 and 79 reads. 17. Five runs become two and then one, giving 150 transfers. 25. Positions 41 and 42. 27. At least two replicas overlap."
+      ]
+    ]
+  },
+  {
+    "id": "dbms-projects",
+    "title": "DBMS assessments and projects",
+    "link": "dbms-campus",
+    "sections": [
+      [
+        "Checkpoint 1 · Design",
+        "Model a library with several physical copies of one title. Track borrowers, loans and returns. State the key of each table, prevent two active loans per copy and preserve return history. Submit one invalid example for each constraint and a query listing titles with no loans."
+      ],
+      [
+        "Checkpoint 2 · Plans",
+        "Generate 1,000 enrollment rows with one popular offering. Compare a lookup by student against a lookup by offering before and after adding the reverse index. Show unchanged ordered output. Record plans, data distribution and at least one cost ignored by your model."
+      ],
+      [
+        "Checkpoint 3 · Recovery",
+        "Take a copy of a working database. Perform two bookings and one cancellation. Restore the copy and replay a list of committed actions twice using request IDs. Prove the second replay changes neither enrollment pairs nor seats. Explain which data you lose if the action log is missing."
+      ],
+      [
+        "Final · Campus registration",
+        "Implement practice.py independently and run CHECK. Add a cancellation and simultaneous retry scenario. Submit the ER design, dependency proof, two-connection timeline, restored audit and a short explanation of what SQLite does not model about replicated servers."
+      ],
+      [
+        "Final · Transfer task",
+        "Change the domain to booking laboratory equipment. Distinguish an item from a dated slot. Demonstrate that two students can use different slots and cannot take the same slot. Test retry, missing item and failed booking. Identify any new rule that the original pair key cannot capture."
+      ],
+      [
+        "Rubric · 20 points",
+        "Award four each for a justified design, correct constraints, transactional behavior, tests including failures, and explanation of performance and recovery. Require a working rollback and no overbooking before treating the project as complete. This is a self-assessment."
+      ]
+    ]
+  },
+  {
+    "id": "sql-mastery-guide",
+    "title": "SQL mastery checklist and THREADLY sales audit",
+    "link": "sql-store",
+    "sections": [
+      [
+        "Start with the rows",
+        "Open the dataset viewer on a lesson or coding mission. Follow one order from customers to orders, items, products and returns. The price column on products describes today. The unit_price on items describes the sale. Read both before calculating revenue."
+      ],
+      [
+        "Run and submit",
+        "Predict using dataset A. A read exercise accepts one SQLite query. Leave input blank for A or enter B or C. In a write exercise use Edit A, Edit B or Edit C. The inventory snapshot is rebuilt every run. Submit checks all three cases. Use ORDER BY whenever rows must appear in a particular order."
+      ],
+      [
+        "Chapters 1–4 · Establish the grain",
+        "State what each output row means. Distinguish missing values from zero. Calculate a mean with pencil and paper. On A, the four student scores sum to 310 and average 77.5. Explain why a grouped mean can change when group sizes differ."
+      ],
+      [
+        "Chapters 5–8 · Connect tables",
+        "Work out order 11 on A manually. Two Dune units at 850 and one Loom at 499 give 2199. A returned Dune unit reduces net sales to 1349. Match on both line keys. Test the same report on C where no returns exist."
+      ],
+      [
+        "Chapters 9–11 · Explain the window",
+        "Draw the rows for one partition. Predict which rows a frame includes at the first, second and last observations. Compare ROW_NUMBER, RANK and DENSE_RANK using the two products at 499."
+      ],
+      [
+        "Chapters 12–14 · Change and inspect",
+        "Preview the WHERE predicate before editing. Check balance conservation during transfer and show that a failed withdrawal leaves the source unchanged. Use Workshop to inspect schema constraints and compare query plans on the same input."
+      ],
+      [
+        "Chapters 15–16 · Reconcile",
+        "Open Workshop and choose THREADLY SQL sales audit. Run main.py with blank input to verify the worked solution. Write report.sql and enter CHECK to assess your version. The exported folder also runs offline with Python 3 and SQLite."
+      ],
+      [
+        "Scope",
+        "The labs focus on SQLite. Schema creation, triggers, views, indexes and plans use the project. Output grading checks results and final inventory, so demonstrate the requested method separately. Practice deployment, concurrent writers and engine-specific administration outside the core path."
+      ]
+    ]
+  },
+  {
+    "id": "sql-challenges",
+    "title": "SQL · 50 independent challenges",
+    "link": "sql-store",
+    "sections": [
+      [
+        "1 · Catalog count",
+        "List the number of rows in products. Dataset A has six."
+      ],
+      [
+        "2 · Name length",
+        "List all four-character product names alphabetically. Check that Dune appears on A."
+      ],
+      [
+        "3 · Price tie",
+        "List all products sharing the minimum price. A includes both Loom and Pearl."
+      ],
+      [
+        "4 · Small page",
+        "Return IDs in positions three through five in name order. Check for a short page on C."
+      ],
+      [
+        "5 · Catalog capital",
+        "Compute current price times stock for Dune on A. Expect 5394."
+      ],
+      [
+        "6 · Stock status",
+        "Show sold out for zero and available otherwise. A has two sold-out products."
+      ],
+      [
+        "7 · Prefix search",
+        "Find names starting with the letter T. Verify Tide appears on A."
+      ],
+      [
+        "8 · Ordered aliases",
+        "Sort by a calculated double price and break ties by product ID."
+      ],
+      [
+        "9 · Score threshold",
+        "Find students scoring exactly 80. Compare the names in A and B."
+      ],
+      [
+        "10 · Nullable cities",
+        "Count customers without a city. Confirm one in A."
+      ],
+      [
+        "11 · Distinct teams",
+        "Count distinct teams in A and B. Expect two and three."
+      ],
+      [
+        "12 · Team spread",
+        "Find maximum minus minimum by team. A red has a spread of 15."
+      ],
+      [
+        "13 · Average check",
+        "Compare the unweighted average of team averages with the overall mean on B."
+      ],
+      [
+        "14 · Low inventory",
+        "Count products with stock below three by category. Include categories with zero qualifying products."
+      ],
+      [
+        "15 · Conditional pivot",
+        "Return paid, pending and cancelled counts on one row. A gives 4, 1 and 1."
+      ],
+      [
+        "16 · Referral links",
+        "List the direct referrals of Asha on A. Verify Dev and Mira."
+      ],
+      [
+        "17 · Unmatched parent",
+        "Return customers without orders. A includes Noor."
+      ],
+      [
+        "18 · No paid activity",
+        "List customers with orders but no paid order. Verify Mira on A."
+      ],
+      [
+        "19 · Price drift",
+        "List products sold below current price at least once. Check Dune and Loom on A."
+      ],
+      [
+        "20 · Net units",
+        "Verify order 11 kept one Dune and one Loom on A."
+      ],
+      [
+        "21 · Missing categories",
+        "Find categories with no paid sales in A. Compare with B after adding Rose."
+      ],
+      [
+        "22 · Pairs of peers",
+        "List unique pairs of customers sharing a non-null city, without self matches."
+      ],
+      [
+        "23 · Revenue by city",
+        "Group gross paid sales by city. Give missing cities an explicit label."
+      ],
+      [
+        "24 · Zero coverage",
+        "Show every product with paid order count, including products with no sales."
+      ],
+      [
+        "25 · Cardinality audit",
+        "Count lines and orders separately after joining paid orders. Explain why the counts differ."
+      ],
+      [
+        "26 · Union check",
+        "Compare UNION and UNION ALL for customer and student names on A."
+      ],
+      [
+        "27 · Retention",
+        "List customers paying in both January and February. Verify whether the result is empty on A."
+      ],
+      [
+        "28 · Time span",
+        "Find days between the first and last paid purchase for Asha on A. Expect nine."
+      ],
+      [
+        "29 · Monthly totals",
+        "Group sales by YYYY-MM. Include an empty March for dataset A."
+      ],
+      [
+        "30 · Weekend orders",
+        "Return Saturday and Sunday orders using weekday codes 6 and 0."
+      ],
+      [
+        "31 · Calendar series",
+        "Generate the first seven days of January 2026 with zero-filled daily order counts."
+      ],
+      [
+        "32 · Referral depth",
+        "Find the longest referral path on A. Count edges rather than nodes."
+      ],
+      [
+        "33 · Second sale",
+        "Return the first two paid orders of each customer in purchase order."
+      ],
+      [
+        "34 · Gapless ranks",
+        "Rank distinct price levels. Verify the two products at 499 share a rank."
+      ],
+      [
+        "35 · Tie breaker",
+        "Choose the lowest product ID within each tied stock level."
+      ],
+      [
+        "36 · Previous paid day",
+        "Calculate days since the previous paid order for each buyer. First observations are NULL."
+      ],
+      [
+        "37 · Cumulative sales",
+        "Show running paid revenue by date. The final gross amount on A is 6646."
+      ],
+      [
+        "38 · Moving mean",
+        "Compute the two-order trailing mean of gross order totals using day and order ID."
+      ],
+      [
+        "39 · Weighted price",
+        "Compute paid gross divided by total units sold before refunds. Explain why averaging prices can differ."
+      ],
+      [
+        "40 · Returns share",
+        "Calculate refund value as a percentage of gross sales. Dataset C has zero returns."
+      ],
+      [
+        "41 · Safe insert",
+        "In Edit A add size XL with zero. Verify the next fresh run has no XL."
+      ],
+      [
+        "42 · Atomic deduction",
+        "Deduct three S only if available. Compare Edit A and Edit C."
+      ],
+      [
+        "43 · Transaction reversal",
+        "Delete inventory inside a transaction and roll back. Compare the original balances."
+      ],
+      [
+        "44 · Partial rollback",
+        "Update S, create a savepoint, delete L and roll back only the deletion."
+      ],
+      [
+        "45 · Transfer audit",
+        "Move one unit from M to L only when possible. Verify the sum is unchanged on all three fixtures."
+      ],
+      [
+        "46 · Constraint evidence",
+        "In the project, attempt to return more units than sold. Verify the trigger refuses the write."
+      ],
+      [
+        "47 · Index comparison",
+        "Run the project with and without the status and date index. Record the plan and result rows."
+      ],
+      [
+        "48 · Cursor paging",
+        "Fetch three products then continue from the last price and ID. Check that ties are neither lost nor duplicated."
+      ],
+      [
+        "49 · Customer reconciliation",
+        "Rebuild net revenue by customer. Cross-check the sum against the product-level report on A, B and C."
+      ],
+      [
+        "50 · Independent rebuild",
+        "Implement report.sql from an empty file. Pass all three datasets and explain how an unmatched return affects revenue."
+      ]
+    ]
+  },
+  {
+    "id": "sql-projects",
+    "title": "SQL · project briefs and assessments",
+    "link": "sql-store",
+    "sections": [
+      [
+        "Guided 01 · Results register",
+        "Read students. Add pass and distinction labels at 70 and 90 respectively. Sort by score descending then name. Verify 70 passes and 95 earns distinction on A. Add team summaries."
+      ],
+      [
+        "Guided 02 · Catalog browser",
+        "List available products, compute a display code and paginate by price and ID. Carry the last tuple into the next query. Check that both tied 499 products appear exactly once."
+      ],
+      [
+        "Guided 03 · Customer directory",
+        "Join customers to their referrers. Retain customers with no referrer. Add a count of direct referrals per person and confirm every person appears once."
+      ],
+      [
+        "Guided 04 · Order ledger",
+        "Combine orders with items. Multiply quantity by historical unit price and aggregate per order. Check that order 11 on A totals 2199 before refunds. Label unpaid rows."
+      ],
+      [
+        "Guided 05 · Returns desk",
+        "Join returns on the two line keys. Show sold, returned and retained units. Verify zero refunds for dataset C. Add a test for an excessive return in Workshop."
+      ],
+      [
+        "Guided 06 · Calendar report",
+        "Build a recursive calendar from January through March. Count orders by status in every month. Validate the total against a separate COUNT and verify March is empty on A."
+      ],
+      [
+        "Guided 07 · Demand forecast",
+        "Calculate kept units by product from paid orders. Compare with current stock and produce replenishment quantities. Test a product with zero stock and one with no sales. State the forecast assumptions."
+      ],
+      [
+        "Guided 08 · Warehouse transfer",
+        "Write a guarded transaction moving S to L. Verify before and after totals and simulate a shortage. Add a savepoint for an optional adjustment and roll back only that part."
+      ],
+      [
+        "Guided 09 · Schema workshop",
+        "In the exported schema add a suppliers table, a unique name and a product reference. Insert two suppliers. Verify an invalid reference fails and that an unassigned product still appears in the catalog."
+      ],
+      [
+        "Guided 10 · Plan investigation",
+        "Use the project plan output to identify a scan and sort. Compare the supplied index with one beginning with day. Preserve the result set. Describe the storage and write costs of both indexes."
+      ],
+      [
+        "Checkpoint 1 · Data accuracy",
+        "Create a catalog summary with stock counts, missing values, tie-safe order and a range filter. Award five points per feature after checking a second dataset."
+      ],
+      [
+        "Checkpoint 2 · Join accuracy",
+        "Build a customer report with paid order count, gross value, refunds and net. Award five points each for retaining nonbuyers, correct grain, correct price basis and independent reconciliation."
+      ],
+      [
+        "Checkpoint 3 · State changes",
+        "Compare three inventory fixtures. Award five points each for guarded writes, conservation, a working rollback and a rejected constraint violation."
+      ],
+      [
+        "Final 1 · THREADLY sales audit",
+        "Edit report.sql and run CHECK in Workshop. Reconcile revenue by two independent dimensions. Explain the effect of excluding cancelled orders and show how a composite index changes the query plan."
+      ],
+      [
+        "Final 2 · Library circulation",
+        "Create books, copies, members and loans in a new local SQLite project. Enforce unique active loans per copy. Test checkout, failed double checkout, return and overdue reports with a fixed date."
+      ],
+      [
+        "Final 3 · Student progress",
+        "Design students, modules and attempts. Rank each student’s best score per module, report unfinished modules and list progress by month. Include ties, a repeated attempt and a student without activity."
+      ],
+      [
+        "Final scoring",
+        "Assign 20 points each for schema integrity, correct results, edge cases, transaction safety and a reproducible explanation of the query plan. Aim for 85 or above and fix incorrect totals before proceeding."
+      ]
+    ]
+  },
+  {
+    "id": "sql-reference",
+    "title": "SQL · quick reference",
+    "link": "sql-rows",
+    "sections": [
+      [
+        "Table map",
+        "students stands alone. customers.referrer points back to customers.id. orders.customer_id refers to customers.id. items.order_id links to orders.id and items.product_id to products.id. returns references both item keys. inventory is a separate size practice table."
+      ],
+      [
+        "Result format",
+        "Use a spaced vertical bar between columns, a new line between rows and NULL for missing values. The report omits headings. A query matching no rows yields empty output."
+      ],
+      [
+        "Read order",
+        "Start with FROM and JOIN, retain rows with WHERE, summarize using GROUP BY, retain groups with HAVING and calculate window values. Use an outer query to filter a window result. Add ORDER BY before LIMIT."
+      ],
+      [
+        "NULL",
+        "Test with IS NULL. COUNT(*) counts rows and COUNT(column) skips null values. COALESCE supplies a fallback. NULLIF protects a zero denominator. Use a real numerator to avoid integer truncation."
+      ],
+      [
+        "Joins",
+        "For a left join keep required child filters inside ON to preserve unmatched parents. Count a child key to get zero. Compare COUNT(*) with COUNT(DISTINCT order_id) to detect extra detail rows."
+      ],
+      [
+        "Windows",
+        "PARTITION BY resets a calculation. ORDER BY inside OVER defines the sequence. ROWS counts positions and RANGE includes peers. The final ORDER BY is still needed to guarantee presentation order."
+      ],
+      [
+        "Transactions",
+        "Use BEGIN and COMMIT to complete a group or ROLLBACK to reverse it. SAVEPOINT marks an intermediate state. An inventory SKU must be unique. Its integer qty must stay between 0 and 100. Edit mode prints the final snapshot."
+      ],
+      [
+        "Index plans",
+        "Run EXPLAIN QUERY PLAN in the project. Compare the same query and inputs before and after a change. A small fixture can illustrate a plan without proving a measurable production speedup."
+      ]
+    ]
+  },
+  {
+    "id": "typescript-mastery-guide",
+    "title": "TypeScript mastery checklist and THREADLY inventory",
+    "link": "ts-inventory",
+    "sections": [
+      [
+        "Before starting",
+        "Finish the JavaScript fundamentals first. Use Node and TypeScript 5.9.3 with tsc on PATH. CodeQuest uses strict checking, CommonJS output and the ES2020 library. Keep input and output wrappers in the new labs. Type one JSON value as input."
+      ],
+      [
+        "Work through each lesson",
+        "Read the type of x, predict the example, then solve without copying. Try a deliberately incompatible value and read the file position and error code. Explain whether each problem appears at compilation or runtime. The first two original labs have their own text input formats."
+      ],
+      [
+        "Checkpoint 1 · Chapters 1–4",
+        "Convert an unknown record into a tagged result. Explain a missing field, an explicit null and a falsy zero. Add an invalid assignment and identify the compiler message."
+      ],
+      [
+        "Checkpoint 2 · Chapters 5–10",
+        "Build a reusable getter with keyof. Write a generic class, a mapped type and two negative type tests. Explain why Pick and readonly alone do not remove or freeze runtime fields."
+      ],
+      [
+        "Checkpoint 3 · Chapters 11–14",
+        "Combine typed promises, validate external values and return explicit failure records. Compare two simulated searches finishing out of order. Split one function and its types into separate files."
+      ],
+      [
+        "Final · Chapter 15",
+        "Choose THREADLY TypeScript inventory in Workshop. Run main.ts with empty input for the reference checks. Read model.ts and checks.ts before implementing practice.ts. Change the import in main.ts to ./practice and rerun. Use sample.txt for a command stream."
+      ],
+      [
+        "Assess progress",
+        "Use the three linked resources for a quick reference, 50 independent challenges and 16 project briefs. Explain each solution and rebuild a week later. Automated results check emitted behavior. Human review is still needed for the requested design and type discipline."
+      ]
+    ]
+  },
+  {
+    "id": "typescript-challenges",
+    "title": "TypeScript · 50 independent challenges",
+    "link": "ts-inventory",
+    "sections": [
+      [
+        "1 · Literal modes",
+        "Allow only light and dark. Add an expected type error for blue."
+      ],
+      [
+        "2 · Safe quantity",
+        "Parse an unknown value and accept integers 1 to 5 only. Reject the text \"2\"."
+      ],
+      [
+        "3 · Tuple reversal",
+        "Reverse a [string, number, boolean] tuple and retain the exact reversed type."
+      ],
+      [
+        "4 · Zero default",
+        "Replace a missing discount with 10. Show that zero remains zero."
+      ],
+      [
+        "5 · Exhaustive traffic light",
+        "Add amber to a two-state switch. Verify the never check fails until amber is handled."
+      ],
+      [
+        "6 · Typed sum",
+        "Accept readonly numbers and return zero for an empty list. Verify push fails to compile."
+      ],
+      [
+        "7 · Default separator",
+        "Write a join helper. Use a comma by default and preserve a supplied empty separator."
+      ],
+      [
+        "8 · Optional callback",
+        "Report an error through a callback when provided. Calling without a listener must remain valid."
+      ],
+      [
+        "9 · Rest minimum",
+        "Require at least one numeric argument. Prove a zero-argument call fails to compile."
+      ],
+      [
+        "10 · Two-step pipeline",
+        "Compose a number-to-string function and a string-to-boolean function. Reject reversed composition."
+      ],
+      [
+        "11 · Generic head",
+        "Return the first element or undefined. Demonstrate precise inference for strings and numbers."
+      ],
+      [
+        "12 · Keyed access",
+        "Implement get with keyof. Test a valid name and an invalid nickname."
+      ],
+      [
+        "13 · Pair map",
+        "Map only the second half of a pair while preserving the first type."
+      ],
+      [
+        "14 · Nonempty tuple",
+        "Model a list with a required head and arbitrary tail. Reject an empty assignment."
+      ],
+      [
+        "15 · Longest label",
+        "Constrain a generic to length-bearing values. Keep the first argument on ties."
+      ],
+      [
+        "16 · Public projection",
+        "Project id and title from a larger record. Confirm JSON excludes internal notes."
+      ],
+      [
+        "17 · Required settings",
+        "Apply defaults to a Partial configuration. Reject an incomplete Required result."
+      ],
+      [
+        "18 · No mutation",
+        "Copy one nested field and verify the original value survives."
+      ],
+      [
+        "19 · Tagged response",
+        "Handle pending, success and failure. Ensure adding cancelled triggers an exhaustiveness check."
+      ],
+      [
+        "20 · Typed dictionary",
+        "Define a price per size. Remove one size and observe the missing-key diagnostic."
+      ],
+      [
+        "21 · Predicate audit",
+        "Write a string guard. Test null, false, 0, empty text and an array."
+      ],
+      [
+        "22 · Exact decimals",
+        "Parse 0.05 and 2.5 as paise. Reject 0.001."
+      ],
+      [
+        "23 · Version migration",
+        "Upgrade old names to labels without modifying the stored record."
+      ],
+      [
+        "24 · Safe raw list",
+        "Parse unknown JSON as an array of positive integers. Reject a mixed array."
+      ],
+      [
+        "25 · Optional access",
+        "Read an optional nested contact email. Return null on absence and preserve empty strings."
+      ],
+      [
+        "26 · Stack class",
+        "Make a generic stack with private storage. Pop on empty must return undefined."
+      ],
+      [
+        "27 · Custom iterator",
+        "Expose a countdown iterable. Verify two passes each start at the same value."
+      ],
+      [
+        "28 · Factory policy",
+        "Reject blank names in a factory with a private constructor."
+      ],
+      [
+        "29 · Strategy registry",
+        "Map three operations to compatible functions. Confirm omitting one key fails."
+      ],
+      [
+        "30 · Typed event bus",
+        "Bind the payload type to the event name. A count listener must reject a string."
+      ],
+      [
+        "31 · Immutable flags",
+        "Generate a boolean toggle type from all fields of a model and test an omitted flag."
+      ],
+      [
+        "32 · Key renaming",
+        "Turn first and last into getFirst and getLast. Provide actual runtime getters."
+      ],
+      [
+        "33 · Unpack arrays",
+        "Infer the item type of readonly arrays and fall back to never for nonarrays."
+      ],
+      [
+        "34 · Union filter",
+        "Keep only string members of a union. Verify a number assignment fails."
+      ],
+      [
+        "35 · Branded currency",
+        "Separate paise from rupees. Require a conversion at the payment boundary."
+      ],
+      [
+        "36 · Parallel lookups",
+        "Resolve a name and price together. Check the tuple retains string and number positions."
+      ],
+      [
+        "37 · Failure details",
+        "Run three promises with one rejection. Report its original index."
+      ],
+      [
+        "38 · Bounded queue",
+        "Run five delayed tasks in batches of two. Confirm no more than two run concurrently."
+      ],
+      [
+        "39 · Timeout policy",
+        "Represent a timeout as a tagged result. Demonstrate the delayed success cannot replace it."
+      ],
+      [
+        "40 · Latest result",
+        "Issue two searches and finish the first last. Display only the second result."
+      ],
+      [
+        "41 · Module extraction",
+        "Move parsing into parse.ts. Import the model with import type and inspect the emitted JavaScript."
+      ],
+      [
+        "42 · Declaration audit",
+        "Describe a small JavaScript helper in a declaration file. Test the declaration against its real output."
+      ],
+      [
+        "43 · Strict indexing",
+        "Compile with noUncheckedIndexedAccess. Handle an out-of-range index without a non-null assertion."
+      ],
+      [
+        "44 · Interface substitution",
+        "Replace a real clock with a fixed clock and prove elapsed time is deterministic."
+      ],
+      [
+        "45 · Diagnostic regression",
+        "Add three @ts-expect-error tests. Make one line valid and observe the unused directive."
+      ],
+      [
+        "46 · Stock boundary",
+        "Start at zero. Accept five and reject the sixth without changing the snapshot."
+      ],
+      [
+        "47 · Duplicate delivery",
+        "Replay a command with a normalized ID. Apply it only once across all sizes."
+      ],
+      [
+        "48 · Invalid retry",
+        "Submit an excessive withdrawal then correct it using the same ID. Accept the correction."
+      ],
+      [
+        "49 · Reconciliation",
+        "Compare two size snapshots and report additions and removals in deterministic order."
+      ],
+      [
+        "50 · Independent rebuild",
+        "Implement the ledger from model.ts alone. Pass the checks and add five cases of your own."
+      ]
+    ]
+  },
+  {
+    "id": "typescript-projects",
+    "title": "TypeScript · project briefs and assessments",
+    "link": "ts-inventory",
+    "sections": [
+      [
+        "Guided 01 · Grade report",
+        "Define a readonly mark list. Check 0–100, derive mean and count passes at 40. For [30,40,80] verify mean 50 and two passes. Model an empty mean as null."
+      ],
+      [
+        "Guided 02 · Size advisor",
+        "Use a literal size union and a Record of chest intervals. Validate centimetres, then match 90 to S, 95 to M and 100 to L using ranges 86–91, 92–97 and 98–103. Report out-of-range values."
+      ],
+      [
+        "Guided 03 · Address book",
+        "Define Contact and a public Pick. Insert by ID and apply a Partial patch. Verify the serialized public record omits the private note and that missing updates preserve the old name."
+      ],
+      [
+        "Guided 04 · Typed quiz",
+        "Use a tuple of three choices and a 0, 1 or 2 answer union. Score submitted choices. Test a perfect run, an incomplete attempt and an invalid index."
+      ],
+      [
+        "Guided 05 · Generic queue",
+        "Create Queue<T> with private items, enqueue and dequeue. Handle undefined on empty. Test FIFO order and reject the wrong element type at compile time."
+      ],
+      [
+        "Guided 06 · Price calculator",
+        "Parse rupee strings into branded paise. Multiply by quantities and apply one delivery policy to the subtotal. Verify 0.10 plus 0.20 gives exactly 30 paise."
+      ],
+      [
+        "Guided 07 · Event log",
+        "Define a tagged union for open, update and close. Reject updates after close. Add an exhaustive switch and a replay test with a duplicate event."
+      ],
+      [
+        "Guided 08 · Async dashboard",
+        "Run three typed data sources with one rejected promise. Keep the two successful values, report the failed source and allow a deterministic retry with a fake provider."
+      ],
+      [
+        "Guided 09 · Settings importer",
+        "Read unknown JSON and support two versions. Convert to Required settings and reject unknown versions. Verify a stored false flag survives normalization."
+      ],
+      [
+        "Guided 10 · Catalog modules",
+        "Split data, validation and search into modules. Compile with strict checking. Filter by size then rank by price. Test ties, missing sizes and no mutation of source data."
+      ],
+      [
+        "Checkpoint 1 · Function contracts",
+        "Build a numeric receipt formatter. Award five points each for valid input checks, precise signatures, correct rounding and four independently specified cases."
+      ],
+      [
+        "Checkpoint 2 · Reusable components",
+        "Build a generic record index. Award five points each for safe keys, duplicate handling, absent keys and compile-time misuse tests."
+      ],
+      [
+        "Checkpoint 3 · Failure handling",
+        "Implement a versioned async loader. Award five points each for an unknown boundary, typed outcomes, recovery and stale-result protection."
+      ],
+      [
+        "Final 1 · THREADLY inventory",
+        "Build practice.ts using model.ts and checks.ts. Handle stock caps, size isolation, normalized IDs and failed retries. Export, compile and demonstrate both successful and rejected commands."
+      ],
+      [
+        "Final 2 · Course planner",
+        "Use typed course IDs, prerequisite edges and enrollment events. Reject missing prerequisites and cycles. Restore a versioned record, test a failed import and produce a deterministic study order."
+      ],
+      [
+        "Final 3 · Library service",
+        "Separate book and loan modules. Validate commands, reject double lending, support idempotent returns and run asynchronous availability checks. Demonstrate replay of a saved event log."
+      ],
+      [
+        "Final rubric",
+        "For each final assign 20 points each for model precision, input validation, state correctness, failure handling and reproducible tests. Aim for at least 85. Correct every case of lost or duplicated records."
+      ]
+    ]
+  },
+  {
+    "id": "typescript-reference",
+    "title": "TypeScript · quick reference",
+    "link": "ts-unknown",
+    "sections": [
+      [
+        "Inference",
+        "let n = 1 infers number. const n = 1 keeps the literal. Use a union for a finite set of states, a tuple for fixed positions and readonly arrays for nonmutating callers."
+      ],
+      [
+        "Narrowing",
+        "Start external values at unknown. Check null first, then typeof, Array.isArray, in or a trusted predicate. Prefer explicit validation to unsupported assertions. A never assignment can check exhaustiveness."
+      ],
+      [
+        "Reusable types",
+        "T connects positions. K extends keyof T restricts keys. T[K] reads the corresponding type. Partial makes fields optional, Required removes optional markers and Record maps keys to values."
+      ],
+      [
+        "Type transformations",
+        "Pick selects keys. Omit excludes them. A mapped type visits keys with in. A conditional type uses T extends U ? A : B. Infer captures a matched type. These operations create no runtime data."
+      ],
+      [
+        "Promises and modules",
+        "Promise<T> describes the eventual value. Awaited<T> describes the result of awaiting. Use import type for types and normal imports for values. A declaration file cannot install an implementation."
+      ],
+      [
+        "Compiler diagnostics",
+        "TS2322 means an assignment is incompatible. TS2339 means the requested member is unavailable. TS18046 means a value is unknown. First inspect the inferred type, then add evidence or fix the contract."
+      ],
+      [
+        "Project setup",
+        "Run tsc --version, then tsc -p . from the extracted project folder. Use node out/main.js < sample.txt in a POSIX shell. Workshop compiles root main.ts and imported modules using fixed options. It ignores project tsconfig files."
+      ]
+    ]
+  },
+  {
+    "id": "javascript-challenges",
+    "title": "JavaScript · 50 independent practice challenges",
+    "link": "js-checkout",
+    "sections": [
+      [
+        "Practice method",
+        "These are independent tasks. Write your own tests before coding. For each task record the example, a boundary input and one invalid input. Explain what the result should be and compare it with the program."
+      ],
+      [
+        "1 · Type audit",
+        "Classify each value as null, array or its typeof string. For [null,[],0] expect null, array, number as labels."
+      ],
+      [
+        "2 · Numeric admission",
+        "Accept only nonblank finite numeric strings. Check that \" 5 \" passes and \"5px\" fails."
+      ],
+      [
+        "3 · Time conversion",
+        "Convert nonnegative seconds to padded hh:mm:ss. For 3661 expect 01:01:01."
+      ],
+      [
+        "4 · Clock wrap",
+        "Move a 24-hour clock forward or backward by signed hours. From 1 minus 3 expect 22."
+      ],
+      [
+        "5 · Digit count",
+        "Count decimal digits without string conversion. Check zero has one digit and −302 has three."
+      ],
+      [
+        "6 · Prime filter",
+        "Keep primes from a list. From [−3,0,1,2,4,7] keep 2 and 7."
+      ],
+      [
+        "7 · Fizz rule",
+        "Return F for multiples of 3, B for 5 and FB for both. Verify 15 gets only FB."
+      ],
+      [
+        "8 · First repeat",
+        "Return the first value encountered twice. In [3,2,2,3] return 2."
+      ],
+      [
+        "9 · Longest run",
+        "Count the longest consecutive equal run. For [1,1,2,2,2,1] expect 3."
+      ],
+      [
+        "10 · Balanced signs",
+        "Return positive, negative and zero counts. For [1,−2,0,0] return [1,1,2]."
+      ],
+      [
+        "11 · Closure pair",
+        "Create two independent counters, increment the first twice and the second once. Verify 2 and 1."
+      ],
+      [
+        "12 · Compose three",
+        "Pass a value through increment, doubling and squaring. Starting at 2 should yield 36."
+      ],
+      [
+        "13 · Limit calls",
+        "Wrap a function so it executes only twice and then returns null. Count actual calls."
+      ],
+      [
+        "14 · Rest average",
+        "Compute the mean of any number of arguments. Return null for no arguments."
+      ],
+      [
+        "15 · Palindrome",
+        "Ignore spaces and case when testing a phrase. Verify Never odd or even."
+      ],
+      [
+        "16 · Code-point reversal",
+        "Reverse A😀B without splitting the emoji. Explain why combined accents remain a separate problem."
+      ],
+      [
+        "17 · Initials",
+        "Take initials from trimmed space-separated words. Ada Lovelace becomes AL. Handle blank text."
+      ],
+      [
+        "18 · Unique intersection",
+        "Keep distinct values common to two lists in first-list order. [3,3,1,2] and [1,3] yield [3,1]."
+      ],
+      [
+        "19 · Frequency ties",
+        "Return all most frequent values in first-seen order. [2,1,2,1,0] yields [2,1]."
+      ],
+      [
+        "20 · Chunking",
+        "Split a five-item list into groups of two. Verify lengths 2, 2 and 1. Reject zero size."
+      ],
+      [
+        "21 · Range queries",
+        "Build prefix sums once. For [4,3,2] verify the half-open range [1,3) sums to 5."
+      ],
+      [
+        "22 · Peak window",
+        "Return the earliest starting index of the best two-item sum. For [1,3,1] expect 0."
+      ],
+      [
+        "23 · Two-pointer merge",
+        "Merge sorted arrays while removing duplicates. [1,2] and [2,3] give [1,2,3]."
+      ],
+      [
+        "24 · Matrix diagonal",
+        "Sum both diagonals of a square matrix once per cell. For rows 1–3, 4–6, 7–9 expect 25."
+      ],
+      [
+        "25 · Pair indices",
+        "Return indices of two entries adding to the target. For [4,4] and 8 expect [0,1]."
+      ],
+      [
+        "26 · Safe patch",
+        "Apply only permitted profile fields. Verify an update cannot change id and can clear a display name."
+      ],
+      [
+        "27 · Inventory diff",
+        "Compare two maps and label additions and removals. An SKU present only yesterday must appear as removed."
+      ],
+      [
+        "28 · Grouped sizes",
+        "Group by SKU and retain distinct sizes in first-seen order. M, S, M becomes M, S."
+      ],
+      [
+        "29 · Numeric tie break",
+        "Order products by price then ascending SKU. Confirm equal prices preserve that second rule."
+      ],
+      [
+        "30 · Circular buffer",
+        "Retain only the latest three messages. After A through E expect C, D, E."
+      ],
+      [
+        "31 · Request pool",
+        "Process six delayed tasks with at most two active. Track the peak and verify output order."
+      ],
+      [
+        "32 · Retry schedule",
+        "List exponential delays starting at 100 ms, capped at 500 ms. First four should be 100, 200, 400, 500."
+      ],
+      [
+        "33 · Mixed results",
+        "Use allSettled to separate fulfilled zero from rejection. Keep source indices in both lists."
+      ],
+      [
+        "34 · Timeout cleanup",
+        "Race a resolved promise against a timer. Clear the timer and verify its callback never fires."
+      ],
+      [
+        "35 · Latest query",
+        "Resolve search B before earlier search A. The displayed result must remain B."
+      ],
+      [
+        "36 · Page cursor",
+        "Read batches until a missing next cursor. Reject repeated cursors to prevent a loop."
+      ],
+      [
+        "37 · UTC boundary",
+        "Compare 23:59:59Z with the next second. Confirm the UTC date changes."
+      ],
+      [
+        "38 · Strict price",
+        "Convert 12.9 to 1290 paise. Reject 12.999 and leading negative signs."
+      ],
+      [
+        "39 · Stable event log",
+        "Apply unique event IDs once. Adding 5 twice with the same ID changes the balance by 5."
+      ],
+      [
+        "40 · Tree depth",
+        "Find the deepest level of a nested tree. A root alone has depth one and a null tree zero."
+      ],
+      [
+        "41 · Live filter",
+        "Filter a local catalog as text changes. Clearing the query must restore all products."
+      ],
+      [
+        "42 · Accessible status",
+        "Announce the count in a polite live region after a filter. Check the empty result has a readable message."
+      ],
+      [
+        "43 · Delegated removal",
+        "Remove an item by clicking an icon inside its button. Confirm adjacent items remain."
+      ],
+      [
+        "44 · Focus recovery",
+        "Delete the last visible row. Focus should return to a useful control, verified with the keyboard."
+      ],
+      [
+        "45 · Save validation",
+        "Load a record with an unsupported version and display a recoverable empty state."
+      ],
+      [
+        "46 · Size separation",
+        "Add Dune S and Dune M. Removing one must preserve the other."
+      ],
+      [
+        "47 · Stock boundary",
+        "Try adding a sixth identical item. Verify five remain and the action produces feedback."
+      ],
+      [
+        "48 · Delivery threshold",
+        "Check delivery on 0, 149999 and 150000 paise. Expected fees are 0, 5000 and 0."
+      ],
+      [
+        "49 · Offline reload",
+        "Disable network access and reload the local catalog. Confirm all three illustrations and prices remain available."
+      ],
+      [
+        "50 · Independent rebuild",
+        "Recreate the bag from the contract without reading cart.js. Run the supplied suite, add five tests and explain one bug you found."
+      ]
+    ]
+  },
+  {
+    "id": "javascript-projects",
+    "title": "JavaScript · guided projects and final assessments",
+    "link": "js-checkout",
+    "sections": [
+      [
+        "Guided 01 · Grade book",
+        "Accept a JSON list of integer marks. Check each is 0 through 100. Calculate count, mean and pass count at 40. Make the empty mean null. For [39,40,71] verify three scores, mean 50 and two passes. Add a grade histogram without changing the input."
+      ],
+      [
+        "Guided 02 · Unit converter",
+        "Build pure functions for centimetres to metres and Celsius to Fahrenheit. Put them in units.js. Dispatch by a unit key in main.js. Verify 250 cm gives 2.5 m and −40°C gives −40°F. Reject blank input. Add a round-trip test with a small tolerance."
+      ],
+      [
+        "Guided 03 · Text index",
+        "Read a paragraph, normalize ASCII case, split into words and count with Map. Sort by frequency descending then word ascending. For “red blue red” return red twice and blue once. Preserve original input. Explain what changes for multilingual text."
+      ],
+      [
+        "Guided 04 · Attendance tracker",
+        "Represent each day by a Set of student IDs. Make duplicate check-ins harmless. Return the union and the IDs attending every day. For [A,B] and [B,C] check that only B attended both. Add a day with no attendees."
+      ],
+      [
+        "Guided 05 · Expense journal",
+        "Store amounts as integer paise. Parse text with at most two decimals. Group entries by category and derive the grand total. Two entries of 0.10 and 0.20 in one category must total 30 paise. Report malformed rows by index."
+      ],
+      [
+        "Guided 06 · Reading queue",
+        "Write enqueue, serve and undo. Use a read cursor and a stack of successful actions. Serve A then undo and confirm A is next again. Test an empty queue. Explain when consumed entries can safely be discarded."
+      ],
+      [
+        "Guided 07 · Stock module",
+        "Export a Stock class from inventory.js. Keep counts private and validate each signed change. Run assertions in main.js. From 4 units reject −5 then accept −4. Verify that the failed operation had no effect. Add a second independent product."
+      ],
+      [
+        "Guided 08 · Local quiz",
+        "Create three questions with choices and correct indices. Render one question at a time with labelled radio buttons. Prevent empty submissions. Track score once per question. A perfect run gives 3/3. Restart and confirm stale selections disappear."
+      ],
+      [
+        "Guided 09 · Async search",
+        "Create two local promise-returning searches with different delays. Use a request counter and render only the current result through textContent. Start red then blue, finish blue first. The view must stay blue. Add a current-request failure and a retry button."
+      ],
+      [
+        "Guided 10 · Storage migration",
+        "Read an older saved list of product IDs. Convert it into a versioned array of objects with grouped quantities. Reject unsupported versions. Save and reload the result. Two A items should restore as one line with quantity two. Test corrupt text and disabled storage."
+      ],
+      [
+        "Checkpoint 1 · Receipt calculator",
+        "After functions and arrays, read price strings and quantities, validate each row and print subtotal and count. Test empty input, zero, invalid precision and repeated products. Award five points each for correct arithmetic, validation, separation into functions and four passing tests."
+      ],
+      [
+        "Checkpoint 2 · Catalog engine",
+        "After collections and modules, index products by SKU, reject duplicates, filter by size and rank by price without mutation. Test ties, missing sizes and a repeated query. Award five points each for indexing, filtering, stable ordering and immutability evidence."
+      ],
+      [
+        "Checkpoint 3 · Async inventory",
+        "After browser work, load three mock inventory sources with one failure. Retain successful rows, display a retry action, prevent stale results and expose loading status. Award five points each for partial success, error recovery, race handling and keyboard access."
+      ],
+      [
+        "Final 1 · THREADLY shopping bag",
+        "Extract the Workshop project. Implement practice.js, pass node main.js practice and then rebuild view.js independently. Verify delivery, distinct sizes, stock caps and restoration. Demonstrate keyboard operation. Explain why prices come from the catalog. Keep saved test evidence and screenshots."
+      ],
+      [
+        "Final 2 · Study planner",
+        "Build a local planner with due dates, priorities, a filter and a completion history. Use a reducer, a versioned save and a UTC date utility. Handle leap day and corrupt saves. Demonstrate that undo survives a filter change and that equal priorities keep predictable order. Provide a test script and usage guide."
+      ],
+      [
+        "Final 3 · Library dashboard",
+        "Implement independent books and loans modules plus an accessible search and returns view. Simulate delayed results and partial failures. Reject double loans, apply repeated returns only once and recover from malformed data. Test two overlapping searches. Supply architecture notes and a reproducible demo."
+      ],
+      [
+        "Final scoring",
+        "For each final award 20 points each for the data model, correct transitions, accessible interface, failure recovery and independently written tests. Require evidence for every award. Aim for 85/100 and retest every lost or duplicated record before moving on."
+      ]
+    ]
+  },
+  {
+    "id": "javascript-reference",
+    "title": "JavaScript · quick reference",
+    "link": "js-start",
+    "sections": [
+      [
+        "Input and output",
+        "Read one JSON value with JSON.parse(text). Print structured output with console.log(JSON.stringify(result)). A printed string from console.log differs from a JSON string with its surrounding quotes."
+      ],
+      [
+        "Decisions",
+        "Use === for strict equality, ?? for missing values, ?. for optional access and Number.isFinite for finite numbers. Check the empty string before numerical conversion."
+      ],
+      [
+        "Data",
+        "Use slice for a copy, map for transformation, filter for selection, find for the first match and reduce with an initial value for aggregation. Sort a copy with (a,b) => a-b for numbers."
+      ],
+      [
+        "Collections",
+        "Use new Set(values) for uniqueness and new Map() for keyed records. Test membership with has. Use Object.entries for own enumerable string keys. Spread is shallow."
+      ],
+      [
+        "Functions",
+        "Use a closure for private local state. Bind an ordinary method when passing it as a callback that needs its receiver. A block-bodied arrow requires an explicit return."
+      ],
+      [
+        "Promises",
+        "Use all when every result matters, allSettled for independent outcomes, any for the first fulfillment and race for the first settlement. Use finally for cleanup. Empty any rejects and empty race stays pending."
+      ],
+      [
+        "Browser",
+        "Use querySelector to locate elements and textContent for text. Handle submit on the form. Delegate clicks with closest and a containment check. Validate restored data and handle unavailable storage."
+      ],
+      [
+        "Verification",
+        "Test a normal case, an exact boundary, an empty value and a rejected update. Check the original state after a failed action. A correct output alone cannot prove the intended algorithm was used."
+      ]
+    ]
+  },
+  {
+    "id": "javascript-mastery-guide",
+    "title": "JavaScript mastery checklist and THREADLY cart",
+    "link": "js-checkout",
+    "sections": [
+      [
+        "Start here",
+        "Use Learn → JavaScript. Read the example, predict the console output and run the coding mission. In the new labs, type one JSON value in custom input, such as [4,2] or \"Mira\". The starter reads it as x and prints the returned value. Keep both wrapper lines. Earlier labs have their own input formats."
+      ],
+      [
+        "1 · Trace a program",
+        "Track type and value separately for \"2\"+3 and Number(\"2\")+3. Trace digit extraction for 302 and zero. Rewrite the loop as a function, explain the termination condition and test a negative number."
+      ],
+      [
+        "2 · Design a data pipeline",
+        "Take a list of product records. Reject missing SKUs, group sizes by SKU, remove duplicate sizes and sort prices numerically. Confirm the source array remains unchanged. Explain how object identity affects duplicate detection."
+      ],
+      [
+        "3 · Protect state",
+        "Build an inventory class with a private count. Write down its invariants before implementing add and remove. Produce tests for zero stock, an exact sellout and a rejected sale. Then make a repeatable generator of available sizes."
+      ],
+      [
+        "4 · Split modules",
+        "Create prices.js exporting a shipping function with module.exports. In main.js use require(\"./prices.js\") and assert outcomes for 0, 149999 and 150000 paise. Run main.js in Workshop. Repeat using an ES module pair outside Workshop."
+      ],
+      [
+        "5 · Diagnose asynchronous work",
+        "Predict the order of synchronous logs, Promise handlers and a zero-delay timer. Compare Promise.all and allSettled with one rejection. Simulate two searches finishing in reverse order and discard stale data. Repeat with a batch size of two."
+      ],
+      [
+        "6 · Build the browser version",
+        "Open Workshop → THREADLY JavaScript cart. Export and extract the ZIP. Edit practice.js beside starter.html. Implement change, totals and restore. Rebuild view.js in a copy with keyboard-accessible buttons, event delegation and a live status region. Use the reference index.html only after your own attempt."
+      ],
+      [
+        "Assessment · 100 points",
+        "Award 10 points for each demonstrated result. Check loop termination, numeric conversion, immutable updates, collection ordering, independent module tests, rejection handling, stale-result protection, per-size quantities, delivery boundaries and accessible recovery after reload. Aim for 90 or above and fix every incorrect total. Repeat a week later without the reference."
+      ],
+      [
+        "Scope",
+        "Node evaluates the language labs. DOM and network exercises use test data there. Complete the actual browser work in the exported project. Web Studio deliberately excludes active scripts. Frameworks, deployment, advanced browser profiling and live service integration need further practice."
+      ]
+    ]
+  },
+  {
+    "id": "css-mastery-guide",
+    "title": "CSS mastery checklist and THREADLY project",
+    "link": "css-shop",
+    "sections": [
+      [
+        "Setup",
+        "Complete HTML first. In the CSS lab open Preview CSS to apply your draft to a small storefront. Try 320, 359, 360 and 800 pixels. The viewport setting changes the iframe width. Use the exported site for print and full browser testing."
+      ],
+      [
+        "Read the reports",
+        "Selectors lists selector paths. Properties lists names in order. Clear custom input to see the complete report. A spaced slash separates an outer group from its rule. For example @media print / nav means @media print { nav { display: none; } }. Keep the requested rule order, values and internal spaces. Equivalent alternatives can receive different reports."
+      ],
+      [
+        "1 · Explain a conflict",
+        "Apply conflicting colors from a type, a class and two named layers. Predict the winner before inspecting computed styles. Explain one inherited value and why a directly applied declaration beats inheritance. Repeat with the two layers reversed."
+      ],
+      [
+        "2 · Calculate before styling",
+        "Sketch two columns with a 24px gap inside 624px. Allocate one third and two thirds of the remaining width. Verify 200px and 400px in browser tools. Add padding and compare both box models. Test an unbroken 60-character title."
+      ],
+      [
+        "3 · Choose a layout",
+        "Build the navigation with flex wrap and the catalog with grid. Explain how the main axis differs from two-dimensional tracks. Replace the catalog with a sidebar version. Make a container query respond to the sidebar while the viewport stays unchanged."
+      ],
+      [
+        "4 · Verify interaction",
+        "Use Tab to find each link and Enter to activate it. Test zoom at 200%, print preview, reduced motion and grayscale. Check the page with real content, different title lengths and at least two browsers. Record each failure and retest after fixing it."
+      ],
+      [
+        "5 · Independent capstone",
+        "In Workshop choose THREADLY, export ZIP and extract it. Open starter.html, edit practice.css and refresh. Compare index.html only after an independent attempt. Add a fourth product and defend your breakpoint choices."
+      ],
+      [
+        "Rubric · 100 points",
+        "Award 10 points per demonstrated item. Check cascade prediction, box arithmetic, flexible navigation, responsive tracks, usable 320px layout, readable zoom, keyboard focus, motion preferences, print legibility and a fourth card. Aim for 90 or more. Fix all inaccessible links and clipped content regardless of score. Rebuild the design from a blank stylesheet a week later."
+      ]
+    ]
+  },
+  {
+    "id": "html-mastery-guide",
+    "title": "HTML mastery checklist and campus project",
+    "link": "html-campus",
+    "sections": [
+      [
+        "How to study",
+        "Start with a plain text editor and a browser. Save index.html in UTF-8. Read each example, predict the report and build the mission without copying. Run shows opening tags and text, including title text. Type Structure or Attributes in custom input for detailed reports. Submit expects explicit end tags for non-void elements and exactly the requested attributes. Attribute order is flexible."
+      ],
+      [
+        "1 · Plan a page",
+        "Write a document for a club. Explain the difference between the browser tab and the visible heading. Build a contents list with two working fragment links and a return link. Break one target and explain why it fails."
+      ],
+      [
+        "2 · Publish useful information",
+        "Use landmarks, a dated article and contact information. Include one informative image and one decorative image. Disable images and check that a visitor can still find the venue. For video, provide captions and a transcript. Use local assets you own."
+      ],
+      [
+        "3 · Explain the data",
+        "Build a schedule with a caption and row and column headers. Pick a cell and name both headers. Add a second room, then decide whether separate tables would be easier to navigate."
+      ],
+      [
+        "4 · Model a submission",
+        "Build a search form with a visible label, two radio options and an optional checkbox. Predict the submitted keys for three choices. In a local browser compare your prediction with Array.from(new FormData(document.querySelector(\"form\")).entries()). Use dummy values. Change disabled to readonly on a text field and explain the difference."
+      ],
+      [
+        "5 · Check accessibility",
+        "Use only Tab, Shift+Tab, Enter, Space and arrow keys to operate your page. Check visible focus and the skip link. Inspect names and descriptions in browser accessibility tools. Test at 200% zoom and with a screen reader. Record browser, device, outcome and fixes."
+      ],
+      [
+        "6 · Build Campus Code Day",
+        "Start with a blank folder. Create index.html and schedule.html with unique titles, navigation in both directions, a linked timetable, grouped session choices, reset button and FAQ. Keep booking offline. Then export the HTML capstone from Workshop and compare. Media playback, resource loading, scripts and actual browser behavior require independent testing."
+      ],
+      [
+        "Score your independent project",
+        "Award 20 points per group. Give 10 for each demonstrated check. Structure covers logical headings and meaningful landmarks. Navigation covers working links and current-page indication. Data covers captions and header associations. Controls cover label activation and radio grouping. Access covers keyboard operation and zoom without content loss. Aim for 90/100 with no broken routes or unlabeled controls. Repeat with a different site after a week."
+      ]
+    ]
+  },
+  {
+    "id": "java-mastery-guide",
+    "title": "Java mastery checklist: Java 21 core and applied engineering",
+    "link": "java-capstone",
+    "sections": [
+      [
+        "Path and prerequisites",
+        "Work through the nine chapters in order. Use JDK 21 for records, exhaustive pattern switch and AutoCloseable ExecutorService. Predict every output before running, implement lab independently, test boundary values and explain the mechanism. Core completion is separate from your learning progress."
+      ],
+      [
+        "Checkpoint 1 — types and control flow (100 points)",
+        "Explain primitive types, reference values, widening/overflow and numeric division. Build a command-line menu using Scanner, switch, loops, a static method and overloads. Test zero, negative and bounds. Score 25 each for types, control flow, methods and independent tests."
+      ],
+      [
+        "Checkpoint 2 — arrays and object design (100 points)",
+        "Implement array copy, matrix and StringBuilder tasks; inspect UTF-16 counts. Design immutable value objects, constructor validation, encapsulated fields, overriding, abstract types and interface injection. Show equals/hashCode consistency. Score 25 each for data representation, state invariants, polymorphism and tests."
+      ],
+      [
+        "Checkpoint 3 — generics and collections (100 points)",
+        "Build generic Box and bounded method, then choose ArrayList, sets, maps, deque and priority queues. Explain type erasure, PECS, comparison overflow and ordering. Independently test duplicates, empty inputs, key equality and removal. Score 25 each for generic safety, collections, contracts and tests."
+      ],
+      [
+        "Checkpoint 4 — reliability and APIs (100 points)",
+        "Handle checked/unchecked exceptions, validate inputs, and use try-with-resources. Read/write bounded UTF-8 text, use regex validation, LocalDate and BigDecimal. Explain Optional and avoid null mishandling. Score 25 each for error contracts, lifecycle, API correctness and invalid-input tests."
+      ],
+      [
+        "Checkpoint 5 — modern Java and concurrency (100 points)",
+        "Implement enum and record, sealed interface plus Java 21 exhaustive switch, lambdas, map/filter/reduce and grouped collector. Use one joined worker, synchronized counter and bounded executor with Future; explain happens-before, atomicity and cleanup. Score 25 each for modern types, functional pipelines, concurrency contracts and independent tests."
+      ],
+      [
+        "Checkpoint 6 — applied engineering (100 points)",
+        "Open My Workshop and choose Java inventory service. Read Product.java, Inventory.java, Commands.java, InventoryTests.java and Main.java. Run TEST, then independently rebuild and add order history or a discount strategy. Check duplicate IDs, rejects, stock boundaries, integer cents overflow and snapshot immutability. Use README rubric; target 85+ without state corruption. Self-assessed, not certification."
+      ],
+      [
+        "Professional extension",
+        "Use JAVA_EXTERNAL_PRACTICE.md for packages, modules, Maven/Gradle, JUnit, debugger, logging, database and web service practice in trusted external JDK environments. Sandbox blocks network and subprocesses; no framework packages bundled. Bounded concurrency labs are not a production concurrency guarantee."
+      ]
+    ]
+  },
+  {
+    "id": "dsa-mastery-guide",
+    "title": "DSA mastery checklist: analysis, implementation and applied algorithms",
+    "link": "dsa-route-capstone",
+    "sections": [
+      [
+        "Study strategy and prerequisites",
+        "Finish the C, C++ or Python fundamentals first. Work through all ten chapters. For every algorithm: state the input contract and invariant, trace an edge case by hand, write a solution without looking, test worst-case structure, analyze time and auxiliary space, and solve the revision question. New introductory pointer labs use C, most newer algorithm labs Python, and retained examples include C++. Port representative algorithms between languages."
+      ],
+      [
+        "Checkpoint 1 — foundations and arrays (100 points)",
+        "Count operations for triangular loops, halving, recursion and resizes. Implement array insertion/deletion in C, binary search bounds, prefix and difference queries, Kadane and sliding windows. Explain why the window assumption matters; predict outputs for duplicate, negative and empty inputs. Score 25 each for trace, implementation, correctness argument and independent tests."
+      ],
+      [
+        "Checkpoint 2 — sorting and linear structures (100 points)",
+        "Implement bubble, insertion, selection, merge, quick and counting/radix sorts; compare stability, time and auxiliary memory. Build a singly linked list in C, reverse links, detect a cycle, build circular FIFO and compare monotonic stack/deque outputs with brute force. Score 25 each for sorting, pointer invariants, queue/stack and tests."
+      ],
+      [
+        "Checkpoint 3 — hashing, trees and range structures (100 points)",
+        "Implement chaining, traversals, BST insertion/deletion, AVL rotations, heap, trie and union-find. Explain query/update tradeoffs in Fenwick, segment and sparse tables. Compare 100 synthetic range queries against a direct scan. Describe B-tree search and study split/borrow/merge separately. Score 25 each for invariants, implementation, structure choice and tests."
+      ],
+      [
+        "Checkpoint 4 — graph algorithms (100 points)",
+        "Build a directed and undirected graph. Trace BFS/DFS, topological ordering, bipartite checks, SCCs, Dijkstra, Bellman–Ford, Floyd–Warshall, Kruskal, Prim, bridges and flow. Verify reachable negative-cycle detection, disconnected graphs, parallel edges and zero weights. Score 25 each for representation/traversal, shortest paths, graph optimization and tests."
+      ],
+      [
+        "Checkpoint 5 — optimization and strings (100 points)",
+        "Derive recurrences for coin change, knapsack, edit distance and interval DP. Solve a backtracking and weighted scheduling task, justify complexity, and compare KMP and verified rolling hash with naive matching on overlapping strings. Explain certificates and the difference between finding and checking a solution. Score 25 each for transitions, constraints, string algorithms and independent proof/testing."
+      ],
+      [
+        "Checkpoint 6 — applied mastery (100 points)",
+        "Open My Workshop and choose DSA route planner. Read graph.py, commands.py, tests_routes.py and main.py; rebuild it independently. Run TEST, compare distances to Bellman–Ford, add label validation or multi-source routing, and test a novel graph. Use the rubric in README. Target 85+ on each checkpoint with no known correctness bug. Self-assessed; not a certificate."
+      ],
+      [
+        "University and interview transfer",
+        "For your C-based DSA classes, practice array operations, struct-based list nodes, stack and queue using fixed arrays, and tree traversal with pointer diagrams. Translate the Python implementations and record memory ownership explicitly. Review DSA_ADVANCED_PRACTICE.md for pseudocode, extra independent tasks, complexity proof practice and subjects outside this scope."
+      ],
+      [
+        "Beyond this path",
+        "This is a scoped undergraduate and practical algorithms path, not every known algorithm. B-tree insertion/deletion, red-black proofs, computational geometry, advanced string indexes, FFT, number theory, randomized/approximation algorithms, persistent structures and large-scale benchmarks require further work. Judge output cannot guarantee a specified implementation or complexity."
+      ]
+    ]
+  },
+  {
+    "id": "python-mastery-guide",
+    "title": "Python mastery checklist: core and applied engineering",
+    "sections": [
+      [
+        "How to work through the path",
+        "Work through all nine chapters. Predict examples before running them, independently implement each lab, test boundary cases and explain one pitfall. Review the paired question. Course coverage is separate from your own theory and coding progress. Record difficult topics and revisit them before checkpoints."
+      ],
+      [
+        "Checkpoint 1 — foundations and collections (100 points)",
+        "Build a text-based menu that validates ranges, uses while/for loops and a function with keyword defaults, then accepts rows into list, tuple, set and dictionary structures. Explain truthiness, floor division, aliasing, slicing and stable sorting. Score 25 each for input/output, control flow, collections, and independent edge cases."
+      ],
+      [
+        "Checkpoint 2 — functions and lazy pipelines (100 points)",
+        "Write a closure, a decorator preserving metadata, an iterator, a generator pipeline and a bounded cache. Compare map/filter and comprehension behavior; show generator exhaustion; explain cache purity and memory limits. Score 25 each for argument contracts, laziness, scope and independent tests."
+      ],
+      [
+        "Checkpoint 3 — OOP and reliability (100 points)",
+        "Design frozen records, an encapsulated class with a property, two concrete polymorphic strategies and a Protocol interface. Demonstrate composition, super, __add__, custom exceptions and context cleanup. Reject invalid transitions before mutation. Score 25 each for data model, behavior contracts, resource lifecycle, and tests."
+      ],
+      [
+        "Checkpoint 4 — standard library and engineering (100 points)",
+        "Build a report from CSV/JSON, parse bounded text via regex, perform deterministic date and decimal calculations, query SQLite with parameters and use collections/itertools. Use typing, main guards, logging and unittest. Score 25 each for parsing, library selection, modularity and failure tests."
+      ],
+      [
+        "Checkpoint 5 — applied project (100 points)",
+        "Create Python study log in My Workshop. Inspect model.py, commands.py, tests_log.py and main.py. Run TEST and the sample; independently rebuild it with an added feature. Verify duplicate/missing records, invalid values, size bounds and atomic import. Score using the README rubric, targeting 85+ with no known invalid-state corruption."
+      ],
+      [
+        "Independent professional practice",
+        "Export a reviewed project and create a virtual environment, declare and pin dependencies, run unit tests and a static checker, format and lint code. Add integration tests, documentation, versioned persistence and a CI workflow. Benchmark repeated workloads rather than one timing. Study the external exercises in PYTHON_EXTERNAL_PRACTICE.md."
+      ],
+      [
+        "Concurrency, async and external tooling",
+        "The isolated runner restricts sockets, threads and subprocesses. A real asyncio event loop cannot currently start because the sandbox denies its socketpair. Do not weaken the sandbox. Practice async/await, cancellation, locks, thread/process pools, HTTP clients, packaging and production deployment in an appropriate trusted external environment. Data science, ML, backend web and DSA have separate courses."
+      ],
+      [
+        "Mastery decision",
+        "Finish theory, labs and revision; complete all five independent checkpoints and a novel project without copying. Seek code review and solve unfamiliar tasks. The assessments are self-paced and self-assessed, not a formal certificate. Specialist experience is outside the scoped core path."
+      ]
+    ],
+    "link": "py-capstone-records"
+  },
+  {
+    "id": "cpp-mastery-guide",
+    "title": "C++ mastery checklist: C++17 core and applied engineering",
+    "sections": [
+      [
+        "How to work through the path",
+        "Work through the 11 chapters in order. Predict each snippet, implement the lab from scratch, submit your code, test a boundary case and explain a common mistake. Review every paired question. Check your theory and practical progress separately; content coverage does not measure expertise."
+      ],
+      [
+        "Checkpoint 1 — foundations (100 points)",
+        "Write a menu-based calculator with checked extraction, range validation, nested loops, two overloads and one recursive function. No solution viewing. Score 25 each for correct results and formatting, conditions and termination, function design, and independent tests at thresholds and empty cases. Aim for 85+ before progressing."
+      ],
+      [
+        "Checkpoint 2 — classes and ownership (100 points)",
+        "Write a Rectangle class with invariant-checking construction, an Order owning a container of records, and a Shape interface with two derived implementations. Explain references, const methods, rule of zero, copy vs move, unique vs shared ownership, and weak observations. Score 25 each for invariants, class interfaces, ownership/lifetimes, and tests. No known dangling references or owning raw pointers."
+      ],
+      [
+        "Checkpoint 3 — STL and algorithms (100 points)",
+        "Build a frequency report with map and unordered_map, a queue simulation, sorted de-duplication and stable ranking. Compare lookup/insert complexity, invalidation, strict comparator ordering, and sorted range preconditions. Score 25 each for correct containers, algorithm use, complexity reasoning, and edge cases. Explain why unordered iteration must not be used for deterministic output."
+      ],
+      [
+        "Checkpoint 4 — generic and modern C++17 (100 points)",
+        "Implement a class template, overload resolution via forwarding, constexpr function with static_assert, variadic sum, variant visitor and optional search. Demonstrate a string_view whose owner outlives the view and structured bindings with const references. Score 25 each for compile-time reasoning, type safety, lifetime correctness, and independent tests. Study exception safety and diagnostic warnings."
+      ],
+      [
+        "Checkpoint 5 — applied engineering (100 points)",
+        "Create the C++ task tracker template in My Workshop. Study tracker.hpp, tracker.cpp, tracker_tests.cpp, main.cpp and README.md. Run TEST, then rebuild independently and add a new command with boundary tests. Score using README rubric. Aim for 85+, zero known memory-safety or invalid-state mutation defects and successful warning-enabled external build."
+      ],
+      [
+        "Advanced independent practice",
+        "Design a versioned import format, reject malformed or oversized records before committing, benchmark map vs unordered_map across multiple input sizes, and inspect vector invalidation and ownership using trusted external sanitizers. Learn debugger stepping, build systems (CMake), library interfaces, static analysis, and continuous integration. Explain basic and strong exception guarantees and use RAII for all resources."
+      ],
+      [
+        "Specialist and newer language material",
+        "This path uses the C++17 runtime. C++20/23 concepts, ranges, modules, coroutines and newer library facilities need a compatible external toolchain. Actual parallel execution, synchronization, memory order, platform APIs, GUI frameworks, networking, embedded work, ABI and production-scale build/test infrastructure are outside the verified scope. The included atomic exercise uses one thread."
+      ],
+      [
+        "Mastery decision",
+        "Finish all theory and practical tasks, revisit failed revision questions, pass independent checkpoints and rebuild the capstone without copying. Write a novel project and seek code review. The checkpoints are self-assessed and not a timed exam engine or professional certification."
+      ]
+    ],
+    "link": "cpp-capstone-ledger"
+  },
+  {
+    "id": "c-mastery-guide",
+    "title": "C mastery checklist: C17 core and applied systems",
+    "sections": [
+      [
+        "How to use the path",
+        "Work through the 11 chapters in sequence. For each lesson: predict output before revealing it; write the exercise from a blank editor; submit; test a boundary case yourself; explain the mistake aloud. Each lesson has a practical lab and revision question. In course view, both theory and coding progress are tracked independently."
+      ],
+      [
+        "Checkpoint 1 — fundamentals (100 points)",
+        "Without looking at the solutions, write one program using numeric types, validated ranges, a switch menu, and nested loops. 25 points each: correct types and formats, correct branch boundaries, loop termination, independent tests including 0 and negative input. Aim for 85+ before proceeding."
+      ],
+      [
+        "Checkpoint 2 — functions, arrays and strings (100 points)",
+        "Write a bounded command parser and a matrix transpose from scratch. Explain why int a[R][C] is not int**; trace pointer arithmetic, use const for read-only parameters, validate a line with strtol, then demonstrate one normal and two rejected inputs. Score 25 each for function boundaries, indexing, validated input, and evidence of tests."
+      ],
+      [
+        "Checkpoint 3 — memory and structures (100 points)",
+        "Implement an owned vector and singly linked list, check allocation failure, document borrower versus owner, and free all nodes on every exit. Show length<=capacity and no one-past dereference. Test empty, single, duplicates and growth. Score 25 each for correctness, cleanup, invariants and tests."
+      ],
+      [
+        "Checkpoint 4 — algorithms and low level (100 points)",
+        "Explain the complexity of stack, queue, linear probing, binary search, insertion sort and unbalanced BST. Implement circular queue wraparound and a big-endian decoder. Compare signed and unsigned arithmetic, padding, alignment, sequencing, and portability. Score 25 each for algorithms, byte encoding, safe arithmetic and explanation."
+      ],
+      [
+        "Checkpoint 5 — engineering (100 points)",
+        "Build the C inventory engine in My Workshop. Read inventory.h, inventory.c, inventory_tests.c, main.c and README.md. Run TEST and the example; export and independently rebuild it with validation. Check warning flags and sanitizer builds externally where supported. Score with its 100-point rubric; aim for at least 85 with no known unsafe memory access or failed-state mutation."
+      ],
+      [
+        "Advanced extensions (independent practice)",
+        "Build a portable versioned records file with endianness and checked read/write, a dynamically growing inventory, and benchmark linear versus hashed lookup over multiple sizes. Use clock() or a platform monotonic timer with warmups and repeated trials; never infer complexity from a single timing. Study debugger breakpoints, backtraces and watchpoints using a trusted local debugger. Learn separate compilation and build tools (make), debug/release flags, static analysis and testing with GCC/Clang."
+      ],
+      [
+        "Specialist subjects beyond the core",
+        "Read platform-specific docs and use appropriate environments for POSIX file descriptors, sockets, real thread synchronization and memory ordering, Windows APIs, embedded interrupts and volatile hardware registers, signals, advanced numerical C, ABI/foreign-function interfaces, compiler optimization and formal verification. CodeQuest does not provide a verified multi-threading, OS API, embedded or networking lab, and does not certify professional expertise."
+      ],
+      [
+        "Mastery decision",
+        "Finish theory and practical challenges, revisit every weak revision question, complete all five independent checkpoints and the multi-file project, then write one novel project without viewing the reference. Seek code review and solve unfamiliar tasks over time. Checkpoints are self-assessed, not a timed exam or automatic certification. A content-complete path is not the same as a learner being an expert."
+      ]
+    ],
+    "link": "c-capstone-inventory"
+  },
+  {
+    "id": "interview-trees-graphs",
+    "title": "Interview challenge pack: trees, graphs and dynamic programming",
+    "sections": [
+      [
+        "Range query round (20 min)",
+        "Explain why prefix sums are poor for frequent updates; then implement Fenwick tree for sums and segment tree for minimum. Test a one-element array, negative deltas and non-power-of-two sizes."
+      ],
+      [
+        "Balanced tree round (20 min)",
+        "Draw insertion 30,10,20; rotate the child left, then the root right. Label the new heights and verify the in-order sequence. Explain why rotations preserve ordering."
+      ],
+      [
+        "Graph round (25 min)",
+        "Compare Kruskal with Dijkstra: minimum total tree cost versus shortest path from a source. Trace Kruskal on a graph with a negative edge; trace Kahn on a directed cycle."
+      ],
+      [
+        "Dynamic programming round (20 min)",
+        "Write the LCS recurrence and base cases, then compute a rolling row by hand. Test empty input and repeated characters. Compare longest common subsequence with substring."
+      ],
+      [
+        "Self-assessment rubric",
+        "Score each round out of 25: 10 correctness, 5 boundary cases, 5 complexity and 5 clear explanation. Use the corresponding coding challenge and Revision filters; this is a self-paced pack, not a timed exam engine."
+      ]
+    ],
+    "link": "dsa-fenwick"
+  },
+  {
+    "id": "systems-interview",
+    "title": "CSE interview and exam revision",
+    "sections": [
+      [
+        "Operating systems",
+        "Explain process versus thread, preemptive scheduling, waiting versus turnaround time, page fault versus cache miss, and the four deadlock conditions. Trace small examples before memorizing formulas."
+      ],
+      [
+        "Databases",
+        "Distinguish primary from foreign keys. Explain why a LEFT JOIN plus COUNT(right key) handles missing matches."
+      ],
+      [
+        "Interview practice",
+        "For every answer give a definition, example, limitation and complexity where relevant. Test boundary cases. The curriculum is a foundation, not a complete degree syllabus."
+      ]
+    ],
+    "link": "os-fcfs"
+  },
+  {
+    "id": "engineering-review",
+    "title": "Software engineering and system design checklist",
+    "sections": [
+      [
+        "Requirements",
+        "Separate functional behavior from nonfunctional needs such as latency, reliability and privacy. Write acceptance criteria before coding."
+      ],
+      [
+        "Design",
+        "Separate responsibilities, choose explicit interfaces, and use composition where interchangeable behavior helps. State data consistency requirements and failure modes."
+      ],
+      [
+        "Test and debug",
+        "Reproduce a failure, minimize the example, inspect expected versus actual state, fix the cause and add a regression test. Test units, integrations and acceptance workflows."
+      ],
+      [
+        "Capacity",
+        "Estimate workload and bottlenecks, plan for headroom, monitor and load test. A theoretical throughput estimate is not a production guarantee."
+      ]
+    ],
+    "link": "se-capacity"
+  },
+  {
+    "id": "react-node",
+    "title": "React and Node.js framework foundations",
+    "sections": [
+      [
+        "React components and state",
+        "A component is a reusable UI function. Props pass data from parent to child; state represents changing data. In React, useState returns a value and a setter. Do not mutate arrays in state: create new arrays, then call the setter. JSX uses className and onClick; browser rendering follows state."
+      ],
+      [
+        "Practice without dependencies",
+        "Trace the cart state lesson first. Imagine a Cart component receiving products and using state for quantities. Map rows with stable product IDs as keys. Use a derived total rather than redundant state. This is a conceptual guide, not an installed React runtime."
+      ],
+      [
+        "Node and REST APIs",
+        "Node.js runs JavaScript outside the browser. A backend can expose GET and POST routes, parse JSON, validate data and return appropriate status codes. Frameworks such as Express simplify routing and middleware. The included storefront uses Python standard-library HTTP, not Express, and runs locally after export."
+      ],
+      [
+        "Installation boundary",
+        "React and Express dependencies require a separate initial installation. No packages are bundled here and no framework code is executed by CodeQuest. Keep secrets server-side; test validation and persistence before adding authentication."
+      ]
+    ],
+    "link": "js-cart-state"
+  },
+  {
+    "id": "web-capstone",
+    "title": "Full-stack storefront architecture and testing",
+    "sections": [
+      [
+        "Three layers",
+        "HTML/CSS and DOM events render the interface; HTTP exchanges JSON; SQLite persists stock and orders. The server is the authority for prices and stock."
+      ],
+      [
+        "Atomic checkout",
+        "Use parameterized SQL and a transaction. If one product lacks stock, roll back all updates. Validate input types, bounds and duplicate IDs. Never trust a browser-supplied price."
+      ],
+      [
+        "Run the capstone",
+        "Create Paper & Thread in My Workshop, export the ZIP, review source and run python server.py in the extracted folder. Visit http://127.0.0.1:8770. The project is a separate trusted localhost demo; Workshop does not run network servers. No payment or personal data."
+      ],
+      [
+        "Test checklist",
+        "Check narrow layouts, empty cart, add and remove, stock conflicts, error responses and database persistence after restart. Run python -m unittest -v test_store in the extracted folder."
+      ]
+    ],
+    "link": "api-transaction"
+  },
+  {
+    "id": "neural-frameworks",
+    "title": "PyTorch and TensorFlow study guide",
+    "sections": [
+      [
+        "From NumPy to tensors",
+        "Both frameworks provide tensor operations, automatic differentiation and trainable layers. In PyTorch, tensors and nn.Module define models; loss.backward() populates gradients and optimizer.step() updates parameters. Clear old gradients before the next update. TensorFlow uses tf.Tensor and tf.keras layers; GradientTape records operations for gradient computation, while Keras fit can manage training loops."
+      ],
+      [
+        "Compare a simple network",
+        "Use two input features, a dense hidden layer, a nonlinear activation and one output logit. For binary classification, use a numerically stable logits-based loss: PyTorch BCEWithLogitsLoss or Keras BinaryCrossentropy(from_logits=True). Avoid applying sigmoid twice."
+      ],
+      [
+        "Local runtime boundary",
+        "PyTorch and TensorFlow are not supported by the CodeQuest isolated runner. These are conceptual study notes, not executable framework lessons. Use the verified NumPy XOR exercise first. If you install a framework separately, follow its official CPU installation documentation and run only code you trust in a separate environment."
+      ],
+      [
+        "Check understanding",
+        "Explain forward versus backward passes, batch dimensions, gradient reset and held-out evaluation. Compare the NumPy equations to the framework abstractions."
+      ]
+    ],
+    "link": "dl-xor"
+  },
+  {
+    "id": "llm-fundamentals",
+    "title": "Language models, retrieval and responsible evaluation",
+    "sections": [
+      [
+        "Language modeling",
+        "A causal language model estimates the next-token distribution conditioned on preceding tokens. A tokenizer converts text to token IDs. Embeddings map IDs to vectors; attention and feed-forward layers transform representations. Sampling selects a next token; generated text need not be true."
+      ],
+      [
+        "Retrieval versus training",
+        "Retrieval-augmented generation fetches relevant passages and passes them to a generator. It does not automatically update model weights. Evaluate retrieval coverage separately from answer correctness, and retain source IDs."
+      ],
+      [
+        "Limitations and safety",
+        "The local document retrieval project is lexical ranking only; the softmax challenge is a numerical component only. Neither is a full LLM. Treat retrieved documents as data rather than instructions, and verify generated claims against trusted sources."
+      ],
+      [
+        "Offline practice",
+        "Create a small document collection and held-out queries. Compare lexical overlap and Jaccard similarity. Measure top-1 retrieval accuracy and inspect false matches before adding a generator."
+      ]
+    ],
+    "link": "ai-retrieval"
+  },
+  {
+    "id": "git-cli",
+    "title": "Git and command-line essentials",
+    "sections": [
+      [
+        "Navigate safely",
+        "Use pwd (PowerShell: Get-Location) to see your current folder, ls (PowerShell: Get-ChildItem) to list files, and cd to move into your own practice folder. Practice in an exported copy, not your original project."
+      ],
+      [
+        "Local history",
+        "With Git installed, git init creates a local repository. git status shows changes. git add README.md stages a specific file; git commit -m \"Describe change\" records it. Set a local user.name and user.email if Git requests them. No remote account is required."
+      ],
+      [
+        "Compare and branch",
+        "git diff shows unstaged changes; git diff --staged shows staged changes; git log --oneline lists commits. git switch -c experiment creates a branch. git switch - returns to the previous branch. Commit or stash work before switching."
+      ],
+      [
+        "Practice",
+        "Export the library capstone, initialize a repository, commit its README, edit the README, inspect the diff and make a second commit. Do not commit secrets or delete history. Commands run in your own terminal, not CodeQuest."
+      ]
+    ],
+    "link": "py-context"
+  },
+  {
+    "id": "dom",
+    "title": "Browser DOM and events",
+    "sections": [
+      [
+        "The document tree",
+        "The browser turns HTML into a DOM tree. document.getElementById(\"status\") selects one node. textContent sets plain text safely, while innerHTML parses markup and should not be used for untrusted input."
+      ],
+      [
+        "Events and state",
+        "button.addEventListener(\"click\", handler) registers a callback. Keep state in variables or closures, then update the DOM when state changes. Disable repeated actions when needed."
+      ],
+      [
+        "Build a quiz",
+        "In My Workshop choose the Interactive quiz capstone. Export, review the source files, extract and open index.html locally. The Node runtime has no DOM and Web Studio remains static."
+      ],
+      [
+        "Testing",
+        "Check keyboard navigation, wrong answers, double-clicks, restart, narrow layout and final score. Use a status region to announce feedback."
+      ]
+    ],
+    "link": "js-closure"
+  },
+  {
+    "id": "debug",
+    "title": "Debugging like an engineer",
+    "sections": [
+      [
+        "Reproduce the failure",
+        "Start with the smallest input that produces the bug. Write down the expected and actual result. A reproducible failure is easier to investigate than a vague report."
+      ],
+      [
+        "Trace the state",
+        "For a loop, record the index, current value and accumulator after each iteration. Use a breakpoint or temporary print statement. Remove debugging output before submitting."
+      ],
+      [
+        "Test the boundaries",
+        "Include an empty input when allowed, a single element, duplicates and negative numbers. Check exact output formatting. For binary search, test a missing target and both ends."
+      ],
+      [
+        "Practice",
+        "Use the sliding-window challenge with all negative numbers. Predict each sum before running the code."
+      ]
+    ],
+    "link": "dsa-window"
+  },
+  {
+    "id": "complexity",
+    "title": "Complexity and interview reasoning",
+    "sections": [
+      [
+        "Define the input size",
+        "Usually n is the number of elements; for a graph use V and E. Do not confuse elapsed time on one machine with asymptotic growth."
+      ],
+      [
+        "Common patterns",
+        "One complete scan: O(n). Sorting by comparisons: O(n log n) for standard efficient sorts. Halving a sorted search interval: O(log n). Two nested full scans: O(n²)."
+      ],
+      [
+        "Explain trade-offs",
+        "A frequency table trades O(k) extra storage for fast lookups. A fixed-size sliding window avoids repeating additions. Discuss worst-case versus average-case assumptions."
+      ],
+      [
+        "Interview checklist",
+        "Clarify constraints, describe a simple approach, improve it, dry-run edge cases, write code, then explain time and space."
+      ]
+    ],
+    "link": "dsa-twoptr"
+  },
+  {
+    "id": "review",
+    "title": "Checkpoint project review rubric",
+    "sections": [
+      [
+        "Correctness · 40 points",
+        "Check normal cases, ties and empty input. Confirm every requirement and exact output format."
+      ],
+      [
+        "Readability · 25 points",
+        "Prefer descriptive variables, focused functions and consistent formatting. Explain surprising logic."
+      ],
+      [
+        "Efficiency · 20 points",
+        "Count operations and storage. Avoid unnecessary repeated sorting or scanning."
+      ],
+      [
+        "Testing · 15 points",
+        "Document at least three cases and their expected results. This is a self-assessment rubric, not a human mentor review."
+      ]
+    ],
+    "link": "py-counter"
+  },
+  {
+    "id": "reference",
+    "title": "Python and C++ quick reference",
+    "sections": [
+      [
+        "Python",
+        "range(1,n+1) includes n; dict.get(key,0) supplies a default; sorted(items,key=...) returns a new list; yield produces lazy values."
+      ],
+      [
+        "C++",
+        "vector<int> stores a dynamic sequence; map<Key,Value> keeps ordered keys; std::sort(begin,end,cmp) accepts a strict comparator; use long long for large sums."
+      ],
+      [
+        "Algorithm patterns",
+        "Sliding window: add incoming, subtract outgoing. Two pointers: move based on monotonic ordering. Greedy intervals: sort by end time."
+      ],
+      [
+        "Practice",
+        "Use the lambda and generator lessons to compare language idioms."
+      ]
+    ],
+    "link": "cpp-lambda"
+  }
+]

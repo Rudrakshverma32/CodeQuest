@@ -1,0 +1,6 @@
+# Optional trusted operator dependencies; never installed by learner submissions.
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn

@@ -1,0 +1,34 @@
+[
+  {
+    "input": "A:50:K,B:20:R,A:9:R,bad\n",
+    "expected": "2 1 70 20 50 1 1"
+  },
+  {
+    "input": "X:?:R,X:007:R\n",
+    "expected": "1 1 7 7 0 0 1"
+  },
+  {
+    "input": ",\n",
+    "expected": "0 0 0 0 0 0 2"
+  },
+  {
+    "input": "A:0:R\n",
+    "expected": "1 1 0 0 0 0 0"
+  },
+  {
+    "input": "Z:999:K,\n",
+    "expected": "1 0 999 0 999 0 1"
+  },
+  {
+    "input": "A:3:R,A:2:K\n",
+    "expected": "1 1 3 3 0 1 0"
+  },
+  {
+    "input": "a:3:K,A:1000:R\n",
+    "expected": "0 0 0 0 0 0 2"
+  },
+  {
+    "input": "A:5:K,B:9:K\n",
+    "expected": "2 0 14 0 14 0 0"
+  }
+]

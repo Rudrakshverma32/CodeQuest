@@ -1,0 +1,30 @@
+test_content (test_part17.Part17.test_content) ... ok
+test_references (test_part17.Part17.test_references) ... dsa-kruskal example PASS
+dsa-kruskal trace PASS
+dsa-kruskal coding PASS
+dsa-kruskal coding PASS
+dsa-kruskal coding PASS
+dsa-kruskal coding PASS
+dsa-toposort example PASS
+dsa-toposort trace PASS
+dsa-toposort coding PASS
+dsa-toposort coding PASS
+dsa-toposort coding PASS
+dsa-lcs example PASS
+dsa-lcs trace PASS
+dsa-lcs coding PASS
+dsa-lcs coding PASS
+dsa-lcs coding PASS
+dsa-lcs coding PASS
+py-lru example PASS
+py-lru trace PASS
+py-lru coding PASS
+py-lru coding PASS
+py-lru coding PASS
+ok
+test_submission_persists (test_part17.Part17.test_submission_persists) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 43.194s
+
+OK

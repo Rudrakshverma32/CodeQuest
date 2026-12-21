@@ -1,0 +1,326 @@
+{
+  "version": "0.46.0",
+  "scope": "28 of 28 core paths complete.",
+  "course_count": 28,
+  "courses": [
+    {
+      "id": "python",
+      "title": "Python",
+      "lessons": 71,
+      "full_curriculum": true,
+      "curriculum_scope": "Python 3 core and applied standard-library programming, verified on the existing isolated Python 3.13 runtime. Actual asyncio event loops, threads, networking, external packages, deployment and specialist domains require external practice or separate courses.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "c",
+      "title": "C",
+      "lessons": 53,
+      "full_curriculum": true,
+      "curriculum_scope": "C17 core and applied programming path. Advanced specialist areas (platform APIs, embedded toolchains, real multi-threading, formal verification) require additional external practice.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "cpp",
+      "title": "C++",
+      "lessons": 58,
+      "full_curriculum": true,
+      "curriculum_scope": "Scoped C++17 core and applied programming. C++20/23, specialist concurrency, ABI, platform APIs, GUI, embedded and production-scale tooling require further study and external practice.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "dsa",
+      "title": "Data Structures & Algorithms",
+      "lessons": 86,
+      "full_curriculum": true,
+      "curriculum_scope": "Core undergraduate and applied algorithm design and analysis, with runnable Python, C and C++ labs; specialist geometry, advanced number theory, FFT, full B-tree maintenance, persistent structures, advanced proofs and large-scale performance require further study.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "java",
+      "title": "Java",
+      "lessons": 66,
+      "full_curriculum": true,
+      "curriculum_scope": "Java 21 core language and applied standard-library engineering with bounded isolated examples. External libraries, build systems, modules, advanced JVM tuning, enterprise frameworks, networking and production concurrency require further study and external practice.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "javascript",
+      "title": "JavaScript",
+      "lessons": 100,
+      "full_curriculum": true,
+      "curriculum_scope": "JavaScript language, collections, asynchronous work, browser application logic and an offline storefront. Node runs the graded labs. DOM, storage and full browser behavior need separate practice.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "sql",
+      "title": "SQL",
+      "lessons": 100,
+      "full_curriculum": true,
+      "curriculum_scope": "SQLite queries, joins, CTEs, windows, inventory edits, transactions and applied reporting. The Workshop project covers schema design, indexes and query plans. Server administration and other dialects need separate practice.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "html",
+      "title": "HTML",
+      "lessons": 54,
+      "full_curriculum": true,
+      "curriculum_scope": "HTML mastery path · document structure, accessible content, forms, media, tables, integration and a two-page project. Browser behavior and assistive technology require manual review.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "css",
+      "title": "CSS",
+      "lessons": 50,
+      "full_curriculum": true,
+      "curriculum_scope": "CSS core through responsive components, cascade layers, accessible interaction and a storefront. Browser layout and accessibility need independent review.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "data-science",
+      "title": "Data Science",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Applied data analysis, sampling, descriptive statistics and a retail returns audit. Predictive modeling continues in Machine Learning.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "machine-learning",
+      "title": "Machine Learning",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Classical supervised and unsupervised learning, preprocessing, validation, evaluation and model monitoring. Neural networks follow in Deep Learning.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "typescript",
+      "title": "TypeScript",
+      "lessons": 100,
+      "full_curriculum": true,
+      "curriculum_scope": "Strict TypeScript with ES2020, generics, runtime validation, type transformations and a typed inventory capstone. Browser frameworks and deployment require further study.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "go",
+      "title": "Go",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Go 1.20+ core, generics, parsing and concurrency. References checked with a standalone compiler. In-app grading requires a supported Linux Go installation. Modules and race tests use the local lab.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "php",
+      "title": "PHP",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "PHP 8.2+ CLI, core functions, object-oriented programming and web fundamentals. Local form project included.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "ruby",
+      "title": "Ruby",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Ruby 3.3 core, Enumerable, object design, JSON and a queue project. No external gems or Rails.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "rust",
+      "title": "Rust",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Rust 2021 standard library, single-file Linux grading and local project tests. No crates, async runtime or unsafe programming.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "csharp",
+      "title": "C#",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "C# 7.2 console programming with Mono. Includes OOP, LINQ, tasks and an applied project.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "kotlin",
+      "title": "Kotlin",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Kotlin/JVM console programming with the standard library and a single-file grader. Android, external libraries and Gradle projects are outside this path.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "r",
+      "title": "R",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Base R data analysis and descriptive statistics. No add-on packages or graphics in the grader.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "deep-learning",
+      "title": "Deep Learning",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Python and NumPy neural network fundamentals, optimization, CNNs, sequence models, attention and a small CPU training lab. Framework deployment and GPU training excluded.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "applied-ai",
+      "title": "Applied AI",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Applied AI with Python, NumPy, retrieval, model outputs, evaluation and an offline evidence-based assistant. No hosted model calls or fine-tuning.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "backend-web",
+      "title": "Backend Web Development",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Python HTTP handlers, JSON contracts, SQLite transactions, retries, access policy models, caching and reliability. Start with basic Python and SQL. The capstone runs locally. Production infrastructure and identity providers need separate practice.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "dbms",
+      "title": "Database Management Systems",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Relational design, storage, transactions, recovery and replicated read models. Labs use Python and SQLite. Start with basic Python and SQL. Server operations need additional practice.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "os",
+      "title": "Operating Systems",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Core OS concepts with executable Python models and an interactive CPU and page replacement simulator. Basic Python helps with the labs. Kernel development and platform administration need separate practice.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "software-engineering",
+      "title": "Software Engineering & System Design",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Applied core with Python simulations and a seat reservation project. Basic Python required for labs. Distributed deployment and production operations require separate practice.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "bash",
+      "title": "Bash & Shell Scripting",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Bash 5 core scripting with built-ins and Workshop projects. External pipelines and tools require the local companion exercises. Linux runner required for grading.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "lua",
+      "title": "Lua",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Lua 5.4 core and command-line scripting with a rover simulator. Game engines and C embedding excluded.",
+      "curriculum_status": "core_path_complete"
+    },
+    {
+      "id": "dart",
+      "title": "Dart",
+      "lessons": 52,
+      "full_curriculum": true,
+      "curriculum_scope": "Dart 3 core with a command-line kiosk. Flutter and third-party packages excluded.",
+      "curriculum_status": "core_path_complete"
+    }
+  ],
+  "output_exercises": 1674,
+  "hints": 6696,
+  "reference_snippets": 3348,
+  "mini_projects": 44,
+  "coding_lab": {
+    "exercises": 1674,
+    "test_cases": 5705,
+    "hints": 6696,
+    "reference_solutions": 1674,
+    "languages": [
+      "bash",
+      "c",
+      "cpp",
+      "csharp",
+      "css",
+      "dart",
+      "go",
+      "html",
+      "java",
+      "javascript",
+      "kotlin",
+      "lua",
+      "php",
+      "python",
+      "r",
+      "ruby",
+      "rust",
+      "sql",
+      "typescript"
+    ],
+    "study_only_languages": [],
+    "executable_exercises": 1674,
+    "study_only_exercises": 0
+  },
+  "revision_cards": 1674,
+  "assessment_questions": 1674,
+  "visualizers": [
+    "binary search",
+    "bubble sort",
+    "insertion sort",
+    "BFS"
+  ],
+  "web_studio": {
+    "static_preview": true,
+    "scripts": false,
+    "draft_storage": "browser localStorage"
+  },
+  "elite": {
+    "advanced_lessons": 701,
+    "original_guides": 91,
+    "checkpoint_projects": 32
+  },
+  "learning_journeys": 6,
+  "workshop": {
+    "templates": 27,
+    "guided_multifile_projects": 21,
+    "languages_run": [
+      "bash",
+      "c",
+      "cpp",
+      "java",
+      "javascript",
+      "python",
+      "typescript"
+    ],
+    "max_files": 32,
+    "max_project_source_bytes": 96000,
+    "manual_versions_per_project": 10,
+    "max_projects": 100
+  },
+  "mentor": {
+    "knowledge_entries": 30,
+    "diagnostic_patterns": 15,
+    "modes": [
+      "explain",
+      "debug",
+      "review",
+      "hint",
+      "practice"
+    ],
+    "stores_conversations": false
+  },
+  "adventure": {
+    "regions": 28,
+    "boss_challenges": 22,
+    "achievements": 8,
+    "avatar_skins": 4,
+    "calendar_days": 14,
+    "daily_goal_range": [
+      1,
+      10
+    ],
+    "weekly_goal": 10,
+    "activity": "first successful unique exercise completions by local server date"
+  }
+}

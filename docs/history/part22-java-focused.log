@@ -1,0 +1,15 @@
+test_curriculum (test_part22.Part22.test_curriculum) ... ok
+test_progress_and_judge (test_part22.Part22.test_progress_and_judge) ... ok
+test_capstone (test_part22.Part22.test_capstone) ... ok
+test_multifile_restrictions (test_part22.Part22.test_multifile_restrictions) ... ok
+Part5Tests (unittest.loader._FailedTest.Part5Tests) ... ERROR
+
+======================================================================
+ERROR: Part5Tests (unittest.loader._FailedTest.Part5Tests)
+----------------------------------------------------------------------
+AttributeError: module 'test_part5' has no attribute 'Part5Tests'
+
+----------------------------------------------------------------------
+Ran 5 tests in 19.694s
+
+FAILED (errors=1)

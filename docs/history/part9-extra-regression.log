@@ -1,0 +1,11 @@
+test_structure (test_curriculum.Curriculum.test_structure) ... ok
+test_bank (test_revision.RevisionTests.test_bank) ... ok
+test_http_bootstrap (test_revision.RevisionTests.test_http_bootstrap) ... ok
+test_elite (test_part6.Part6Tests.test_elite) ... ok
+test_loopback_diagnostics (test_part6.Part6Tests.test_loopback_diagnostics) ... ok
+test_roadmap_references (test_part6.Part6Tests.test_roadmap_references) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.093s
+
+OK

@@ -1,0 +1,32 @@
+test_concurrent_retry (__main__.Orders.test_concurrent_retry) ... 127.0.0.1 - - [16/Dec/2026 12:42:14] "POST /orders HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 12:42:14] "POST /orders HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 12:42:14] "GET /products HTTP/1.1" 200 -
+ok
+test_last_unit (__main__.Orders.test_last_unit) ... 127.0.0.1 - - [16/Dec/2026 12:42:15] "POST /orders HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "POST /orders HTTP/1.1" 409 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "GET /products HTTP/1.1" 200 -
+ok
+test_restart (__main__.Orders.test_restart) ... 127.0.0.1 - - [16/Dec/2026 12:42:15] "POST /orders HTTP/1.1" 201 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "GET /orders/1 HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "POST /orders HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "POST /orders HTTP/1.1" 409 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "GET /products HTTP/1.1" 200 -
+ok
+test_routes (__main__.Orders.test_routes) ... 127.0.0.1 - - [16/Dec/2026 12:42:15] "GET /products HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "GET /orders HTTP/1.1" 405 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "POST /products HTTP/1.1" 405 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "GET /orders/90 HTTP/1.1" 404 -
+ok
+test_validation (__main__.Orders.test_validation) ... 127.0.0.1 - - [16/Dec/2026 12:42:15] "POST /orders HTTP/1.1" 415 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "POST /orders HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "POST /orders HTTP/1.1" 413 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "POST /orders HTTP/1.1" 400 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "POST /orders HTTP/1.1" 422 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "POST /orders HTTP/1.1" 404 -
+127.0.0.1 - - [16/Dec/2026 12:42:15] "POST /orders HTTP/1.1" 201 -
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.223s
+
+OK

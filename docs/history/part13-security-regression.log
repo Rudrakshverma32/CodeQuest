@@ -1,0 +1,10 @@
+test_isolation (test_coding.CodingTests.test_isolation) ... ok
+test_missing_packages_fail_closed (test_science.ScienceTests.test_missing_packages_fail_closed) ... ok
+test_isolation_and_png (test_science.ScienceTests.test_isolation_and_png) ... ok
+test_new_content (test_science.ScienceTests.test_new_content) ... ok
+test_http_datasets (test_science.ScienceTests.test_http_datasets) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.420s
+
+OK

@@ -1,0 +1,25 @@
+test_content_schema (test_core.Core.test_content_schema) ... ok
+test_progress_and_repeated_correct (test_core.Core.test_progress_and_repeated_correct) ... ok
+test_hints_solution (test_core.Core.test_hints_solution) ... ok
+test_notes_draft_bookmark (test_core.Core.test_notes_draft_bookmark) ... ok
+test_bad_input (test_core.Core.test_bad_input) ... ok
+test_http (test_core.Core.test_http) ... ok
+test_structure (test_curriculum.Curriculum.test_structure) ... ok
+test_bank (test_revision.RevisionTests.test_bank) ... ok
+test_http_bootstrap (test_revision.RevisionTests.test_http_bootstrap) ... ok
+test_elite (test_part6.Part6Tests.test_elite) ... ok
+test_loopback_diagnostics (test_part6.Part6Tests.test_loopback_diagnostics) ... ok
+test_roadmap_references (test_part6.Part6Tests.test_roadmap_references) ... ok
+test_error_and_hint (test_mentor.MentorTests.test_error_and_hint) ... ok
+test_http (test_mentor.MentorTests.test_http) ... ok
+test_model_consent_and_fallback (test_mentor.MentorTests.test_model_consent_and_fallback) ... ok
+test_model_protocol_mock (test_mentor.MentorTests.test_model_protocol_mock) ... ok
+test_recommendation (test_mentor.MentorTests.test_recommendation) ... ok
+test_retrieval (test_mentor.MentorTests.test_retrieval) ... ok
+test_review_not_execution (test_mentor.MentorTests.test_review_not_execution) ... ok
+test_validation (test_mentor.MentorTests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 2.386s
+
+OK

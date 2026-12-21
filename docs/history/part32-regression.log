@@ -1,0 +1,119 @@
+test_curriculum (test_part22.Part22.test_curriculum) ... ok
+test_progress_and_judge (test_part22.Part22.test_progress_and_judge) ... FAIL
+test_capstone (test_part22.Part22.test_capstone) ... ok
+test_multifile_restrictions (test_part22.Part22.test_multifile_restrictions) ... ok
+test_java_restrictions (test_part5.Part5.test_java_restrictions) ... ok
+test_curriculum (test_part21.Part21.test_curriculum) ... ok
+test_curriculum (test_part20.Part20.test_curriculum) ... ok
+test_curriculum (test_part19.Part19.test_curriculum) ... ok
+test_curriculum (test_part18.Part18.test_curriculum) ... ok
+test_structure (test_curriculum.Curriculum.test_structure) ... ok
+test_content_schema (test_core.Core.test_content_schema) ... ok
+test_http (test_core.Core.test_http) ... ok
+test_progress_and_repeated_correct (test_core.Core.test_progress_and_repeated_correct) ... ok
+test_hints_solution (test_core.Core.test_hints_solution) ... ok
+test_bad_input (test_core.Core.test_bad_input) ... ok
+test_content (test_part17.Part17.test_content) ... ok
+test_bank (test_revision.RevisionTests.test_bank) ... ok
+test_http_bootstrap (test_revision.RevisionTests.test_http_bootstrap) ... ok
+test_calendar_and_week_boundaries (test_adventure.AdventureTests.test_calendar_and_week_boundaries) ... ok
+test_coding_accepted_and_run_no_credit (test_adventure.AdventureTests.test_coding_accepted_and_run_no_credit) ... ok
+test_first_completion_and_persistence (test_adventure.AdventureTests.test_first_completion_and_persistence) ... ok
+test_goal_and_locked_skins (test_adventure.AdventureTests.test_goal_and_locked_skins) ... ok
+test_http (test_adventure.AdventureTests.test_http) ... ok
+test_migration_and_boss_mastery (test_adventure.AdventureTests.test_migration_and_boss_mastery) ... ok
+test_elite (test_part6.Part6Tests.test_elite) ... FAIL
+test_loopback_diagnostics (test_part6.Part6Tests.test_loopback_diagnostics) ... ok
+test_roadmap_references (test_part6.Part6Tests.test_roadmap_references) ... ok
+test_persistence_versions (test_workshop.WorkshopTests.test_persistence_versions) ... ok
+test_zip_roundtrip_and_rejection (test_workshop.WorkshopTests.test_zip_roundtrip_and_rejection) ... ok
+test_templates_real_execution (test_workshop.WorkshopTests.test_templates_real_execution) ... ok
+test_isolation_and_validation (test_workshop.WorkshopTests.test_isolation_and_validation) ... ok
+test_real_http (test_workshop.WorkshopTests.test_real_http) ... ok
+test_content (test_part12.Part12.test_content) ... ok
+test_content (test_part13.Part13.test_content) ... ok
+test_content (test_part14.Part14.test_content) ... ok
+test_content (test_part15.Part15.test_content) ... ok
+test_content (test_part16.Part16.test_content) ... ok
+test_content (test_languages.LanguageTests.test_content) ... ok
+test_curriculum (test_part23.Part23.test_curriculum) ... ok
+test_progress_and_judge (test_part23.Part23.test_progress_and_judge) ... ok
+test_node (test_part23.Part23.test_node) ... ok
+test_capstone (test_part23.Part23.test_capstone) ... ok
+test_mutations (test_part23.Part23.test_mutations) ... ok
+test_html_workshop_http (test_part23.Part23.test_html_workshop_http) ... ok
+test_curriculum (test_part24.Part24.test_curriculum) ... ok
+test_progress_and_judge (test_part24.Part24.test_progress_and_judge) ... ok
+test_reports (test_part24.Part24.test_reports) ... ok
+test_capstone (test_part24.Part24.test_capstone) ... ok
+test_css_workshop_http (test_part24.Part24.test_css_workshop_http) ... ok
+test_curriculum (test_part25.Part25.test_curriculum) ... ok
+test_progress_and_judge (test_part25.Part25.test_progress_and_judge) ... ok
+test_capstone (test_part25.Part25.test_capstone) ... ok
+test_async_errors (test_part25.Part25.test_async_errors) ... ok
+test_js_workshop_http (test_part25.Part25.test_js_workshop_http) ... ok
+test_curriculum (test_part26.Part26.test_curriculum) ... ok
+test_progress_and_judge (test_part26.Part26.test_progress_and_judge) ... ok
+test_capstone (test_part26.Part26.test_capstone) ... ok
+test_strict (test_part26.Part26.test_strict) ... ok
+test_ts_workshop_http (test_part26.Part26.test_ts_workshop_http) ... ok
+test_curriculum (test_part27.Part27.test_curriculum) ... ok
+test_progress_and_judge (test_part27.Part27.test_progress_and_judge) ... ok
+test_edits (test_part27.Part27.test_edits) ... ok
+test_totals (test_part27.Part27.test_totals) ... ok
+test_capstone (test_part27.Part27.test_capstone) ... ok
+test_sql_workshop_http (test_part27.Part27.test_sql_workshop_http) ... ok
+test_curriculum (test_part28.Part28.test_curriculum) ... ok
+test_progress_and_judge (test_part28.Part28.test_progress_and_judge) ... ok
+test_capstone (test_part28.Part28.test_capstone) ... ok
+test_dbms_workshop_http (test_part28.Part28.test_dbms_workshop_http) ... ok
+test_curriculum (test_part29.Part29.test_curriculum) ... ok
+test_progress_and_judge (test_part29.Part29.test_progress_and_judge) ... ok
+test_capstone (test_part29.Part29.test_capstone) ... ok
+test_backend_workshop_http (test_part29.Part29.test_backend_workshop_http) ... ok
+test_curriculum (test_part30.Part30.test_curriculum) ... ok
+test_progress_and_judge (test_part30.Part30.test_progress_and_judge) ... ok
+test_capstone (test_part30.Part30.test_capstone) ... ok
+test_os_workshop_http (test_part30.Part30.test_os_workshop_http) ... ok
+test_content (test_part15.Part15.test_content) ... ok
+test_systems_capstone (test_part15.Part15.test_systems_capstone) ... ok
+test_submission_and_http (test_part15.Part15.test_submission_and_http) ... ok
+test_curriculum (test_part32.Part32.test_curriculum) ... ok
+test_capstone (test_part32.Part32.test_capstone) ... ok
+test_progress_and_judge (test_part32.Part32.test_progress_and_judge) ... ok
+test_se_workshop_http (test_part32.Part32.test_se_workshop_http) ... ok
+
+======================================================================
+FAIL: test_progress_and_judge (test_part22.Part22.test_progress_and_judge)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/27b5938ce1e3/part32/CodeQuest/tests/test_part22.py", line 53, in test_progress_and_judge
+    self.assertTrue(res['done']);self.assertEqual(res['result']['status'],expected,res)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Time Limit Exceeded' != 'Accepted'
+- Time Limit Exceeded
++ Accepted
+ : {'done': True, 'result': {'status': 'Time Limit Exceeded', 'stdout': '', 'stderr': '', 'ms': 12147, 'exit_code': None, 'passed': 0, 'total': 3, 'progress': {'lesson': 'java-sealed', 'draft': 'import java.util.*;\npublic class Main {\n    sealed interface Shape permits Square,Rectangle{}record Square(int side)implements Shape{}record Rectangle(int w,int h)implements Shape{}\n    public static void main(String[] args) throws Exception {\n        Scanner sc=new Scanner(System.in);Shape s=sc.next().equals("S")?new Square(sc.nextInt()):new Rectangle(sc.nextInt(),sc.nextInt());int a=switch(s){case Square x->x.side()*x.side();case Rectangle x->x.w()*x.h();};System.out.println(a);\n    }\n}\n', 'solved': 0, 'attempts': 2, 'hints': 0, 'revealed': 0, 'visible_hints': []}}}
+
+======================================================================
+FAIL: test_elite (test_part6.Part6Tests.test_elite)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/27b5938ce1e3/part32/CodeQuest/tests/test_part6.py", line 10, in test_elite
+    elite={k for k,v in LESSONS.items() if v.get('elite')};self.assertEqual(len(elite),421)
+                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 422 != 421
+
+----------------------------------------------------------------------
+Ran 84 tests in 155.257s
+
+FAILED (failures=2)
+test_fcfs (test_simulator.SimTests.test_fcfs) ... ok
+test_fifo (test_simulator.SimTests.test_fifo) ... ok
+test_invalid (test_simulator.SimTests.test_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+

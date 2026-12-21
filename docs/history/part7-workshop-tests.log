@@ -1,0 +1,11 @@
+test_history_cap (__main__.WorkshopTests.test_history_cap) ... ok
+test_isolation_and_validation (__main__.WorkshopTests.test_isolation_and_validation) ... ok
+test_persistence_versions (__main__.WorkshopTests.test_persistence_versions) ... ok
+test_real_http (__main__.WorkshopTests.test_real_http) ... ok
+test_templates_real_execution (__main__.WorkshopTests.test_templates_real_execution) ... ok
+test_zip_roundtrip_and_rejection (__main__.WorkshopTests.test_zip_roundtrip_and_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 12.832s
+
+OK

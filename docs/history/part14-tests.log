@@ -1,0 +1,50 @@
+test_content (test_part14.Part14.test_content) ... ok
+test_exported_storefront (test_part14.Part14.test_exported_storefront) ... ok
+test_references (test_part14.Part14.test_references) ... test_atomic_rollback (test_store.StoreTests.test_atomic_rollback) ... ok
+test_http (test_store.StoreTests.test_http) ... ok
+test_persistence (test_store.StoreTests.test_persistence) ... ok
+test_validation (test_store.StoreTests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.588s
+
+OK
+
+html-semantic example PASS
+html-semantic trace PASS
+html-semantic coding PASS
+html-form example PASS
+html-form trace PASS
+html-form coding PASS
+css-flex example PASS
+css-flex trace PASS
+css-flex coding PASS
+css-grid example PASS
+css-grid trace PASS
+css-grid coding PASS
+js-json example PASS
+js-json trace PASS
+js-json coding PASS
+js-json coding PASS
+js-json coding PASS
+js-json coding PASS
+js-async example PASS
+js-async trace PASS
+js-async coding PASS
+js-async coding PASS
+js-async coding PASS
+js-cart-state example PASS
+js-cart-state trace PASS
+js-cart-state coding PASS
+js-cart-state coding PASS
+js-cart-state coding PASS
+api-status example PASS
+api-status trace PASS
+api-status coding PASS
+api-status coding PASS
+api-status coding PASS
+api-status coding PASS
+api-validation example PASS
+api-validation trace PASS
+api-validation coding PASS
+api-validation coding PASS

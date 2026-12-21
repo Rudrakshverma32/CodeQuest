@@ -1,0 +1,5 @@
+CodeQuest original application, lesson content and SVG artwork were generated for the user's personal learning. No Codédex proprietary lesson content or artwork is bundled. This release uses Python standard-library functionality and a browser already installed on the user's system; optional QA tools and compilers are separate installations under their own licenses. No third-party font or binary is bundled.
+
+Part 10 uses optionally installed NumPy, pandas, Matplotlib, SciPy, scikit-learn and their dependencies, under their respective licenses. None of their source trees or binaries are bundled. The two synthetic CSV datasets are original educational material.
+
+The local CodeMirror 6 distribution includes the packages and license texts listed in [static/vendor/NOTICES.txt](static/vendor/NOTICES.txt). Its entry point is [tools/editor-bundle.mjs](tools/editor-bundle.mjs). For upgrades, bundle that entry point with esbuild using `--bundle --minify --outfile=static/vendor/codemirror.js` and refresh the notices. No package manager or build step is required to run CodeQuest.

@@ -1,0 +1,23 @@
+test_bash_security (test_part16.Part16.test_bash_security) ... ok
+test_content (test_part16.Part16.test_content) ... ok
+test_references (test_part16.Part16.test_references) ... java-hashmap example PASS
+java-hashmap trace PASS
+java-hashmap coding PASS
+java-hashmap coding PASS
+java-hashmap coding PASS
+js-reduce example PASS
+js-reduce trace PASS
+js-reduce coding PASS
+js-reduce coding PASS
+js-reduce coding PASS
+sql-having example PASS
+sql-having trace PASS
+sql-having coding PASS
+ok
+test_study_preview (test_part16.Part16.test_study_preview) ... ok
+test_submission (test_part16.Part16.test_submission) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 20.707s
+
+OK

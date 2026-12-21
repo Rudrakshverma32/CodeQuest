@@ -1,0 +1,30 @@
+test_bash_security (test_part16.Part16.test_bash_security) ... ok
+test_content (test_part16.Part16.test_content) ... ok
+test_references (test_part16.Part16.test_references) ... dsa-prefixsum example PASS
+dsa-prefixsum trace PASS
+dsa-prefixsum coding PASS
+dsa-prefixsum coding PASS
+dsa-prefixsum coding PASS
+dsa-unionfind example PASS
+dsa-unionfind trace PASS
+dsa-unionfind coding PASS
+dsa-unionfind coding PASS
+dsa-unionfind coding PASS
+bash-variables example PASS
+bash-variables trace PASS
+bash-variables coding PASS
+bash-variables coding PASS
+bash-variables coding PASS
+bash-loops example PASS
+bash-loops trace PASS
+bash-loops coding PASS
+bash-loops coding PASS
+bash-loops coding PASS
+ok
+test_study_preview (test_part16.Part16.test_study_preview) ... ok
+test_submission (test_part16.Part16.test_submission) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 26.912s
+
+OK

@@ -1,0 +1,24 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "wsl_detected": false,
+  "http": {
+    "ok": true,
+    "detail": "Real loopback HTTP, static assets, bootstrap, write and read-back passed."
+  },
+  "runtime": {
+    "ready": true,
+    "detail": "Isolated runtime smoke tests; unavailable languages are disabled.",
+    "languages": {
+      "python": true,
+      "c": true,
+      "cpp": true,
+      "javascript": true,
+      "java": true,
+      "sql": true,
+      "html": true,
+      "css": true
+    }
+  },
+  "browser": "Not tested by this command. Use the in-app connection check and browser acceptance steps."
+}

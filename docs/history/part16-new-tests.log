@@ -1,0 +1,24 @@
+test_bash_security (test_part16.Part16.test_bash_security) ... ok
+test_content (test_part16.Part16.test_content) ... ok
+test_references (test_part16.Part16.test_references) ... py-heap-topk example PASS
+py-heap-topk trace PASS
+py-heap-topk coding PASS
+py-heap-topk coding PASS
+py-heap-topk coding PASS
+py-csv-dict example PASS
+py-csv-dict trace PASS
+py-csv-dict coding PASS
+py-csv-dict coding PASS
+py-csv-dict coding PASS
+c-bitmask example PASS
+c-bitmask trace PASS
+c-bitmask coding PASS
+c-bitmask coding PASS
+c-bitmask coding PASS
+cpp-lowerbound example PASS
+cpp-lowerbound trace PASS
+cpp-lowerbound coding PASS
+cpp-lowerbound coding PASS
+cpp-lowerbound coding PASS
+java-hashmap example PASS
+java-hashmap trace PASS

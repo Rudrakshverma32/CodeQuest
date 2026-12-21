@@ -1,0 +1,11 @@
+test_content_schema (test_core.Core.test_content_schema) ... ok
+test_progress_and_repeated_correct (test_core.Core.test_progress_and_repeated_correct) ... ok
+test_hints_solution (test_core.Core.test_hints_solution) ... ok
+test_notes_draft_bookmark (test_core.Core.test_notes_draft_bookmark) ... ok
+test_bad_input (test_core.Core.test_bad_input) ... ok
+test_http (test_core.Core.test_http) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.588s
+
+OK

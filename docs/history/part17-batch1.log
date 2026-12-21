@@ -1,0 +1,19 @@
+test_content (test_part17.Part17.test_content) ... ok
+test_references (test_part17.Part17.test_references) ... dsa-fenwick example PASS
+dsa-fenwick trace PASS
+dsa-fenwick coding PASS
+dsa-fenwick coding PASS
+dsa-fenwick coding PASS
+dsa-segment example PASS
+dsa-segment trace PASS
+dsa-segment coding PASS
+dsa-segment coding PASS
+dsa-segment coding PASS
+dsa-avl example PASS
+dsa-avl trace PASS
+dsa-avl coding PASS
+dsa-avl coding PASS
+dsa-avl coding PASS
+dsa-avl coding PASS
+dsa-avl coding PASS
+dsa-kruskal example PASS

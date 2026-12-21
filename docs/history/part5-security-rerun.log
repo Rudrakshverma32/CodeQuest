@@ -1,0 +1,11 @@
+test_java_restrictions (__main__.Part5.test_java_restrictions) ... ok
+test_job_and_persistence (__main__.Part5.test_job_and_persistence) ... ok
+test_js_restrictions (__main__.Part5.test_js_restrictions) ... ok
+test_readiness (__main__.Part5.test_readiness) ... ok
+test_sql_restrictions (__main__.Part5.test_sql_restrictions) ... ok
+test_structural_checks (__main__.Part5.test_structural_checks) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 87.573s
+
+OK

@@ -1,0 +1,8 @@
+source("audit.R")
+args <- commandArgs(trailingOnly=TRUE)
+batch <- if(length(args)) args[1] else readLines(file("stdin"), n=1)
+stopifnot(length(batch)==1L,grepl("^[!-~]+$",batch))
+rows <- audit(batch)
+if("--details" %in% args) print(rows,row.names=FALSE)
+cat(report(rows))
+cat("\n")

@@ -1,0 +1,6 @@
+127.0.0.1 - - [16/Dec/2026 05:35:24] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 05:35:24] "GET /cart.js HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 05:35:24] "GET /view.js HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 05:35:24] "GET /site.css HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 05:35:25] "GET /index.html HTTP/1.1" 304 -
+PASS storefront layout, totals, restore, limits, focus and offline requests

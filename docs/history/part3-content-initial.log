@@ -1,0 +1,49 @@
+test_references (__main__.Curriculum.test_references) ... py-hello example: 1 passed
+py-hello trace: 1 passed
+py-hello coding: 1 passed
+py-vars example: 1 passed
+py-vars trace: 1 passed
+ERROR
+test_structure (__main__.Curriculum.test_structure) ... ok
+
+======================================================================
+ERROR: test_references (__main__.Curriculum.test_references)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/CodeQuest/tests/test_curriculum.py", line 37, in test_references
+    for line in pool.map(validate_one,items()): print(line,flush=True)
+                ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/mnt/data/CodeQuest/tests/test_curriculum.py", line 18, in validate_one
+    r=subprocess.run(cmd,input=inp,text=True,capture_output=True,check=True,timeout=5)
+  File "/usr/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 2129, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1269, in _check_timeout
+    raise TimeoutExpired(
+    ...<2 lines>...
+            stderr=b''.join(stderr_seq) if stderr_seq else None)
+subprocess.TimeoutExpired: Command '['/opt/pyvenv/bin/python', '/tmp/tmprhkw0com/main.py']' timed out after 5 seconds
+
+----------------------------------------------------------------------
+Ran 2 tests in 17.373s
+
+FAILED (errors=1)

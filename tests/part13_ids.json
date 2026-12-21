@@ -1,0 +1,14 @@
+[
+  "dl-perceptron",
+  "dl-activations",
+  "dl-forward",
+  "dl-loss",
+  "dl-backprop",
+  "dl-descent",
+  "dl-train",
+  "ai-tokenize",
+  "ai-vision",
+  "ai-attention",
+  "ai-retrieval",
+  "dl-xor"
+]

@@ -1,0 +1,348 @@
+[
+  {
+    "language": "general",
+    "title": "Debugging method",
+    "keywords": [
+      "debug",
+      "error",
+      "bug",
+      "trace",
+      "wrong answer"
+    ],
+    "body": "Reproduce the smallest failing case. Write down the expected result, then inspect the actual result and variable values at each step. Fix one cause at a time and rerun both the failing and earlier passing cases."
+  },
+  {
+    "language": "general",
+    "title": "Algorithm complexity",
+    "keywords": [
+      "complexity",
+      "big o",
+      "time complexity",
+      "space complexity"
+    ],
+    "body": "Count operations as input size n grows. A single full scan is O(n); nested independent full scans are O(n²); halving the search range is O(log n). Auxiliary space counts extra memory, not the input itself. These are bounds, not stopwatch timings."
+  },
+  {
+    "language": "general",
+    "title": "Binary search",
+    "keywords": [
+      "binary search",
+      "sorted",
+      "midpoint"
+    ],
+    "body": "Binary search requires sorted data. Maintain inclusive low and high indices, compute mid = low + (high - low) // 2 using integer division, and discard the half that cannot contain the target. Test empty lists and absent targets."
+  },
+  {
+    "language": "general",
+    "title": "Recursion and backtracking",
+    "keywords": [
+      "recursion",
+      "recursive",
+      "base case",
+      "backtracking"
+    ],
+    "body": "Identify the smallest case that returns immediately. Each recursive call must make progress. Backtracking tries a choice, explores it, and undoes the choice before trying another. Trace a tiny example to check the call stack."
+  },
+  {
+    "language": "general",
+    "title": "Stacks and queues",
+    "keywords": [
+      "stack",
+      "queue",
+      "lifo",
+      "fifo"
+    ],
+    "body": "A stack removes the most recently added item (LIFO). A queue removes the earliest added item (FIFO). Check empty structures before removal. A stack supports DFS; a queue supports BFS."
+  },
+  {
+    "language": "general",
+    "title": "Graphs and traversal",
+    "keywords": [
+      "graph",
+      "bfs",
+      "dfs",
+      "visited"
+    ],
+    "body": "Use an adjacency list to represent neighbours. BFS uses a queue and explores by distance; DFS uses a stack or recursion. Mark visited nodes to avoid revisiting cycles. With adjacency lists both are O(V+E)."
+  },
+  {
+    "language": "general",
+    "title": "Dynamic programming",
+    "keywords": [
+      "dynamic programming",
+      "memoization",
+      "tabulation",
+      "dp"
+    ],
+    "body": "Define a state, its recurrence and base cases. Memoization caches recursive results; tabulation fills states in dependency order. Derive the state from the problem before optimizing memory."
+  },
+  {
+    "language": "general",
+    "title": "Testing boundaries",
+    "keywords": [
+      "tests",
+      "testing",
+      "boundary",
+      "edge case",
+      "hidden"
+    ],
+    "body": "Test the smallest valid input, largest practical input, repeated values, negatives or zeros when allowed, and missing targets. Keep tests deterministic. Passing samples alone does not establish correctness."
+  },
+  {
+    "language": "python",
+    "title": "Python lists and slicing",
+    "keywords": [
+      "list",
+      "lists",
+      "slice",
+      "append",
+      "index"
+    ],
+    "body": "Lists are mutable ordered collections with zero-based indices. append adds one item; extend adds items from an iterable. Slicing excludes the stop index. Copy a list with a slice when you want a separate outer list."
+  },
+  {
+    "language": "python",
+    "title": "Python dictionaries",
+    "keywords": [
+      "dictionary",
+      "dict",
+      "key",
+      "keys",
+      "mapping"
+    ],
+    "body": "A dictionary maps hashable keys to values. Use d.get(key, default) when a missing key is expected. Iterating d gives keys; d.items() gives key-value pairs. Do not change its size during iteration."
+  },
+  {
+    "language": "python",
+    "title": "Functions and return",
+    "keywords": [
+      "function",
+      "return",
+      "parameter",
+      "argument"
+    ],
+    "body": "A function groups reusable work. Parameters receive arguments; return sends a value back to the caller. print only displays a value. A function without a return expression returns None."
+  },
+  {
+    "language": "python",
+    "title": "Python input and conversion",
+    "keywords": [
+      "input",
+      "int",
+      "float",
+      "split",
+      "convert"
+    ],
+    "body": "input() returns text. Convert with int or float only when the format is valid. split() separates whitespace-delimited tokens. Catch ValueError for invalid numeric input when the task requires validation."
+  },
+  {
+    "language": "python",
+    "title": "Exceptions and files",
+    "keywords": [
+      "exception",
+      "try",
+      "except",
+      "file",
+      "with"
+    ],
+    "body": "Use try/except for expected exceptions. Catch specific exceptions such as ValueError or OSError. with open(...) closes the file even if an exception occurs. Use encoding=\"utf-8\" for ordinary text files."
+  },
+  {
+    "language": "python",
+    "title": "Generators",
+    "keywords": [
+      "generator",
+      "yield",
+      "iterator",
+      "lazy"
+    ],
+    "body": "A generator pauses at yield and resumes when the next value is requested. It can produce values lazily instead of storing a whole list. A consumed generator is not automatically restarted."
+  },
+  {
+    "language": "c",
+    "title": "Pointers and arrays",
+    "keywords": [
+      "pointer",
+      "pointers",
+      "address",
+      "dereference",
+      "array"
+    ],
+    "body": "& obtains an address; * dereferences a valid pointer. Arrays passed to functions typically decay to pointers, so pass a length separately. Check bounds and lifetime before reading or writing."
+  },
+  {
+    "language": "c",
+    "title": "Dynamic memory",
+    "keywords": [
+      "malloc",
+      "calloc",
+      "realloc",
+      "free",
+      "memory"
+    ],
+    "body": "Allocate enough bytes for the number of elements, check for NULL, and release with free. Use a temporary pointer for realloc so failure does not lose the original allocation. Never use a freed pointer."
+  },
+  {
+    "language": "c",
+    "title": "Strings and input",
+    "keywords": [
+      "string",
+      "char",
+      "scanf",
+      "fgets",
+      "null terminator"
+    ],
+    "body": "A C string ends with a null byte. Reserve space for it. fgets reads at most the buffer size minus one characters and may retain a newline. Check input return values and avoid unbounded reads."
+  },
+  {
+    "language": "c",
+    "title": "Structures and functions",
+    "keywords": [
+      "struct",
+      "structure",
+      "function",
+      "prototype"
+    ],
+    "body": "A struct groups related fields. Access fields with . on a value and -> through a pointer. Declare function prototypes before use and keep declarations consistent with definitions."
+  },
+  {
+    "language": "cpp",
+    "title": "Vectors and references",
+    "keywords": [
+      "vector",
+      "reference",
+      "stl",
+      "push_back"
+    ],
+    "body": "A vector stores a resizable sequence. size() counts elements; push_back appends. A reference aliases an existing object. Growing a vector can invalidate its pointers, references and iterators."
+  },
+  {
+    "language": "cpp",
+    "title": "RAII and smart pointers",
+    "keywords": [
+      "raii",
+      "unique_ptr",
+      "shared_ptr",
+      "ownership"
+    ],
+    "body": "RAII ties resource lifetime to an object. unique_ptr represents exclusive ownership and can be moved, not copied. shared_ptr shares ownership; avoid cycles with weak_ptr. Prefer value types when possible."
+  },
+  {
+    "language": "cpp",
+    "title": "Polymorphism and classes",
+    "keywords": [
+      "class",
+      "virtual",
+      "inheritance",
+      "polymorphism",
+      "override"
+    ],
+    "body": "A class groups state and behaviour. Virtual methods dispatch using the dynamic object type through a base pointer or reference. Mark overriding functions override and use a virtual destructor for polymorphic bases."
+  },
+  {
+    "language": "cpp",
+    "title": "Templates and sorting",
+    "keywords": [
+      "template",
+      "lambda",
+      "sort",
+      "comparator"
+    ],
+    "body": "Templates generate code for suitable types at compile time. A lambda is a callable expression. A sort comparator must implement a strict weak ordering; use < rather than <= for ordinary ascending comparisons."
+  },
+  {
+    "language": "java",
+    "title": "Java classes and main",
+    "keywords": [
+      "java",
+      "main",
+      "class",
+      "static"
+    ],
+    "body": "A public class Main in Main.java can contain public static void main(String[] args). Static methods belong to the class. Instance methods operate on an object. Match capitalization and declared types."
+  },
+  {
+    "language": "java",
+    "title": "Java arrays and input",
+    "keywords": [
+      "array",
+      "scanner",
+      "length",
+      "input"
+    ],
+    "body": "Java arrays have fixed length and zero-based indices. arr.length is a field, not a method. Scanner nextInt reads a token; nextLine reads the remaining line, which may be empty after nextInt."
+  },
+  {
+    "language": "javascript",
+    "title": "JavaScript bindings and equality",
+    "keywords": [
+      "let",
+      "const",
+      "var",
+      "equality",
+      "coercion"
+    ],
+    "body": "const prevents reassignment of a binding, not mutation of an object. let allows block-scoped reassignment. === compares without implicit type coercion; == may convert operands."
+  },
+  {
+    "language": "javascript",
+    "title": "JavaScript arrays and functions",
+    "keywords": [
+      "array",
+      "map",
+      "filter",
+      "reduce",
+      "function"
+    ],
+    "body": "map transforms each element, filter selects matching elements, and reduce accumulates a result. Supply an explicit initial value for reduce where appropriate. Functions can return values or be passed as callbacks."
+  },
+  {
+    "language": "sql",
+    "title": "SQL filtering and grouping",
+    "keywords": [
+      "select",
+      "where",
+      "group by",
+      "having",
+      "aggregate",
+      "order by"
+    ],
+    "body": "WHERE filters individual rows before grouping. GROUP BY forms groups for aggregates such as COUNT and SUM. HAVING filters groups after aggregation. ORDER BY determines output ordering; without it row order is not guaranteed."
+  },
+  {
+    "language": "sql",
+    "title": "SQL null values",
+    "keywords": [
+      "null",
+      "is null",
+      "count",
+      "null values"
+    ],
+    "body": "NULL represents a missing or unknown value. Use IS NULL instead of = NULL. COUNT(*) counts rows; COUNT(column) counts non-NULL values. Be careful with comparisons involving NULL."
+  },
+  {
+    "language": "html",
+    "title": "Semantic HTML",
+    "keywords": [
+      "html",
+      "heading",
+      "semantic",
+      "tag",
+      "accessibility"
+    ],
+    "body": "Use headings for document structure, paragraphs for prose and lists for related items. Use meaningful elements such as main and nav. Give informative images alternative text. Close elements correctly and keep nesting valid."
+  },
+  {
+    "language": "css",
+    "title": "CSS box model and specificity",
+    "keywords": [
+      "css",
+      "box model",
+      "padding",
+      "margin",
+      "specificity",
+      "selector"
+    ],
+    "body": "The box consists of content, padding, border and margin. With border-box, declared width includes padding and border. The cascade uses origin, importance, specificity and order to resolve competing declarations."
+  }
+]

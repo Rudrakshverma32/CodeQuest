@@ -1,0 +1,76 @@
+test_http_datasets (test_science.ScienceTests.test_http_datasets) ... ok
+test_isolation_and_png (test_science.ScienceTests.test_isolation_and_png) ... ok
+test_missing_packages_fail_closed (test_science.ScienceTests.test_missing_packages_fail_closed) ... ok
+test_new_content (test_science.ScienceTests.test_new_content) ... ok
+test_new_references_in_isolation (test_science.ScienceTests.test_new_references_in_isolation) ... ds-stats example PASS
+ds-stats trace PASS
+ds-stats coding PASS
+ds-stats coding PASS
+ds-stats coding PASS
+ds-arrays example PASS
+ds-arrays trace PASS
+ds-arrays coding PASS
+ds-arrays coding PASS
+ds-arrays coding PASS
+ds-shape example PASS
+ds-shape trace PASS
+ds-shape coding PASS
+ds-shape coding PASS
+ds-shape coding PASS
+ds-frame example PASS
+ds-frame trace PASS
+ds-frame coding PASS
+ds-frame coding PASS
+ds-frame coding PASS
+ds-clean example PASS
+ds-clean trace PASS
+ds-clean coding PASS
+ds-clean coding PASS
+ds-clean coding PASS
+ds-group example PASS
+ds-group trace PASS
+ds-group coding PASS
+ds-group coding PASS
+ds-group coding PASS
+ds-plot example PASS
+ds-plot trace PASS
+ds-plot coding PASS
+ds-plot coding PASS
+ds-plot coding PASS
+ds-sales example PASS
+ds-sales trace PASS
+ds-sales coding PASS
+ds-sales coding PASS
+ds-sales coding PASS
+ml-split example PASS
+ml-split trace PASS
+ml-split coding PASS
+ml-split coding PASS
+ml-split coding PASS
+ml-linear example PASS
+ml-linear trace PASS
+ml-linear coding PASS
+ml-linear coding PASS
+ml-linear coding PASS
+ml-knn example PASS
+ml-knn trace PASS
+ml-knn coding PASS
+ml-knn coding PASS
+ml-knn coding PASS
+ml-metrics example PASS
+ml-metrics trace PASS
+ml-metrics coding PASS
+ml-metrics coding PASS
+ml-metrics coding PASS
+ml-project example PASS
+ml-project trace PASS
+ml-project coding PASS
+ml-project coding PASS
+ml-project coding PASS
+ok
+test_real_coding_submission (test_science.ScienceTests.test_real_coding_submission) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 46.635s
+
+OK

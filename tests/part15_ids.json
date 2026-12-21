@@ -1,0 +1,13 @@
+[
+  "dbms-keys",
+  "dbms-joins",
+  "dbms-normalization",
+  "dbms-index",
+  "os-fcfs",
+  "os-round-robin",
+  "os-pages",
+  "os-deadlock",
+  "se-tests",
+  "se-strategy",
+  "se-capacity"
+]

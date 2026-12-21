@@ -1,0 +1,17 @@
+{
+  "name": "codequest-web",
+  "version": "0.46.0",
+  "private": true,
+  "description": "CodeQuest offline academy running as a localhost web app for Windows 10/11",
+  "scripts": {
+    "dev": "node scripts/start-web.js",
+    "dev:prompt": "node scripts/start-web.js --prompt",
+    "start": "node scripts/start-web.js",
+    "check": "node scripts/start-web.js --check",
+    "test": "node scripts/start-web.js --test",
+    "diagnose": "node scripts/start-web.js --diagnose"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

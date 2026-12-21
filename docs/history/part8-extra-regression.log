@@ -1,0 +1,12 @@
+test_elite (test_part6.Part6Tests.test_elite) ... ok
+test_roadmap_references (test_part6.Part6Tests.test_roadmap_references) ... ok
+test_bank (test_revision.RevisionTests.test_bank) ... ok
+test_http_bootstrap (test_revision.RevisionTests.test_http_bootstrap) ... ok
+test_persistence_versions (test_workshop.WorkshopTests.test_persistence_versions) ... ok
+test_history_cap (test_workshop.WorkshopTests.test_history_cap) ... ok
+test_zip_roundtrip_and_rejection (test_workshop.WorkshopTests.test_zip_roundtrip_and_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.632s
+
+OK

@@ -1,0 +1,3 @@
+3 5 1 1
+PASS	9	exact reports
+PASS	65536	eight-command routes

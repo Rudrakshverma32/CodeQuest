@@ -1,0 +1,2172 @@
+{
+  "platform": "win32",
+  "outputs": {
+    "python": {
+      "py-hello": [
+        "CodeQuest\nReady to learn!"
+      ],
+      "py-vars": [
+        "10",
+        "5",
+        "0",
+        "75"
+      ],
+      "py-if": [
+        "Even",
+        "Odd",
+        "Even",
+        "Odd"
+      ],
+      "py-loop": [
+        "15",
+        "0",
+        "1",
+        "55",
+        "500500"
+      ],
+      "py-functions": [
+        "27",
+        "-8",
+        "0"
+      ],
+      "py-lists": [
+        "2",
+        "0",
+        "2"
+      ],
+      "py-dicts": [
+        "3",
+        "0",
+        "0"
+      ],
+      "py-errors": [
+        "24",
+        "Invalid",
+        "-6"
+      ],
+      "py-oop": [
+        "15",
+        "0",
+        "150"
+      ],
+      "py-budget": [
+        "60 30",
+        "0 0",
+        "105 100"
+      ],
+      "dsa-complexity": [
+        "10",
+        "0",
+        "49995000"
+      ],
+      "dsa-linear": [
+        "1",
+        "-1",
+        "-1"
+      ],
+      "dsa-stack": [
+        "YES",
+        "NO",
+        "NO",
+        "YES"
+      ],
+      "dsa-queue": [
+        "9 2",
+        "EMPTY",
+        "6 8"
+      ],
+      "py-recursion": [
+        "1",
+        "120",
+        "479001600"
+      ],
+      "py-backtrack": [
+        "0\n1",
+        "00\n01\n10\n11",
+        "000\n001\n010\n011\n100\n101\n110\n111"
+      ],
+      "py-files": [
+        "6",
+        "0",
+        "9"
+      ],
+      "dsa-bst": [
+        "YES",
+        "NO",
+        "YES"
+      ],
+      "dsa-bfs": [
+        "2",
+        "-1",
+        "0"
+      ],
+      "dsa-dfs": [
+        "2",
+        "3",
+        "1"
+      ]
+    },
+    "c": {
+      "c-hello": [
+        "Hello, CodeQuest!"
+      ],
+      "c-int": [
+        "3 2",
+        "2 0",
+        "0 2",
+        "9 9"
+      ],
+      "c-loop": [
+        "3\n2\n1\n0",
+        "0",
+        "1\n0",
+        "5\n4\n3\n2\n1\n0"
+      ],
+      "c-arrays": [
+        "9",
+        "-2",
+        "0"
+      ],
+      "c-functions": [
+        "6",
+        "1",
+        "8"
+      ],
+      "c-pointers": [
+        "7 2",
+        "4 -1",
+        "5 5"
+      ],
+      "c-strings": [
+        "5",
+        "0",
+        "3"
+      ],
+      "c-structs": [
+        "2",
+        "8",
+        "12"
+      ],
+      "c-memory": [
+        "6",
+        "-5",
+        "0"
+      ],
+      "c-files": [
+        "14",
+        "-6",
+        "0"
+      ],
+      "c-realloc": [
+        "10",
+        "-2",
+        "0"
+      ],
+      "c-fnptr": [
+        "7",
+        "-1",
+        "3"
+      ],
+      "c-bitmask": [
+        "7",
+        "5",
+        "8"
+      ],
+      "c-qsort": [
+        "-1 2 2 4",
+        "-2147483648 0 2147483647",
+        "9"
+      ],
+      "c-types": [
+        "3 3.50",
+        "-3 -3.50",
+        "0 0.00"
+      ],
+      "c-conditions": [
+        "DISTINCTION",
+        "PASS",
+        "FAIL",
+        "INVALID",
+        "FAIL"
+      ],
+      "c-switch": [
+        "9",
+        "-9",
+        "-12",
+        "INVALID"
+      ],
+      "c-for-nested": [
+        "#",
+        "#\n##\n###",
+        "#\n##\n###\n####\n#####"
+      ],
+      "c-do-while": [
+        "1",
+        "1",
+        "4",
+        "10"
+      ],
+      "c-scope": [
+        "11",
+        "11 12 13",
+        "11 12 13 14 15"
+      ]
+    },
+    "cpp": {
+      "cpp-hello": [
+        "Welcome to C++!"
+      ],
+      "cpp-vars": [
+        "12",
+        "1",
+        "1000000",
+        "84"
+      ],
+      "cpp-vectors": [
+        "10",
+        "0",
+        "6"
+      ],
+      "cpp-classes": [
+        "12",
+        "0",
+        "100"
+      ],
+      "cpp-templates": [
+        "3",
+        "-5",
+        "4"
+      ],
+      "cpp-maps": [
+        "2",
+        "0",
+        "0"
+      ],
+      "cpp-inventory": [
+        "1 4\n2 8\n3 1",
+        "7 0",
+        "9 7"
+      ],
+      "dsa-binary": [
+        "3",
+        "-1",
+        "-1",
+        "0"
+      ],
+      "dsa-linked": [
+        "14",
+        "0",
+        "-3"
+      ],
+      "dsa-sort": [
+        "1 2 2 4 8",
+        "-1",
+        "1 2 3 4"
+      ],
+      "cpp-virtual": [
+        "7",
+        "14",
+        "-6"
+      ],
+      "cpp-raii": [
+        "5",
+        "0",
+        "1"
+      ],
+      "cpp-lambda": [
+        "7 7 3 2 1",
+        "-1",
+        "5 0 -2 -3"
+      ],
+      "dsa-window": [
+        "9",
+        "-3",
+        "7"
+      ],
+      "dsa-twoptr": [
+        "YES",
+        "NO",
+        "YES",
+        "NO"
+      ],
+      "dsa-greedy": [
+        "3",
+        "0",
+        "1"
+      ],
+      "cpp-move": [
+        "4 0",
+        "0 0",
+        "-7 0"
+      ],
+      "dsa-heap": [
+        "7",
+        "5",
+        "-9"
+      ],
+      "dsa-hash": [
+        "8",
+        "NONE",
+        "NONE"
+      ],
+      "dsa-trie": [
+        "3",
+        "2",
+        "0"
+      ]
+    },
+    "javascript": {
+      "js-vars": [
+        "10",
+        "-12",
+        "0"
+      ],
+      "js-conditions": [
+        "Even",
+        "Odd",
+        "Even"
+      ],
+      "js-arrays": [
+        "12",
+        "-5",
+        "2"
+      ],
+      "js-functions": [
+        "32",
+        "212",
+        "-40"
+      ],
+      "js-closure": [
+        "1\n3\n2\n7",
+        "-3",
+        ""
+      ],
+      "js-json": [
+        "90",
+        "0",
+        "Invalid",
+        "Invalid"
+      ],
+      "js-async": [
+        "10",
+        "0",
+        "Invalid"
+      ],
+      "js-cart-state": [
+        "1",
+        "1",
+        "0"
+      ],
+      "js-reduce": [
+        "29",
+        "0",
+        "25"
+      ],
+      "js-start": [
+        "\"Hello Mira\"",
+        "\"Hello Dev\"",
+        "\"Hello A B\""
+      ],
+      "js-values": [
+        "\"number\"",
+        "\"string\"",
+        "\"boolean\"",
+        "\"object\""
+      ],
+      "js-convert": [
+        "8",
+        "-5",
+        "null",
+        "null"
+      ],
+      "js-arithmetic": [
+        "[3,2]",
+        "[0,0]",
+        "[2,0]",
+        "null"
+      ],
+      "js-interpolate": [
+        "\"Pen x3\"",
+        "\"Book x0\"",
+        "\"Tee S x2\""
+      ],
+      "js-range": [
+        "true",
+        "true",
+        "false",
+        "false",
+        "false"
+      ],
+      "js-fallback": [
+        "0",
+        "false",
+        "\"unknown\"",
+        "\"\""
+      ],
+      "js-switch": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "js-count": [
+        "14",
+        "0",
+        "1",
+        "55"
+      ],
+      "js-digits": [
+        "5",
+        "0",
+        "10",
+        "15"
+      ],
+      "js-stop": [
+        "5",
+        "0",
+        "0",
+        "6"
+      ]
+    },
+    "sql": {
+      "sql-select": [
+        "Asha | 80\nDev | 65\nMira | 95\nRavi | 70",
+        "Asha | 78\nDev | 20\nIra | 100\nRaj | 80",
+        "Ali | 79\nJia | 72\nZed | 99"
+      ],
+      "sql-filter": [
+        "Mira | 95\nAsha | 80",
+        "Ira | 100\nRaj | 80",
+        "Zed | 99"
+      ],
+      "sql-group": [
+        "blue | 135\nred | 175",
+        "blue | 78\ngreen | 180\nred | 20",
+        "blue | 79\nred | 171"
+      ],
+      "sql-having": [
+        "red | 175",
+        "green | 180",
+        "red | 171"
+      ],
+      "sql-rows": [
+        "1 | Dune\n2 | Tide\n3 | Fern\n4 | Loom\n5 | Pearl\n6 | Reed",
+        "1 | Dune\n2 | Tide\n3 | Fern\n4 | Loom\n5 | Pearl\n6 | Reed\n7 | Rose",
+        "1 | Cove\n2 | Sky\n3 | Lake"
+      ],
+      "sql-alias": [
+        "Dune | 899\nFern | 999\nLoom | 499\nPearl | 499\nReed | 799\nTide | 1199",
+        "Dune | 1000\nFern | 999\nLoom | 499\nPearl | 499\nReed | 799\nRose | 250\nTide | 1199",
+        "Cove | 300\nLake | 1200\nSky | 300"
+      ],
+      "sql-distinct": [
+        "bag\ncap\ntee",
+        "bag\ncap\nscarf\ntee",
+        "bag\ncap\ntee"
+      ],
+      "sql-sort": [
+        "5 | 499\n4 | 499\n6 | 799\n1 | 899\n3 | 999\n2 | 1199",
+        "7 | 250\n5 | 499\n4 | 499\n6 | 799\n3 | 999\n1 | 1000\n2 | 1199",
+        "2 | 300\n1 | 300\n3 | 1200"
+      ],
+      "sql-limit": [
+        "3 | Mira\n4 | Ravi",
+        "3 | Mira\n4 | Ravi",
+        "3 | Neel"
+      ],
+      "sql-constant": [
+        "1 | 449.5\n2 | 599.5\n3 | 499.5\n4 | 249.5\n5 | 249.5\n6 | 399.5",
+        "1 | 500.0\n2 | 599.5\n3 | 499.5\n4 | 249.5\n5 | 249.5\n6 | 399.5\n7 | 125.0",
+        "1 | 150.0\n2 | 150.0\n3 | 600.0"
+      ],
+      "sql-between": [
+        "1\n3\n4\n5\n6",
+        "3\n4\n5\n6",
+        ""
+      ],
+      "sql-membership": [
+        "1 | Dune\n2 | Tide\n3 | Fern\n5 | Pearl",
+        "1 | Dune\n2 | Tide\n3 | Fern\n5 | Pearl",
+        "2 | Sky\n3 | Lake"
+      ],
+      "sql-logic": [
+        "1\n3\n4",
+        "1\n3\n4",
+        "3"
+      ],
+      "sql-pattern": [
+        "Dune\nFern\nPearl\nReed\nTide",
+        "Dune\nFern\nPearl\nReed\nRose\nTide",
+        "Cove\nLake"
+      ],
+      "sql-arithmetic": [
+        "1 | 5394\n4 | 3992\n3 | 2997\n5 | 998\n2 | 0\n6 | 0",
+        "4 | 3992\n3 | 2997\n7 | 2500\n1 | 1000\n5 | 998\n2 | 0\n6 | 0",
+        "3 | 6000\n2 | 300\n1 | 0"
+      ],
+      "sql-case": [
+        "1 | ready\n2 | out\n3 | ready\n4 | ready\n5 | low\n6 | out",
+        "1 | low\n2 | out\n3 | ready\n4 | ready\n5 | low\n6 | out\n7 | ready",
+        "1 | out\n2 | low\n3 | ready"
+      ],
+      "sql-count": [
+        "5 | 3",
+        "6 | 4",
+        "3 | 1"
+      ],
+      "sql-sum": [
+        "2",
+        "4",
+        "0"
+      ],
+      "sql-mean": [
+        "815.67",
+        "749.29",
+        "600.0"
+      ],
+      "sql-extremes": [
+        "65 | 95 | 30",
+        "20 | 100 | 80",
+        "72 | 99 | 27"
+      ]
+    },
+    "html": {
+      "html-tags": [
+        "Tags: h1, p\nText: CodeQuest | Learn every day.",
+        "[[\"+\", \"h1\"], [\"text\", \"CodeQuest\"], [\"-\", \"h1\"], [\"+\", \"p\"], [\"text\", \"Learn every day.\"], [\"-\", \"p\"]]",
+        "[[\"h1\", {}], [\"p\", {}]]"
+      ],
+      "html-list": [
+        "Tags: ul, li, li, li\nText: HTML | CSS | JavaScript",
+        "[[\"+\", \"ul\"], [\"+\", \"li\"], [\"text\", \"HTML\"], [\"-\", \"li\"], [\"+\", \"li\"], [\"text\", \"CSS\"], [\"-\", \"li\"], [\"+\", \"li\"], [\"text\", \"JavaScript\"], [\"-\", \"li\"], [\"-\", \"ul\"]]",
+        "[[\"ul\", {}], [\"li\", {}], [\"li\", {}], [\"li\", {}]]"
+      ],
+      "html-semantic": [
+        "Tags: header, h1, main, p\nText: Market | Browse",
+        "[[\"+\", \"header\"], [\"+\", \"h1\"], [\"text\", \"Market\"], [\"-\", \"h1\"], [\"-\", \"header\"], [\"+\", \"main\"], [\"+\", \"p\"], [\"text\", \"Browse\"], [\"-\", \"p\"], [\"-\", \"main\"]]",
+        "[[\"header\", {}], [\"h1\", {}], [\"main\", {}], [\"p\", {}]]"
+      ],
+      "html-form": [
+        "Tags: form, label, input, button\nText: Quantity | Add",
+        "[[\"+\", \"form\"], [\"+\", \"label\"], [\"text\", \"Quantity\"], [\"-\", \"label\"], [\"+\", \"input\"], [\"+\", \"button\"], [\"text\", \"Add\"], [\"-\", \"button\"], [\"-\", \"form\"]]",
+        "[[\"form\", {}], [\"label\", {\"for\": \"qty\"}], [\"input\", {\"id\": \"qty\", \"min\": \"1\", \"name\": \"qty\", \"required\": true, \"type\": \"number\"}], [\"button\", {\"type\": \"submit\"}]]"
+      ],
+      "html-document": [
+        "Tags: html, head, title, body, h1\nText: Field notes | My journal",
+        "[[\"!\", \"doctype html\"], [\"+\", \"html\"], [\"+\", \"head\"], [\"+\", \"title\"], [\"text\", \"Field notes\"], [\"-\", \"title\"], [\"-\", \"head\"], [\"+\", \"body\"], [\"+\", \"h1\"], [\"text\", \"My journal\"], [\"-\", \"h1\"], [\"-\", \"body\"], [\"-\", \"html\"]]",
+        "[[\"html\", {\"lang\": \"en\"}], [\"head\", {}], [\"title\", {}], [\"body\", {}], [\"h1\", {}]]"
+      ],
+      "html-metadata": [
+        "Tags: head, meta, meta, title\nText: Campus",
+        "[[\"+\", \"head\"], [\"+\", \"meta\"], [\"+\", \"meta\"], [\"+\", \"title\"], [\"text\", \"Campus\"], [\"-\", \"title\"], [\"-\", \"head\"]]",
+        "[[\"head\", {}], [\"meta\", {\"charset\": \"utf-8\"}], [\"meta\", {\"content\": \"width=device-width, initial-scale=1\", \"name\": \"viewport\"}], [\"title\", {}]]"
+      ],
+      "html-syntax": [
+        "Tags: p\nText: 2 < 5 & 8 > 3",
+        "[[\"+\", \"p\"], [\"text\", \"2 < 5 & 8 > 3\"], [\"-\", \"p\"]]",
+        "[[\"p\", {\"title\": \"Comparison\"}]]"
+      ],
+      "html-rank": [
+        "Tags: h1, h2, h3, h2\nText: Course | Unit 1 | Arrays | Unit 2",
+        "[[\"+\", \"h1\"], [\"text\", \"Course\"], [\"-\", \"h1\"], [\"+\", \"h2\"], [\"text\", \"Unit 1\"], [\"-\", \"h2\"], [\"+\", \"h3\"], [\"text\", \"Arrays\"], [\"-\", \"h3\"], [\"+\", \"h2\"], [\"text\", \"Unit 2\"], [\"-\", \"h2\"]]",
+        "[[\"h1\", {}], [\"h2\", {}], [\"h3\", {}], [\"h2\", {}]]"
+      ],
+      "html-void": [
+        "Tags: p, br, hr, p\nText: Oak Road | Ambala | Next stop",
+        "[[\"+\", \"p\"], [\"text\", \"Oak Road\"], [\"+\", \"br\"], [\"text\", \"Ambala\"], [\"-\", \"p\"], [\"+\", \"hr\"], [\"+\", \"p\"], [\"text\", \"Next stop\"], [\"-\", \"p\"]]",
+        "[[\"p\", {}], [\"br\", {}], [\"hr\", {}], [\"p\", {}]]"
+      ],
+      "html-meaning": [
+        "Tags: p, strong, em, mark\nText: Notice | today | only",
+        "[[\"+\", \"p\"], [\"+\", \"strong\"], [\"text\", \"Notice\"], [\"-\", \"strong\"], [\"+\", \"em\"], [\"text\", \"today\"], [\"-\", \"em\"], [\"+\", \"mark\"], [\"text\", \"only\"], [\"-\", \"mark\"], [\"-\", \"p\"]]",
+        "[[\"p\", {}], [\"strong\", {}], [\"em\", {}], [\"mark\", {}]]"
+      ],
+      "html-code": [
+        "Tags: pre, code, p, kbd\nText: <p>Hello</p> | Enter",
+        "[[\"+\", \"pre\"], [\"+\", \"code\"], [\"text\", \"<p>Hello</p>\"], [\"-\", \"code\"], [\"-\", \"pre\"], [\"+\", \"p\"], [\"+\", \"kbd\"], [\"text\", \"Enter\"], [\"-\", \"kbd\"], [\"-\", \"p\"]]",
+        "[[\"pre\", {}], [\"code\", {}], [\"p\", {}], [\"kbd\", {}]]"
+      ],
+      "html-quote": [
+        "Tags: blockquote, p, p, cite\nText: Practice daily | Study diary",
+        "[[\"+\", \"blockquote\"], [\"+\", \"p\"], [\"text\", \"Practice daily\"], [\"-\", \"p\"], [\"-\", \"blockquote\"], [\"+\", \"p\"], [\"+\", \"cite\"], [\"text\", \"Study diary\"], [\"-\", \"cite\"], [\"-\", \"p\"]]",
+        "[[\"blockquote\", {\"cite\": \"notes.html\"}], [\"p\", {}], [\"p\", {}], [\"cite\", {}]]"
+      ],
+      "html-anchors": [
+        "Tags: nav, a, a\nText: Home | Lab guide",
+        "[[\"+\", \"nav\"], [\"+\", \"a\"], [\"text\", \"Home\"], [\"-\", \"a\"], [\"+\", \"a\"], [\"text\", \"Lab guide\"], [\"-\", \"a\"], [\"-\", \"nav\"]]",
+        "[[\"nav\", {}], [\"a\", {\"href\": \"../index.html\"}], [\"a\", {\"href\": \"guide.html\"}]]"
+      ],
+      "html-fragment": [
+        "Tags: a, h2\nText: Jump to lab | Lab",
+        "[[\"+\", \"a\"], [\"text\", \"Jump to lab\"], [\"-\", \"a\"], [\"+\", \"h2\"], [\"text\", \"Lab\"], [\"-\", \"h2\"]]",
+        "[[\"a\", {\"href\": \"#lab\"}], [\"h2\", {\"id\": \"lab\"}]]"
+      ],
+      "html-nested": [
+        "Tags: ol, li, ul, li, li\nText: Pack | Notebook | Travel",
+        "[[\"+\", \"ol\"], [\"+\", \"li\"], [\"text\", \"Pack\"], [\"+\", \"ul\"], [\"+\", \"li\"], [\"text\", \"Notebook\"], [\"-\", \"li\"], [\"-\", \"ul\"], [\"-\", \"li\"], [\"+\", \"li\"], [\"text\", \"Travel\"], [\"-\", \"li\"], [\"-\", \"ol\"]]",
+        "[[\"ol\", {\"start\": \"2\"}], [\"li\", {}], [\"ul\", {}], [\"li\", {}], [\"li\", {}]]"
+      ],
+      "html-glossary": [
+        "Tags: dl, dt, dd, dt, dd\nText: CPU | Processor | RAM | Working memory",
+        "[[\"+\", \"dl\"], [\"+\", \"dt\"], [\"text\", \"CPU\"], [\"-\", \"dt\"], [\"+\", \"dd\"], [\"text\", \"Processor\"], [\"-\", \"dd\"], [\"+\", \"dt\"], [\"text\", \"RAM\"], [\"-\", \"dt\"], [\"+\", \"dd\"], [\"text\", \"Working memory\"], [\"-\", \"dd\"], [\"-\", \"dl\"]]",
+        "[[\"dl\", {}], [\"dt\", {}], [\"dd\", {}], [\"dt\", {}], [\"dd\", {}]]"
+      ],
+      "html-article": [
+        "Tags: article, h2, p, aside, p\nText: Meetup | Friday | Free entry",
+        "[[\"+\", \"article\"], [\"+\", \"h2\"], [\"text\", \"Meetup\"], [\"-\", \"h2\"], [\"+\", \"p\"], [\"text\", \"Friday\"], [\"-\", \"p\"], [\"-\", \"article\"], [\"+\", \"aside\"], [\"+\", \"p\"], [\"text\", \"Free entry\"], [\"-\", \"p\"], [\"-\", \"aside\"]]",
+        "[[\"article\", {}], [\"h2\", {}], [\"p\", {}], [\"aside\", {}], [\"p\", {}]]"
+      ],
+      "html-time": [
+        "Tags: p, time, data\nText: 9 May | Morning",
+        "[[\"+\", \"p\"], [\"+\", \"time\"], [\"text\", \"9 May\"], [\"-\", \"time\"], [\"+\", \"data\"], [\"text\", \"Morning\"], [\"-\", \"data\"], [\"-\", \"p\"]]",
+        "[[\"p\", {}], [\"time\", {\"datetime\": \"2027-05-09\"}], [\"data\", {\"value\": \"AM\"}]]"
+      ],
+      "html-contacts": [
+        "Tags: footer, address, a\nText: Email editor",
+        "[[\"+\", \"footer\"], [\"+\", \"address\"], [\"+\", \"a\"], [\"text\", \"Email editor\"], [\"-\", \"a\"], [\"-\", \"address\"], [\"-\", \"footer\"]]",
+        "[[\"footer\", {}], [\"address\", {}], [\"a\", {\"href\": \"mailto:editor@example.org\"}]]"
+      ],
+      "html-landmarks": [
+        "Tags: nav, a, nav, a\nText: Home | Help",
+        "[[\"+\", \"nav\"], [\"+\", \"a\"], [\"text\", \"Home\"], [\"-\", \"a\"], [\"-\", \"nav\"], [\"+\", \"nav\"], [\"+\", \"a\"], [\"text\", \"Help\"], [\"-\", \"a\"], [\"-\", \"nav\"]]",
+        "[[\"nav\", {\"aria-label\": \"Primary\"}], [\"a\", {\"aria-current\": \"page\", \"href\": \"index.html\"}], [\"nav\", {\"aria-label\": \"Support\"}], [\"a\", {\"href\": \"help.html\"}]]"
+      ]
+    },
+    "css": {
+      "css-rules": [
+        "h1",
+        "color, font-size",
+        "h1 => color: purple; font-size: 32px"
+      ],
+      "css-box": [
+        ".card",
+        "padding, margin, background-color",
+        ".card => padding: 16px; margin: 8px; background-color: white"
+      ],
+      "css-flex": [
+        ".toolbar",
+        "display, align-items, gap",
+        ".toolbar => display: flex; align-items: center; gap: 8px"
+      ],
+      "css-grid": [
+        ".products",
+        "display, grid-template-columns, gap",
+        ".products => display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem"
+      ],
+      "css-class": [
+        "#shop\n.card",
+        "color\nbackground",
+        "#shop => color: indigo\n.card => background: linen"
+      ],
+      "css-scope": [
+        ".card > p\nh1, h2",
+        "color\nfont-family",
+        ".card > p => color: navy\nh1, h2 => font-family: serif"
+      ],
+      "css-peers": [
+        ".card + .card\n[data-pick]",
+        "border-top\nbackground",
+        ".card + .card => border-top: 2px solid teal\n[data-pick] => background: lavender"
+      ],
+      "css-states": [
+        "a:hover, a:focus-visible\n.card:first-child",
+        "color\nborder",
+        "a:hover, a:focus-visible => color: purple\n.card:first-child => border: 2px solid navy"
+      ],
+      "css-specificity": [
+        ".card .price\n.price",
+        "color\ncolor",
+        ".card .price => color: teal\n.price => color: maroon"
+      ],
+      "css-weight": [
+        ".price\n:where(.card .price)",
+        "color\ncolor",
+        ".price => color: teal\n:where(.card .price) => color: red"
+      ],
+      "css-inherit": [
+        ".card\n.card button",
+        "color\ncolor, font",
+        ".card => color: maroon\n.card button => color: inherit; font: inherit"
+      ],
+      "css-sizing": [
+        ".card",
+        "box-sizing, width, padding, border",
+        ".card => box-sizing: border-box; width: 240px; padding: 16px; border: 2px solid navy"
+      ],
+      "css-units": [
+        ".card",
+        "width, font-size, padding",
+        ".card => width: 80%; font-size: 20px; padding: 1em"
+      ],
+      "css-flow": [
+        "nav a",
+        "display, width, padding",
+        "nav a => display: inline-block; width: 6rem; padding: 0.5rem"
+      ],
+      "css-margins": [
+        "main\n.card",
+        "max-width, margin-inline\nmargin-block",
+        "main => max-width: 28rem; margin-inline: auto\n.card => margin-block: 16px"
+      ],
+      "css-overflow": [
+        ".card\n.products",
+        "max-width, overflow-wrap\noverflow-x",
+        ".card => max-width: 12rem; overflow-wrap: anywhere\n.products => overflow-x: auto"
+      ],
+      "css-logical": [
+        ".card",
+        "border-inline-start, padding-inline-start, direction",
+        ".card => border-inline-start: 4px solid teal; padding-inline-start: 1rem; direction: rtl"
+      ],
+      "css-type": [
+        "body\nh2",
+        "font-family, line-height\nfont-size",
+        "body => font-family: system-ui, sans-serif; line-height: 1.5\nh2 => font-size: 20px"
+      ],
+      "css-contrast": [
+        "body\na",
+        "color, background\ncolor, text-decoration",
+        "body => color: #142638; background: #ffffff\na => color: #075450; text-decoration: underline"
+      ],
+      "css-surface": [
+        ".card",
+        "background, border-radius, padding",
+        ".card => background: linear-gradient(135deg, linen, lavender); border-radius: 16px; padding: 1rem"
+      ]
+    },
+    "typescript": {
+      "typescript-types": [
+        "5",
+        "3",
+        "0"
+      ],
+      "typescript-functions": [
+        "12\n7",
+        "-15\n-2",
+        "0\n0"
+      ],
+      "ts-intro": [
+        "\"Hello Mira\"",
+        "\"Hello Dev\"",
+        "\"Hello \""
+      ],
+      "ts-infer": [
+        "6",
+        "-3",
+        "0"
+      ],
+      "ts-bool": [
+        "false",
+        "true",
+        "true"
+      ],
+      "ts-format": [
+        "\"TEE\"",
+        "\"RED\"",
+        "\"\""
+      ],
+      "ts-parse": [
+        "3",
+        "null",
+        "null",
+        "-2.5"
+      ],
+      "ts-literal": [
+        "\"stop\"",
+        "\"go\"",
+        "\"wait\""
+      ],
+      "ts-template": [
+        "\"ID-7\"",
+        "\"ID-0\"",
+        "\"ID-12\""
+      ],
+      "ts-params": [
+        "9",
+        "0",
+        "16"
+      ],
+      "ts-optional": [
+        "20",
+        "0",
+        "8"
+      ],
+      "ts-rest": [
+        "6",
+        "1",
+        "0"
+      ],
+      "ts-callback": [
+        "[\"P\",\"N\"]",
+        "[\"Z\"]",
+        "[]"
+      ],
+      "ts-void": [
+        "[\"A\"]",
+        "[\" \"]",
+        "[]"
+      ],
+      "ts-tuple": [
+        "[3,\"S\"]",
+        "[0,\"M\"]",
+        "[-1,\"\"]"
+      ],
+      "ts-readonly": [
+        "[2,10]",
+        "[-1,2,2]",
+        "[]"
+      ],
+      "ts-object": [
+        "150",
+        "0",
+        "0"
+      ],
+      "ts-alias": [
+        "\"B, A\"",
+        "\"Roy, Dev\"",
+        "\"Z, X\""
+      ],
+      "ts-interface": [
+        "\"A (1)\"",
+        "\"B (0)\"",
+        "\"Dev (4)\""
+      ],
+      "ts-missing": [
+        "\"Dev\"",
+        "\"Guest\"",
+        "\"\""
+      ]
+    },
+    "csharp": {
+      "csharp-basics": [
+        "7"
+      ],
+      "csharp-arrays": [
+        "15"
+      ],
+      "csharp-infer": [
+        "10",
+        "4",
+        "-5"
+      ],
+      "csharp-divide": [
+        "2 1",
+        "0 11",
+        "0 0",
+        "2 0"
+      ],
+      "csharp-price": [
+        "1.05",
+        "0.07",
+        "0.00",
+        "1.20"
+      ],
+      "csharp-format": [
+        "T-0008",
+        "T-0150",
+        "T-0000",
+        "T-1000"
+      ],
+      "csharp-bands": [
+        "fail",
+        "pass",
+        "invalid",
+        "fail",
+        "pass"
+      ],
+      "csharp-logic": [
+        "False",
+        "True",
+        "True",
+        "False"
+      ],
+      "csharp-switch": [
+        "work",
+        "rest",
+        "invalid",
+        "rest"
+      ],
+      "csharp-loop": [
+        "10",
+        "0",
+        "1",
+        "55"
+      ],
+      "csharp-digits": [
+        "7",
+        "0",
+        "18",
+        "8"
+      ],
+      "csharp-early": [
+        "False",
+        "True",
+        "False",
+        "True",
+        "False"
+      ],
+      "csharp-alias": [
+        "6 6",
+        "0 0",
+        "-4 -4"
+      ],
+      "csharp-clone": [
+        "4 0",
+        "-1 0",
+        "0 0"
+      ],
+      "csharp-matrix": [
+        "9",
+        "4",
+        "0"
+      ],
+      "csharp-text": [
+        "go Go",
+        "hello HELLO",
+        "a a"
+      ],
+      "csharp-units": [
+        "2 2",
+        "1 2",
+        "2 4",
+        "1 3"
+      ],
+      "csharp-fields": [
+        "a/b",
+        "a//c",
+        "/z/",
+        "one"
+      ],
+      "csharp-builder": [
+        "aabb",
+        "XX",
+        "GGoo"
+      ],
+      "csharp-method": [
+        "3",
+        "0",
+        "4"
+      ]
+    },
+    "bash": {
+      "bash-variables": [
+        "5",
+        "-5",
+        "0"
+      ],
+      "bash-loops": [
+        "12",
+        "0",
+        "30"
+      ],
+      "bash-hello": [
+        "Welcome Rudraksh",
+        "Welcome A B",
+        "Welcome 50%",
+        "Welcome *"
+      ],
+      "bash-literal": [
+        "$item apple",
+        "$item red hat",
+        "$item $5",
+        "$item *"
+      ],
+      "bash-read": [
+        "<new file>",
+        "<a\\b>",
+        "<>",
+        "< a >"
+      ],
+      "bash-length": [
+        "2 OK",
+        "9 LONG",
+        "8 OK",
+        "0 OK"
+      ],
+      "bash-math": [
+        "0 2 5",
+        "1 1 1",
+        "0 0 0",
+        "24 0 0"
+      ],
+      "bash-decimal": [
+        "9",
+        "11",
+        "1",
+        "100000"
+      ],
+      "bash-compare": [
+        "NEG",
+        "ZERO",
+        "POS",
+        "POS"
+      ],
+      "bash-range": [
+        "PASS",
+        "FAIL",
+        "INVALID",
+        "INVALID",
+        "PASS"
+      ],
+      "bash-case": [
+        "YES",
+        "UNKNOWN",
+        "NO",
+        "UNKNOWN"
+      ],
+      "bash-suffix": [
+        "SCRIPT",
+        "OTHER",
+        "OTHER",
+        "SCRIPT"
+      ],
+      "bash-path": [
+        "c.txt",
+        "file",
+        "EMPTY",
+        "EMPTY"
+      ],
+      "bash-extension": [
+        "a.b",
+        ".env",
+        "file",
+        "note"
+      ],
+      "bash-replace": [
+        "new_file",
+        "a__b",
+        "c9",
+        "hello"
+      ],
+      "bash-countdown": [
+        "3 2 1 GO",
+        "GO",
+        "1 GO",
+        "4 3 2 1 GO"
+      ],
+      "bash-skip": [
+        "12",
+        "27",
+        "0",
+        "3"
+      ],
+      "bash-nested": [
+        "6",
+        "10",
+        "0",
+        "1"
+      ],
+      "bash-args": [
+        "2[red hat][end]",
+        "2[][end]",
+        "2[*][end]",
+        "2[-a][end]"
+      ],
+      "bash-forward": [
+        "[A][two words][Z]",
+        "[A][][Z]",
+        "[A][*][Z]",
+        "[A][1][Z]"
+      ]
+    },
+    "java": {
+      "java-print": [
+        "Hello, Java!\nLevel 1"
+      ],
+      "java-arithmetic": [
+        "11\n5",
+        "6\n-12",
+        "0\n0"
+      ],
+      "java-conditions": [
+        "Positive",
+        "Negative",
+        "Zero"
+      ],
+      "java-arrays": [
+        "80\n50",
+        "0\n0",
+        "231\n100"
+      ],
+      "java-hashmap": [
+        "3",
+        "0",
+        "0"
+      ],
+      "java-priority": [
+        "7",
+        "-2",
+        "2"
+      ],
+      "java-input": [
+        "Name: Riya\nAge: 18",
+        "Name: Sam\nAge: 0",
+        "Name: Alex\nAge: 120"
+      ],
+      "java-types": [
+        "2500000000",
+        "-1000000000000000000",
+        "0"
+      ],
+      "java-casts": [
+        "3 3.50",
+        "-3 -3.50",
+        "0 0.25"
+      ],
+      "java-logic": [
+        "ELIGIBLE",
+        "NO",
+        "NO"
+      ],
+      "java-switch": [
+        "MON",
+        "SUN",
+        "INVALID"
+      ],
+      "java-while": [
+        "12",
+        "0",
+        "108"
+      ],
+      "java-for-loop": [
+        "18",
+        "30",
+        "0"
+      ],
+      "java-methods": [
+        "8",
+        "-3",
+        "5"
+      ],
+      "java-overload": [
+        "7",
+        "11000000000",
+        "0"
+      ],
+      "java-recursion": [
+        "1",
+        "120",
+        "2432902008176640000"
+      ],
+      "java-array-ref": [
+        "[1, 2, -3]\n[2, 4, -6]",
+        "[]\n[]",
+        "[7]\n[14]"
+      ],
+      "java-matrix": [
+        "1 4\n2 5\n3 6",
+        "7\n8\n9",
+        "4"
+      ],
+      "java-strings": [
+        "SAME",
+        "IGNORE_CASE",
+        "DIFFERENT",
+        "SAME"
+      ],
+      "java-builder": [
+        "edoC",
+        "b a",
+        "EMPTY"
+      ]
+    },
+    "ruby": {
+      "ruby-basics": [
+        "25",
+        "16",
+        "0"
+      ],
+      "ruby-collections": [
+        "6",
+        "2",
+        "0"
+      ],
+      "ruby-label": [
+        "Seat-3/6",
+        "Seat-0/0",
+        "Seat-7/14"
+      ],
+      "ruby-divmod": [
+        "2 5",
+        "0 59",
+        "0 0",
+        "1 0"
+      ],
+      "ruby-ratio": [
+        "1.75",
+        "-0.25",
+        "0.0",
+        "2.0"
+      ],
+      "ruby-pad": [
+        "L0007",
+        "L0000",
+        "L1000"
+      ],
+      "ruby-truth": [
+        "empty",
+        "present",
+        "present"
+      ],
+      "ruby-case": [
+        "fail",
+        "pass",
+        "pass",
+        "invalid",
+        "invalid"
+      ],
+      "ruby-guard": [
+        "false",
+        "true",
+        "true",
+        "false"
+      ],
+      "ruby-times": [
+        "10",
+        "0",
+        "1",
+        "15"
+      ],
+      "ruby-step": [
+        "9",
+        "0",
+        "0",
+        "18"
+      ],
+      "ruby-digits": [
+        "7",
+        "0",
+        "10",
+        "8"
+      ],
+      "ruby-bytes": [
+        "2 2",
+        "1 2",
+        "2 4",
+        "1 4"
+      ],
+      "ruby-clean": [
+        "go",
+        "ruby",
+        "#a"
+      ],
+      "ruby-fields": [
+        "a/b",
+        "a//c",
+        "/z/",
+        "one"
+      ],
+      "ruby-symbol": [
+        "A false",
+        "Ruby false",
+        "7 false"
+      ],
+      "ruby-index": [
+        "9",
+        "4",
+        "4",
+        "missing",
+        "missing"
+      ],
+      "ruby-copy": [
+        "4 0",
+        "-2 0",
+        "0 0"
+      ],
+      "ruby-queue": [
+        "4 7,9",
+        "4 7,0",
+        "4 7,-1"
+      ],
+      "ruby-lookup": [
+        "0",
+        "3",
+        "missing"
+      ]
+    },
+    "php": {
+      "php-variables": [
+        "10",
+        "-6",
+        "0"
+      ],
+      "php-arrays": [
+        "7",
+        "0",
+        "13"
+      ],
+      "php-label": [
+        "Order-3/6",
+        "Order-0/0",
+        "Order--2/-4"
+      ],
+      "php-strict": [
+        "exact",
+        "other",
+        "other",
+        "other"
+      ],
+      "php-units": [
+        "2 3",
+        "0 0",
+        "0 7",
+        "2 0"
+      ],
+      "php-money": [
+        "1.05",
+        "0.07",
+        "0.00",
+        "2.00"
+      ],
+      "php-range": [
+        "fail",
+        "pass",
+        "invalid",
+        "invalid",
+        "pass"
+      ],
+      "php-match": [
+        "work",
+        "rest",
+        "invalid",
+        "rest"
+      ],
+      "php-guard": [
+        "no",
+        "yes",
+        "yes",
+        "no"
+      ],
+      "php-for": [
+        "12",
+        "0",
+        "0",
+        "6"
+      ],
+      "php-digits": [
+        "7",
+        "0",
+        "18",
+        "7"
+      ],
+      "php-break": [
+        "other",
+        "prime",
+        "other",
+        "prime",
+        "other"
+      ],
+      "php-bytes": [
+        "2 3",
+        "2 3",
+        "3 4",
+        "4 5"
+      ],
+      "php-find": [
+        "0",
+        "missing",
+        "1",
+        "1"
+      ],
+      "php-split": [
+        "a/b",
+        "a//b",
+        "one",
+        "/a/"
+      ],
+      "php-slug": [
+        "red-tee",
+        "go",
+        "a--b"
+      ],
+      "php-append": [
+        "2 2",
+        "0 2",
+        "-1 2"
+      ],
+      "php-assoc": [
+        "0",
+        "3",
+        "missing"
+      ],
+      "php-presence": [
+        "null",
+        "value",
+        "absent"
+      ],
+      "php-filter": [
+        "[3,0,4]",
+        "[0,4]",
+        "[0,0,4]"
+      ]
+    },
+    "lua": {
+      "lua-tables": [
+        "6",
+        "3",
+        "0"
+      ],
+      "lua-local": [
+        "4",
+        "0",
+        "13",
+        "-4"
+      ],
+      "lua-swap": [
+        "7,3",
+        "7,7",
+        "7,-1"
+      ],
+      "lua-join": [
+        "ID-007",
+        "ID-A",
+        "ID-a9"
+      ],
+      "lua-kind": [
+        "number",
+        "nil",
+        "number",
+        "number"
+      ],
+      "lua-floor": [
+        "2,1",
+        "-1,3",
+        "0,0",
+        "1,0"
+      ],
+      "lua-sign": [
+        "cold",
+        "zero",
+        "warm"
+      ],
+      "lua-truth": [
+        "0",
+        "missing",
+        "-9"
+      ],
+      "lua-bounds": [
+        "no",
+        "yes",
+        "yes",
+        "no"
+      ],
+      "lua-sum": [
+        "0",
+        "10",
+        "1",
+        "55"
+      ],
+      "lua-step": [
+        "531",
+        "642",
+        "1"
+      ],
+      "lua-while": [
+        "0",
+        "4",
+        "3",
+        "1"
+      ],
+      "lua-repeat": [
+        "1",
+        "3",
+        "1",
+        "4"
+      ],
+      "lua-func": [
+        "16",
+        "0",
+        "25"
+      ],
+      "lua-multi": [
+        "5,8",
+        "5,5",
+        "-2,5"
+      ],
+      "lua-scope": [
+        "3\n2",
+        "0\n-1",
+        "1\n0"
+      ],
+      "lua-guard": [
+        "undefined",
+        "4",
+        "-5"
+      ],
+      "lua-insert": [
+        "A-X-B",
+        "A-AB-B",
+        "A-0-B"
+      ],
+      "lua-remove": [
+        "BC",
+        "AC",
+        "AB"
+      ],
+      "lua-walk": [
+        "14",
+        "0",
+        "20"
+      ]
+    },
+    "r": {
+      "r-vectors": [
+        "4",
+        "3",
+        "0",
+        "5"
+      ],
+      "r-missing": [
+        "8",
+        "0",
+        "3",
+        "12"
+      ],
+      "r-scalar": [
+        "10",
+        "0",
+        "6"
+      ],
+      "r-type": [
+        "integer",
+        "integer",
+        "integer"
+      ],
+      "r-label": [
+        "S-007",
+        "S-B",
+        "S-a1"
+      ],
+      "r-scale": [
+        "2 4 6",
+        "2 -2 6",
+        "2 0 6"
+      ],
+      "r-recycle": [
+        "3 3 5 5",
+        "1 3 3 5",
+        "-1 3 1 5"
+      ],
+      "r-seq": [
+        "10",
+        "0",
+        "1",
+        "55"
+      ],
+      "r-repeat": [
+        "1 1 2 2",
+        "0 0 2 2",
+        "-1 -1 2 2"
+      ],
+      "r-index": [
+        "10",
+        "20",
+        "30"
+      ],
+      "r-exclude": [
+        "5 7",
+        "3 7",
+        "3 5"
+      ],
+      "r-names": [
+        "4",
+        "8",
+        "NA"
+      ],
+      "r-mask": [
+        "5",
+        "0",
+        "9",
+        "8"
+      ],
+      "r-present": [
+        "2",
+        "2",
+        "2"
+      ],
+      "r-fill": [
+        "8",
+        "2",
+        "0"
+      ],
+      "r-allna": [
+        "empty",
+        "0",
+        "-3",
+        "7"
+      ],
+      "r-if": [
+        "low",
+        "normal",
+        "normal",
+        "high"
+      ],
+      "r-ifelse": [
+        "N N P",
+        "N P P",
+        "N P P"
+      ],
+      "r-for": [
+        "14",
+        "0",
+        "1",
+        "30"
+      ],
+      "r-while": [
+        "0",
+        "4",
+        "3",
+        "1"
+      ]
+    },
+    "dart": {
+      "dart-lists": [
+        "6",
+        "3",
+        "0"
+      ],
+      "dart-start": [
+        "2",
+        "7",
+        "-1"
+      ],
+      "dart-infer": [
+        "6",
+        "0",
+        "1"
+      ],
+      "dart-label": [
+        "Pass-007",
+        "Pass-A",
+        "Pass-a2"
+      ],
+      "dart-const": [
+        "6",
+        "0",
+        "30"
+      ],
+      "dart-divide": [
+        "2",
+        "-2",
+        "0",
+        "1"
+      ],
+      "dart-mod": [
+        "6",
+        "0",
+        "1",
+        "0"
+      ],
+      "dart-branch": [
+        "invalid",
+        "free",
+        "paid",
+        "free"
+      ],
+      "dart-bool": [
+        "yes",
+        "no",
+        "no",
+        "yes"
+      ],
+      "dart-for": [
+        "10",
+        "0",
+        "1",
+        "55"
+      ],
+      "dart-while": [
+        "6",
+        "0",
+        "27",
+        "1"
+      ],
+      "dart-skip": [
+        "4",
+        "9",
+        "0"
+      ],
+      "dart-stop": [
+        "0",
+        "1",
+        "-1"
+      ],
+      "dart-function": [
+        "5",
+        "-1",
+        "1"
+      ],
+      "dart-named": [
+        "6,10",
+        "0,0",
+        "3,5"
+      ],
+      "dart-parse": [
+        "0",
+        "bad",
+        "-8",
+        "7"
+      ],
+      "dart-promote": [
+        "10",
+        "invalid",
+        "0",
+        "-4"
+      ],
+      "dart-spread": [
+        "2,4",
+        "2,0",
+        "2,-2"
+      ],
+      "dart-generate": [
+        "1",
+        "1,4,9",
+        "1,4,9,16"
+      ],
+      "dart-sort": [
+        "5,3,2",
+        "5,2,-1",
+        "5,5,2",
+        "9,5,2"
+      ]
+    },
+    "go": {
+      "go-basics": [
+        "12",
+        "0",
+        "72"
+      ],
+      "go-loops": [
+        "10",
+        "0",
+        "3"
+      ],
+      "go-units": [
+        "2 1",
+        "0 5",
+        "0 0",
+        "2 0"
+      ],
+      "go-money": [
+        "1.05",
+        "0.07",
+        "0.00",
+        "2.00"
+      ],
+      "go-ratio": [
+        "0.75",
+        "2.00",
+        "-0.25",
+        "0.00"
+      ],
+      "go-gate": [
+        "true",
+        "false",
+        "true",
+        "false"
+      ],
+      "go-sign": [
+        "loss",
+        "even",
+        "gain"
+      ],
+      "go-route": [
+        "work",
+        "rest",
+        "rest",
+        "invalid",
+        "invalid"
+      ],
+      "go-sum": [
+        "14",
+        "1",
+        "0",
+        "55"
+      ],
+      "go-digits": [
+        "7",
+        "10",
+        "0",
+        "9"
+      ],
+      "go-skip": [
+        "12",
+        "3",
+        "0",
+        "1"
+      ],
+      "go-factor": [
+        "false",
+        "true",
+        "false",
+        "true",
+        "false"
+      ],
+      "go-bytes": [
+        "2",
+        "2",
+        "12",
+        "1"
+      ],
+      "go-runes": [
+        "2",
+        "1",
+        "2",
+        "2"
+      ],
+      "go-vowels": [
+        "2",
+        "0",
+        "5",
+        "1"
+      ],
+      "go-split": [
+        "a/b",
+        "a//c",
+        "one",
+        "/a/"
+      ],
+      "go-array": [
+        "[2 2 3] [4 2 3]",
+        "[-1 2 3] [-2 2 3]",
+        "[0 2 3] [0 2 3]"
+      ],
+      "go-views": [
+        "[1 3 8 4]",
+        "[1 3 0 4]",
+        "[1 3 -2 4]"
+      ],
+      "go-clone": [
+        "[5 4] [0 4]",
+        "[-3 4] [0 4]",
+        "[0 4] [0 4]"
+      ],
+      "go-grow": [
+        "1 4 7",
+        "1 1 7",
+        "1 10 7"
+      ]
+    },
+    "rust": {
+      "rust-basics": [
+        "21"
+      ],
+      "rust-ownership": [
+        "4\ncode"
+      ],
+      "rust-shadow": [
+        "8",
+        "-1",
+        "15"
+      ],
+      "rust-split": [
+        "2 1",
+        "0 6",
+        "0 0",
+        "2 0"
+      ],
+      "rust-cast": [
+        "1.75",
+        "0.00",
+        "-0.25"
+      ],
+      "rust-checked": [
+        "255",
+        "full",
+        "full",
+        "10"
+      ],
+      "rust-branch": [
+        "odd",
+        "even",
+        "even"
+      ],
+      "rust-match": [
+        "fail",
+        "pass",
+        "pass",
+        "invalid",
+        "invalid"
+      ],
+      "rust-tuple": [
+        "3 10",
+        "10 17",
+        "10 10"
+      ],
+      "rust-range": [
+        "12",
+        "0",
+        "0",
+        "6"
+      ],
+      "rust-while": [
+        "3",
+        "1",
+        "1",
+        "2"
+      ],
+      "rust-loop": [
+        "8",
+        "8",
+        "1",
+        "1"
+      ],
+      "rust-fn": [
+        "27",
+        "-8",
+        "0"
+      ],
+      "rust-move": [
+        "Go!",
+        "a!",
+        "猫!"
+      ],
+      "rust-clone": [
+        "abc-v2 abc",
+        "X-v2 X",
+        "猫-v2 猫"
+      ],
+      "rust-copy": [
+        "5 -5",
+        "-2 2",
+        "0 0"
+      ],
+      "rust-borrow": [
+        "6",
+        "-2",
+        "0"
+      ],
+      "rust-slice": [
+        "[3, 8, 9]",
+        "[0, 8, 9]",
+        "[-4, 8, 9]"
+      ],
+      "rust-disjoint": [
+        "[3, 2, 7, 4]",
+        "[3, 2, 0, 4]",
+        "[3, 2, -2, 4]"
+      ],
+      "rust-unicode": [
+        "4 2",
+        "2 1",
+        "2 2",
+        "4 1"
+      ]
+    },
+    "kotlin": {
+      "kotlin-basics": [
+        "42"
+      ],
+      "kotlin-nulls": [
+        "-1"
+      ],
+      "kotlin-infer": [
+        "5",
+        "-3",
+        "-7"
+      ],
+      "kotlin-division": [
+        "2 5",
+        "0 59",
+        "0 0",
+        "1 0"
+      ],
+      "kotlin-convert": [
+        "0.75",
+        "2.0",
+        "-0.25",
+        "0.0"
+      ],
+      "kotlin-template": [
+        "K-007",
+        "K-012",
+        "K-1000",
+        "K-000"
+      ],
+      "kotlin-if": [
+        "odd",
+        "even",
+        "even"
+      ],
+      "kotlin-when": [
+        "fail",
+        "pass",
+        "pass",
+        "invalid",
+        "invalid"
+      ],
+      "kotlin-guard": [
+        "false",
+        "true",
+        "true",
+        "false"
+      ],
+      "kotlin-range": [
+        "9",
+        "4",
+        "0",
+        "1"
+      ],
+      "kotlin-until": [
+        "6",
+        "0",
+        "0",
+        "10"
+      ],
+      "kotlin-while": [
+        "7",
+        "0",
+        "18",
+        "7"
+      ],
+      "kotlin-chars": [
+        "2 2",
+        "1 2",
+        "2 4",
+        "1 3"
+      ],
+      "kotlin-clean": [
+        "go",
+        "kotlin",
+        "#a"
+      ],
+      "kotlin-fields": [
+        "a/b",
+        "a//c",
+        "/z/",
+        "abc"
+      ],
+      "kotlin-parse": [
+        "7",
+        "invalid",
+        "0",
+        "invalid",
+        "-3"
+      ],
+      "kotlin-safe": [
+        "green",
+        "missing",
+        "blue",
+        "missing"
+      ],
+      "kotlin-smart": [
+        "negative",
+        "invalid",
+        "zero",
+        "positive"
+      ],
+      "kotlin-expr": [
+        "9",
+        "16",
+        "0"
+      ],
+      "kotlin-defaults": [
+        "15 21",
+        "0 0",
+        "5 7"
+      ]
+    },
+    "science": {
+      "ds-arrays": [
+        "3 5 7",
+        "-3 1 11",
+        "19"
+      ],
+      "ds-shape": [
+        "5 7 9",
+        "-4 3",
+        "12"
+      ],
+      "ds-frame": [
+        "2",
+        "0",
+        "2"
+      ],
+      "ds-clean": [
+        "2.0 4.0 6.0",
+        "5.0 5.0 5.0",
+        "-2.0 0.0 2.0"
+      ],
+      "ds-group": [
+        "A 2\nB 5",
+        "Z -3",
+        "A 4\nX 0"
+      ],
+      "ds-plot": [
+        "3 12",
+        "1 0",
+        "4 14"
+      ],
+      "ds-sales": [
+        "Books 600\nPaper 200\nPens 225\nTOTAL 1025",
+        "A 8\nTOTAL 8",
+        "A 6\nZ 2\nTOTAL 8"
+      ],
+      "ml-linear": [
+        "7.0",
+        "6.0",
+        "5.0"
+      ],
+      "ml-knn": [
+        "1",
+        "1",
+        "0"
+      ],
+      "ml-project": [
+        "0.00 75.0 80.0",
+        "3.00 30.0 40.0",
+        "0.00 3.0 1.0"
+      ],
+      "dl-forward": [
+        "7 10",
+        "0 1",
+        "0 4"
+      ],
+      "dl-train": [
+        "1.500 0.625",
+        "0.000 4.000",
+        "0.200 0.640"
+      ],
+      "ai-vision": [
+        "-3",
+        "12 16\n24 28",
+        "0 0"
+      ],
+      "dl-xor": [
+        "0 0 0 0\n0.691",
+        "0 1 1 0\n0.485",
+        "0 1 1 0\n0.012"
+      ],
+      "ds-mask": [
+        "3",
+        "0",
+        "6"
+      ],
+      "ds-clip": [
+        "0 4 10",
+        "0 10",
+        "10"
+      ],
+      "ds-center": [
+        "-1.0 1.0",
+        "0.0",
+        "-0.5 0.5"
+      ],
+      "ds-broadcast": [
+        "2 1",
+        "1 -1 3 3",
+        "0 0"
+      ],
+      "ds-normalize": [
+        "0.00 0.50 1.00",
+        "0.00 0.00",
+        "0.00 1.00"
+      ],
+      "ds-diff": [
+        "-2 4",
+        "NONE",
+        "0"
+      ]
+    }
+  }
+}

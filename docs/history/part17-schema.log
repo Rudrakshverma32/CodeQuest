@@ -1,0 +1,12 @@
+test_content (test_part12.Part12.test_content) ... ok
+test_content (test_part13.Part13.test_content) ... ok
+test_content (test_part14.Part14.test_content) ... ok
+test_content (test_part15.Part15.test_content) ... ok
+test_content (test_part16.Part16.test_content) ... ok
+test_content (test_languages.LanguageTests.test_content) ... ok
+test_content (test_part17.Part17.test_content) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK

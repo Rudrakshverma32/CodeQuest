@@ -1,0 +1,5 @@
+[
+  {"id":"A","action":"CHECK_SIZE","terms":"size chart fit","extra":"sizing measurements guide","answer":"Compare your measurements with the product size chart."},
+  {"id":"B","action":"READ_POLICY","terms":"return refund policy","extra":"returns exchange rules","answer":"Check the returns policy for eligibility and refund conditions."},
+  {"id":"C","action":"TRACK_ORDER","terms":"track order delivery","extra":"tracking parcel shipment","answer":"Open your order history and select the delivery tracking link."}
+]

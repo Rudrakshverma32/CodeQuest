@@ -1,0 +1,23 @@
+test_errors_and_limits (test_coding.CodingTests.test_errors_and_limits) ... ok
+test_isolation (test_coding.CodingTests.test_isolation) ... ok
+test_cancel_and_busy (test_coding.CodingTests.test_cancel_and_busy) ... ok
+test_judging_and_persistence (test_coding.CodingTests.test_judging_and_persistence) ... ok
+test_hints_and_private_content (test_coding.CodingTests.test_hints_and_private_content) ... ok
+test_http_coding (test_coding.CodingTests.test_http_coding) ... ok
+test_java_restrictions (test_part5.Part5.test_java_restrictions) ... ok
+test_job_and_persistence (test_part5.Part5.test_job_and_persistence) ... ok
+test_js_restrictions (test_part5.Part5.test_js_restrictions) ... ok
+test_readiness (test_part5.Part5.test_readiness) ... ok
+test_sql_restrictions (test_part5.Part5.test_sql_restrictions) ... ok
+test_structural_checks (test_part5.Part5.test_structural_checks) ... ok
+test_history_cap (test_workshop.WorkshopTests.test_history_cap) ... ok
+test_isolation_and_validation (test_workshop.WorkshopTests.test_isolation_and_validation) ... ok
+test_persistence_versions (test_workshop.WorkshopTests.test_persistence_versions) ... ok
+test_real_http (test_workshop.WorkshopTests.test_real_http) ... ok
+test_templates_real_execution (test_workshop.WorkshopTests.test_templates_real_execution) ... ok
+test_zip_roundtrip_and_rejection (test_workshop.WorkshopTests.test_zip_roundtrip_and_rejection) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 97.949s
+
+OK

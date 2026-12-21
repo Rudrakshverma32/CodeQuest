@@ -1,0 +1,10 @@
+ field    kind value alert
+    80   valid    80  TRUE
+    NA missing    NA FALSE
+     5   valid     5 FALSE
+   101 invalid    NA FALSE
+       invalid    NA FALSE
+    99   valid    99  TRUE
+3 1 2 184 2
+PASS 8 exact reports
+PASS 4096 four-field batches

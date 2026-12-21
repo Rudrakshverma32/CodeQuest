@@ -1,0 +1,7 @@
+test_bank (__main__.RevisionTests.test_bank) ... ok
+test_http_bootstrap (__main__.RevisionTests.test_http_bootstrap) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.532s
+
+OK

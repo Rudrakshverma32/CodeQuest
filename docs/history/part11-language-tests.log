@@ -1,0 +1,51 @@
+test_content (__main__.LanguageTests.test_content) ... ok
+test_http_and_submission (__main__.LanguageTests.test_http_and_submission) ... ok
+test_missing_and_preview (__main__.LanguageTests.test_missing_and_preview) ... ok
+test_references (__main__.LanguageTests.test_references) ... typescript-types example PASS
+typescript-types trace PASS
+typescript-types coding PASS
+typescript-types coding PASS
+typescript-types coding PASS
+typescript-functions example PASS
+typescript-functions trace PASS
+typescript-functions coding PASS
+typescript-functions coding PASS
+typescript-functions coding PASS
+go-basics example PASS
+go-basics trace PASS
+go-basics coding PASS
+go-basics coding PASS
+go-basics coding PASS
+go-loops example PASS
+go-loops trace PASS
+go-loops coding PASS
+go-loops coding PASS
+go-loops coding PASS
+php-variables example PASS
+php-variables trace PASS
+php-variables coding PASS
+php-variables coding PASS
+php-variables coding PASS
+php-arrays example PASS
+php-arrays trace PASS
+php-arrays coding PASS
+php-arrays coding PASS
+php-arrays coding PASS
+ruby-basics example PASS
+ruby-basics trace PASS
+ruby-basics coding PASS
+ruby-basics coding PASS
+ruby-basics coding PASS
+ruby-collections example PASS
+ruby-collections trace PASS
+ruby-collections coding PASS
+ruby-collections coding PASS
+ruby-collections coding PASS
+ok
+test_security (__main__.LanguageTests.test_security) ... ok
+test_type_error (__main__.LanguageTests.test_type_error) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 86.343s
+
+OK

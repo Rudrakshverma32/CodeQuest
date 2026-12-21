@@ -1,0 +1,6 @@
+PASS 217 parameter derivatives, maximum error 1.620188813840351e-11
+PASS loss reduction and checkpoint restoration for width 4
+PASS loss reduction and checkpoint restoration for width 8
+Width 4  epoch 300  validation loss 0.37633  accuracy 74.0%
+Width 8  epoch 300  validation loss 0.05179  accuracy 98.0%
+Width 8  test loss 0.04697  accuracy 99.0%  constant baseline 50%

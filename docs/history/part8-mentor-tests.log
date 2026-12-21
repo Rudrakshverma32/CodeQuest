@@ -1,0 +1,13 @@
+test_error_and_hint (test_mentor.MentorTests.test_error_and_hint) ... ok
+test_http (test_mentor.MentorTests.test_http) ... ok
+test_model_consent_and_fallback (test_mentor.MentorTests.test_model_consent_and_fallback) ... ok
+test_model_protocol_mock (test_mentor.MentorTests.test_model_protocol_mock) ... ok
+test_recommendation (test_mentor.MentorTests.test_recommendation) ... ok
+test_retrieval (test_mentor.MentorTests.test_retrieval) ... ok
+test_review_not_execution (test_mentor.MentorTests.test_review_not_execution) ... ok
+test_validation (test_mentor.MentorTests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.587s
+
+OK

@@ -1,0 +1,22 @@
+test_references (__main__.Part12.test_references) ... dsa-dijkstra example PASS
+dsa-dijkstra trace PASS
+dsa-dijkstra coding PASS
+dsa-dijkstra coding PASS
+dsa-dijkstra coding PASS
+dsa-knapsack example PASS
+dsa-knapsack trace PASS
+dsa-knapsack coding PASS
+dsa-knapsack coding PASS
+dsa-knapsack coding PASS
+js-closure example PASS
+js-closure trace PASS
+js-closure coding PASS
+js-closure coding PASS
+js-closure coding PASS
+ok
+test_web_export (__main__.Part12.test_web_export) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 9.925s
+
+OK

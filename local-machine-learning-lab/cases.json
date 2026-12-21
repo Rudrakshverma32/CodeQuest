@@ -1,0 +1,38 @@
+[
+  {
+    "input": "50:1,60:0/80:1,45:0,20:1,10:0\n",
+    "expected": "40 1 1 1 1 1 4"
+  },
+  {
+    "input": "70:1/40:1,70:0\n",
+    "expected": "70 0 0 1 0 1 4"
+  },
+  {
+    "input": "40:0/70:1,69:0\n",
+    "expected": "70 0 1 0 1 0 0"
+  },
+  {
+    "input": "40:1/40:1\n",
+    "expected": "40 0 1 0 0 0 0"
+  },
+  {
+    "input": "101:0/90:1\n",
+    "expected": "INVALID"
+  },
+  {
+    "input": "50:1/\n",
+    "expected": "INVALID"
+  },
+  {
+    "input": "0:2/10:0\n",
+    "expected": "INVALID"
+  },
+  {
+    "input": "10:1/100:1\n",
+    "expected": "70 3 1 0 0 0 0"
+  },
+  {
+    "input": "10:1\n",
+    "expected": "INVALID"
+  }
+]

@@ -1,0 +1,23 @@
+test_java_restrictions (__main__.Part5.test_java_restrictions) ... FAIL
+test_job_and_persistence (__main__.Part5.test_job_and_persistence) ... ok
+test_js_restrictions (__main__.Part5.test_js_restrictions) ... ok
+test_readiness (__main__.Part5.test_readiness) ... ok
+test_sql_restrictions (__main__.Part5.test_sql_restrictions) ... ok
+test_structural_checks (__main__.Part5.test_structural_checks) ... ok
+
+======================================================================
+FAIL: test_java_restrictions (__main__.Part5.test_java_restrictions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/part5work/CodeQuest/tests/test_part5.py", line 20, in test_java_restrictions
+    r=run('java',code);self.assertEqual(r['status'],'OK',r);self.assertEqual(r['stdout'].splitlines(),['blocked']*5,r)
+                       ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Runtime Error' != 'OK'
+- Runtime Error
++ OK
+ : {'status': 'Runtime Error', 'stdout': 'blocked\nblocked\nblocked\nblocked\n', 'stderr': 'Exception in thread "main" java.lang.ExceptionInInitializerError\n\tat java.base/sun.nio.ch.NioSocketImpl.<clinit>(NioSocketImpl.java:79)\n\tat java.base/java.net.SocketImpl.createPlatformSocketImpl(SocketImpl.java:52)\n\tat java.base/java.net.Socket.createImpl(Socket.java:576)\n\tat java.base/java.net.Socket.<init>(Socket.java:546)\n\tat java.base/java.net.Socket.<init>(Socket.java:324)\n\tat Main.main(Main.java:1)\nCaused by: java.io.IOException: Operation not permitted\n\tat java.base/sun.nio.ch.UnixDispatcher.init(Native Method)\n\tat java.base/sun.nio.ch.UnixDispatcher.<clinit>(UnixDispatcher.java:65)\n\t... 6 more\n', 'ms': 275, 'exit_code': 1}
+
+----------------------------------------------------------------------
+Ran 6 tests in 94.575s
+
+FAILED (failures=1)

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="CodeQuest Offline Academy — learn 28 programming and CS courses with 1,674 interactive lessons, 5,705 real coding tests, a multi-file IDE, active-recall flashcards, and local SQLite progress.">
+<meta property="og:title" content="CodeQuest • Offline Academy">
+<meta property="og:description" content="Local-first programming academy with real code execution across 20 runtimes, interactive simulators, and persistent progress.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#10131f">
+<title>CodeQuest • Offline Academy</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.json">
+<script src="/vendor/codemirror.js" defer></script>
+<script src="/editor.js" defer></script>
+<script src="/runs.js" defer></script>
+<script src="/icons.js" defer></script>
+<script src="/app.js" defer></script>
+<script src="/profile.js" defer></script>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="#home"><span class="brandmark">&gt;_</span><span>Code<span class="gold">Quest</span><small>OFFLINE ACADEMY</small></span></a>
+    <nav aria-label="Main navigation">
+      <div class="nav-label">EXPLORE</div>
+      <a href="#home" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1z"/></svg> Dashboard</a>
+      <a href="#learn" data-nav="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> Courses</a>
+      <a href="#lab" data-nav="lab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3m8-6 4 3-4 3m-2-9-4 12"/></svg> Coding lab</a>
+      <a href="#projects" data-nav="projects"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg> Projects</a>
+      <a href="#workshop" data-nav="workshop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg> My Workshop</a>
+      <a href="#web" data-nav="web"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg> Web Studio</a>
+      <a href="#elite" data-nav="elite"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.4 5.6L20 11l-5.6 2.4L12 19l-2.4-5.6L4 11l5.6-2.4z"/></svg> Elite Academy</a>
+      <a href="#journeys" data-nav="journeys"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5z"/></svg> Learning journeys</a>
+      <a href="#mentor" data-nav="mentor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2z"/><path d="M9 10h6M9 13h4"/></svg> Pixel Mentor</a>
+      <a href="#adventure" data-nav="adventure"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 6v6c0 5 3.4 9.5 8 10 4.6-.5 8-5 8-10V6z"/><path d="m9.5 12 2 2 3.5-4"/></svg> Quest hall</a>
+      <a href="#practice" data-nav="practice"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg> Practice</a>
+      <a href="#visualizer" data-nav="visualizer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15v-4m4 4V7m4 8v-6m4 6v-3"/></svg> Algorithm visualizer</a>
+      <a href="#revision" data-nav="revision"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="14" height="14" rx="2"/><path d="M7 6V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-2"/></svg> Revision &amp; quizzes</a>
+      <a href="#bookmarks" data-nav="bookmarks"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.5L5 21V4a1 1 0 0 1 1-1z"/></svg> Bookmarks</a>
+      <a href="#progress" data-nav="progress"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 17 6-6 4 4 7-8"/><path d="M16 7h4v4"/></svg> Progress</a>
+      <div class="nav-label">SYSTEM</div>
+      <a href="#settings" data-nav="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01A1.65 1.65 0 0 0 9 3.09V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg> Settings</a>
+    </nav>
+    <div class="side-footer"><span class="status-dot"></span> Local mode <small id="release-info"></small></div>
+  </aside>
+  <div class="workspace">
+    <header>
+      <div class="toplabel">YOUR LEARNING WORLD</div>
+      <div class="header-tools">
+        <button type="button" class="search-trigger" id="cmdk-trigger" aria-label="Search everything (Ctrl+K)"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search…</span><kbd>Ctrl K</kbd></button>
+        <button type="button" class="icon-btn" id="shortcuts-trigger" title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts">?</button>
+        <div class="topstats"><span id="top-xp">0 XP</span><span class="level" id="top-level">LVL 1</span></div>
+      </div>
+    </header>
+    <div id="global-error" class="error-banner" role="alert" hidden></div>
+    <main id="main" tabindex="-1">
+      <div class="skeleton-wrap" aria-busy="true" aria-label="Loading CodeQuest">
+        <div class="skeleton skel-hero"></div>
+        <div class="stat-grid"><div class="skeleton skel-stat"></div><div class="skeleton skel-stat"></div><div class="skeleton skel-stat"></div></div>
+        <div class="cards"><div class="skeleton skel-card"></div><div class="skeleton skel-card"></div><div class="skeleton skel-card"></div></div>
+      </div>
+    </main>
+    <footer>CodeQuest <span>•</span> Original lessons. Local progress. No subscriptions.</footer>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="cq-modal" class="cq-dialog" aria-modal="true"></dialog>
+</body>
+</html>

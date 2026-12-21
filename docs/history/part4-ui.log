@@ -1,0 +1,1 @@
+PASS: Chromium standalone DOM workflows; 4 viewports; no page exceptions; HTTP transport and persistent browser storage not tested in this mode.

@@ -1,0 +1,24 @@
+test_content (test_part17.Part17.test_content) ... ok
+test_references (test_part17.Part17.test_references) ... c-qsort example PASS
+c-qsort trace PASS
+c-qsort coding PASS
+c-qsort coding PASS
+c-qsort coding PASS
+cpp-optional example PASS
+cpp-optional trace PASS
+cpp-optional coding PASS
+cpp-optional coding PASS
+cpp-optional coding PASS
+cpp-optional coding PASS
+java-priority example PASS
+java-priority trace PASS
+java-priority coding PASS
+java-priority coding PASS
+java-priority coding PASS
+ok
+test_submission_persists (test_part17.Part17.test_submission_persists) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 46.144s
+
+OK

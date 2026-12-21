@@ -1,0 +1,38 @@
+// Pure template-rendering check; no actual browser or user interaction.
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const path = require('node:path');
+const root = path.resolve(__dirname, '..');
+const catalog = JSON.parse(fs.readFileSync(path.join(root, 'content/courses.json'), 'utf8'));
+const source = fs.readFileSync(path.join(root, 'static/app.js'), 'utf8');
+const stub = {addEventListener(){},classList:{toggle(){}}};
+const sandbox = {document:{querySelector:()=>stub,body:stub},window:{addEventListener(){}},localStorage:{getItem(){return null}},fetch:()=>new Promise(()=>{}),catalog,require,console,assert,setTimeout,clearTimeout};
+sandbox.datasets = require('../static/datasets.json');
+sandbox.articles = require('../static/articles.json');
+vm.createContext(sandbox);
+vm.runInContext(source + `
+courses=catalog; ELITE_ARTICLES=articles; SQL_DATA=datasets;
+let current=course('python');
+assert.match(current,/Python mastery path/);
+assert.match(current,/Core curriculum complete/);
+assert.match(current,/71 lessons/);
+assert.match(current,/Chapter 9 · Applied mastery/);
+assert.match(current,/Mastery checklist & capstone/);
+assert.match(course('c'),/Core curriculum complete/);
+assert.match(course('cpp'),/Core curriculum complete/);
+assert.match(course('go'),/Core curriculum complete/);
+courses=[...catalog,{...catalog[0],id:'preview',curriculum_status:'in_progress'}];
+assert.match(course('preview'),/Curriculum expanding/);
+assert.doesNotMatch(course('preview'),/Core curriculum complete/);
+courses=catalog; ELITE_ARTICLES=articles; SQL_DATA=datasets;
+progress={'py-hello':{solved:1}};
+codingProgress={'py-json':{solved:1}};
+current=course('python');
+assert.match(current,/Theory progress<\\/strong><span class="small">1 \\/ 71/);
+assert.match(current,/Coding progress<\\/strong><span class="small">1 \\/ 71/);
+assert.match(articlePage('python-mastery-guide'),/Download guide/);
+assert.match(workshopPage(),/Python study log · mastery capstone/);
+assert.match(learn(),/All 28 courses now have complete core paths/);
+console.log('PASS: two statuses, both counters, 9 chapters, mastery guide, capstone template (template rendering only)');
+`, sandbox);

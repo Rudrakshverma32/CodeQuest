@@ -1,0 +1,11 @@
+test_calendar_and_week_boundaries (__main__.AdventureTests.test_calendar_and_week_boundaries) ... ok
+test_coding_accepted_and_run_no_credit (__main__.AdventureTests.test_coding_accepted_and_run_no_credit) ... ok
+test_first_completion_and_persistence (__main__.AdventureTests.test_first_completion_and_persistence) ... ok
+test_goal_and_locked_skins (__main__.AdventureTests.test_goal_and_locked_skins) ... ok
+test_http (__main__.AdventureTests.test_http) ... ok
+test_migration_and_boss_mastery (__main__.AdventureTests.test_migration_and_boss_mastery) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 4.858s
+
+OK

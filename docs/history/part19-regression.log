@@ -1,0 +1,34 @@
+test_curriculum (test_part19.Part19.test_curriculum) ... ok
+test_progress_and_judge (test_part19.Part19.test_progress_and_judge) ... ok
+test_curriculum (test_part18.Part18.test_curriculum) ... ok
+test_structure (test_curriculum.Curriculum.test_structure) ... ok
+test_content_schema (test_core.Core.test_content_schema) ... ok
+test_http (test_core.Core.test_http) ... ok
+test_progress_and_repeated_correct (test_core.Core.test_progress_and_repeated_correct) ... ok
+test_hints_solution (test_core.Core.test_hints_solution) ... ok
+test_bad_input (test_core.Core.test_bad_input) ... ok
+test_content (test_part17.Part17.test_content) ... ok
+test_bank (test_revision.RevisionTests.test_bank) ... ok
+test_http_bootstrap (test_revision.RevisionTests.test_http_bootstrap) ... ok
+test_calendar_and_week_boundaries (test_adventure.AdventureTests.test_calendar_and_week_boundaries) ... ok
+test_coding_accepted_and_run_no_credit (test_adventure.AdventureTests.test_coding_accepted_and_run_no_credit) ... ok
+test_first_completion_and_persistence (test_adventure.AdventureTests.test_first_completion_and_persistence) ... ok
+test_goal_and_locked_skins (test_adventure.AdventureTests.test_goal_and_locked_skins) ... ok
+test_http (test_adventure.AdventureTests.test_http) ... ok
+test_migration_and_boss_mastery (test_adventure.AdventureTests.test_migration_and_boss_mastery) ... ok
+test_elite (test_part6.Part6Tests.test_elite) ... ok
+test_loopback_diagnostics (test_part6.Part6Tests.test_loopback_diagnostics) ... ok
+test_roadmap_references (test_part6.Part6Tests.test_roadmap_references) ... ok
+test_persistence_versions (test_workshop.WorkshopTests.test_persistence_versions) ... ok
+test_zip_roundtrip_and_rejection (test_workshop.WorkshopTests.test_zip_roundtrip_and_rejection) ... ok
+test_content (test_part12.Part12.test_content) ... ok
+test_content (test_part13.Part13.test_content) ... ok
+test_content (test_part14.Part14.test_content) ... ok
+test_content (test_part15.Part15.test_content) ... ok
+test_content (test_part16.Part16.test_content) ... ok
+test_content (test_languages.LanguageTests.test_content) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 5.328s
+
+OK

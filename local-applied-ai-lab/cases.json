@@ -1,0 +1,42 @@
+[
+  {
+    "input": "Where is the SIZE chart?\n",
+    "expected": "CHECK_SIZE A 2"
+  },
+  {
+    "input": "return REFUND policy\n",
+    "expected": "READ_POLICY B 3"
+  },
+  {
+    "input": "Track my order\n",
+    "expected": "TRACK_ORDER C 2"
+  },
+  {
+    "input": "size size size\n",
+    "expected": "REVIEW"
+  },
+  {
+    "input": "size chart return policy\n",
+    "expected": "REVIEW"
+  },
+  {
+    "input": "123 !\n",
+    "expected": "REVIEW"
+  },
+  {
+    "input": "fit-size-chart and return refund\n",
+    "expected": "CHECK_SIZE A 3"
+  },
+  {
+    "input": "delivery,track,order\n",
+    "expected": "TRACK_ORDER C 3"
+  },
+  {
+    "input": "returning refunds\n",
+    "expected": "REVIEW"
+  },
+  {
+    "input": "refund policy\n",
+    "expected": "READ_POLICY B 2"
+  }
+]

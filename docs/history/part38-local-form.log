@@ -1,0 +1,4 @@
+Passed 8 batches and value checks
+PASS form, escaped output, width 360
+PASS form, escaped output, width 1366
+PASS non-scalar rejected

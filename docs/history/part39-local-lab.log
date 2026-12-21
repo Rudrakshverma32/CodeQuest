@@ -1,0 +1,8 @@
+Passed 8 fixtures and queue invariants on 16807 batches
+1. "+A" → borrowed → A - 0 0 0
+2. "+B" → borrowed → AB - 0 0 0
+3. "+C" → queued → AB C 0 0 0
+4. "-A" → returned and promoted C → BC - 1 0 0
+5. "+D" → queued → BC D 1 0 0
+6. "-C" → returned and promoted D → BD - 2 0 0
+BD - 2 0 0

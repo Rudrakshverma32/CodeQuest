@@ -1,0 +1,31 @@
+CoreTests (unittest.loader._FailedTest.CoreTests) ... ERROR
+test_structure (test_curriculum.Curriculum.test_structure) ... ok
+test_bank (test_revision.RevisionTests.test_bank) ... ok
+test_http_bootstrap (test_revision.RevisionTests.test_http_bootstrap) ... ok
+test_elite (test_part6.Part6Tests.test_elite) ... ok
+test_loopback_diagnostics (test_part6.Part6Tests.test_loopback_diagnostics) ... ok
+test_roadmap_references (test_part6.Part6Tests.test_roadmap_references) ... ok
+test_error_and_hint (test_mentor.MentorTests.test_error_and_hint) ... ok
+test_http (test_mentor.MentorTests.test_http) ... ok
+test_model_consent_and_fallback (test_mentor.MentorTests.test_model_consent_and_fallback) ... ok
+test_model_protocol_mock (test_mentor.MentorTests.test_model_protocol_mock) ... ok
+test_recommendation (test_mentor.MentorTests.test_recommendation) ... ok
+test_retrieval (test_mentor.MentorTests.test_retrieval) ... ok
+test_review_not_execution (test_mentor.MentorTests.test_review_not_execution) ... ok
+test_validation (test_mentor.MentorTests.test_validation) ... ok
+test_calendar_and_week_boundaries (test_adventure.AdventureTests.test_calendar_and_week_boundaries) ... ok
+test_coding_accepted_and_run_no_credit (test_adventure.AdventureTests.test_coding_accepted_and_run_no_credit) ... ok
+test_first_completion_and_persistence (test_adventure.AdventureTests.test_first_completion_and_persistence) ... ok
+test_goal_and_locked_skins (test_adventure.AdventureTests.test_goal_and_locked_skins) ... ok
+test_http (test_adventure.AdventureTests.test_http) ... ok
+test_migration_and_boss_mastery (test_adventure.AdventureTests.test_migration_and_boss_mastery) ... ok
+
+======================================================================
+ERROR: CoreTests (unittest.loader._FailedTest.CoreTests)
+----------------------------------------------------------------------
+AttributeError: module 'test_core' has no attribute 'CoreTests'
+
+----------------------------------------------------------------------
+Ran 21 tests in 6.770s
+
+FAILED (errors=1)

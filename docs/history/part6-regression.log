@@ -1,0 +1,223 @@
+..............py-hello example: 1 passed
+py-hello trace: 1 passed
+py-hello coding: 1 passed
+py-vars example: 1 passed
+py-vars trace: 1 passed
+py-vars coding: 4 passed
+py-if example: 1 passed
+py-if trace: 1 passed
+py-if coding: 4 passed
+py-loop example: 1 passed
+py-loop trace: 1 passed
+py-loop coding: 5 passed
+py-functions example: 1 passed
+py-functions trace: 1 passed
+py-functions coding: 3 passed
+py-lists example: 1 passed
+py-lists trace: 1 passed
+py-lists coding: 3 passed
+py-dicts example: 1 passed
+py-dicts trace: 1 passed
+py-dicts coding: 3 passed
+py-errors example: 1 passed
+py-errors trace: 1 passed
+py-errors coding: 3 passed
+py-oop example: 1 passed
+py-oop trace: 1 passed
+py-oop coding: 3 passed
+py-budget example: 1 passed
+py-budget trace: 1 passed
+py-budget coding: 3 passed
+py-recursion example: 1 passed
+py-recursion trace: 1 passed
+py-recursion coding: 3 passed
+py-backtrack example: 1 passed
+py-backtrack trace: 1 passed
+py-backtrack coding: 3 passed
+py-files example: 1 passed
+py-files trace: 1 passed
+py-files coding: 3 passed
+py-generator example: 1 passed
+py-generator trace: 1 passed
+py-generator coding: 3 passed
+py-counter example: 1 passed
+py-counter trace: 1 passed
+py-counter coding: 3 passed
+c-hello example: 1 passed
+c-hello trace: 1 passed
+c-hello coding: 1 passed
+c-int example: 1 passed
+c-int trace: 1 passed
+c-int coding: 4 passed
+c-loop example: 1 passed
+c-loop trace: 1 passed
+c-loop coding: 4 passed
+c-arrays example: 1 passed
+c-arrays trace: 1 passed
+c-arrays coding: 3 passed
+c-functions example: 1 passed
+c-functions trace: 1 passed
+c-functions coding: 3 passed
+c-pointers example: 1 passed
+c-pointers trace: 1 passed
+c-pointers coding: 3 passed
+c-strings example: 1 passed
+c-strings trace: 1 passed
+c-strings coding: 3 passed
+c-structs example: 1 passed
+c-structs trace: 1 passed
+c-structs coding: 3 passed
+c-memory example: 1 passed
+c-memory trace: 1 passed
+c-memory coding: 3 passed
+c-files example: 1 passed
+c-files trace: 1 passed
+c-files coding: 3 passed
+cpp-hello example: 1 passed
+cpp-hello trace: 1 passed
+cpp-hello coding: 1 passed
+cpp-vars example: 1 passed
+cpp-vars trace: 1 passed
+cpp-vars coding: 4 passed
+cpp-vectors example: 1 passed
+cpp-vectors trace: 1 passed
+cpp-vectors coding: 3 passed
+cpp-classes example: 1 passed
+cpp-classes trace: 1 passed
+cpp-classes coding: 3 passed
+cpp-templates example: 1 passed
+cpp-templates trace: 1 passed
+cpp-templates coding: 3 passed
+cpp-maps example: 1 passed
+cpp-maps trace: 1 passed
+cpp-maps coding: 3 passed
+cpp-inventory example: 1 passed
+cpp-inventory trace: 1 passed
+cpp-inventory coding: 3 passed
+cpp-virtual example: 1 passed
+cpp-virtual trace: 1 passed
+cpp-virtual coding: 3 passed
+cpp-raii example: 1 passed
+cpp-raii trace: 1 passed
+cpp-raii coding: 3 passed
+cpp-lambda example: 1 passed
+cpp-lambda trace: 1 passed
+cpp-lambda coding: 3 passed
+dsa-complexity example: 1 passed
+dsa-complexity trace: 1 passed
+dsa-complexity coding: 3 passed
+dsa-linear example: 1 passed
+dsa-linear trace: 1 passed
+dsa-linear coding: 3 passed
+dsa-binary example: 1 passed
+dsa-binary trace: 1 passed
+dsa-binary coding: 4 passed
+dsa-stack example: 1 passed
+dsa-stack trace: 1 passed
+dsa-stack coding: 4 passed
+dsa-queue example: 1 passed
+dsa-queue trace: 1 passed
+dsa-queue coding: 3 passed
+dsa-linked example: 1 passed
+dsa-linked trace: 1 passed
+dsa-linked coding: 3 passed
+dsa-sort example: 1 passed
+dsa-sort trace: 1 passed
+dsa-sort coding: 3 passed
+dsa-bst example: 1 passed
+dsa-bst trace: 1 passed
+dsa-bst coding: 3 passed
+dsa-bfs example: 1 passed
+dsa-bfs trace: 1 passed
+dsa-bfs coding: 3 passed
+dsa-dfs example: 1 passed
+dsa-dfs trace: 1 passed
+dsa-dfs coding: 3 passed
+dsa-merge example: 1 passed
+dsa-merge trace: 1 passed
+dsa-merge coding: 3 passed
+dsa-dp example: 1 passed
+dsa-dp trace: 1 passed
+dsa-dp coding: 3 passed
+dsa-window example: 1 passed
+dsa-window trace: 1 passed
+dsa-window coding: 3 passed
+dsa-twoptr example: 1 passed
+dsa-twoptr trace: 1 passed
+dsa-twoptr coding: 4 passed
+dsa-greedy example: 1 passed
+dsa-greedy trace: 1 passed
+dsa-greedy coding: 3 passed
+java-print example: 1 passed
+java-print trace: 1 passed
+java-print coding: 1 passed
+java-arithmetic example: 1 passed
+java-arithmetic trace: 1 passed
+java-arithmetic coding: 3 passed
+java-conditions example: 1 passed
+java-conditions trace: 1 passed
+java-conditions coding: 3 passed
+java-arrays example: 1 passed
+java-arrays trace: 1 passed
+java-arrays coding: 3 passed
+js-vars example: 1 passed
+js-vars trace: 1 passed
+js-vars coding: 3 passed
+js-conditions example: 1 passed
+js-conditions trace: 1 passed
+js-conditions coding: 3 passed
+js-arrays example: 1 passed
+js-arrays trace: 1 passed
+js-arrays coding: 3 passed
+js-functions example: 1 passed
+js-functions trace: 1 passed
+js-functions coding: 3 passed
+sql-select example: 1 passed
+sql-select trace: 1 passed
+sql-select coding: 1 passed
+sql-filter example: 1 passed
+sql-filter trace: 1 passed
+sql-filter coding: 1 passed
+sql-group example: 1 passed
+sql-group trace: 1 passed
+sql-group coding: 1 passed
+html-tags example: 1 passed
+html-tags trace: 1 passed
+html-tags coding: 1 passed
+html-list example: 1 passed
+html-list trace: 1 passed
+html-list coding: 1 passed
+css-rules example: 1 passed
+css-rules trace: 1 passed
+css-rules coding: 1 passed
+css-box example: 1 passed
+css-box trace: 1 passed
+css-box coding: 1 passed
+........FF
+======================================================================
+FAIL: test_bank (test_revision.RevisionTests.test_bank)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/part6work/CodeQuest/tests/test_revision.py", line 8, in test_bank
+    self.assertEqual(len(REVISION),33);self.assertEqual(len({x['id'] for x in REVISION}),len(REVISION)); course_by_lesson={l['id']:c['id'] for c in COURSES for l in c['lessons']}
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: 33 != 27
+
+======================================================================
+FAIL: test_http_bootstrap (test_revision.RevisionTests.test_http_bootstrap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/part6work/CodeQuest/tests/test_revision.py", line 16, in test_http_bootstrap
+    with urllib.request.urlopen(f'http://127.0.0.1:{s.server_port}/api/health') as r: self.assertEqual(json.load(r)['version'],'0.6.0')
+                                                                                      ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '0.6.0' != '0.5.0'
+- 0.6.0
+?   ^
++ 0.5.0
+?   ^
+
+
+----------------------------------------------------------------------
+Ran 24 tests in 277.239s
+
+FAILED (failures=2)

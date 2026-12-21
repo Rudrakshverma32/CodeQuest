@@ -1,0 +1,26 @@
+tests/part18_render_test.js
+PASS: two statuses, both counters, 11 chapters, mastery guide, capstone template (template rendering only)
+tests/part19_render_test.js
+PASS: two statuses, both counters, 11 chapters, mastery guide, capstone template (template rendering only)
+tests/part20_render_test.js
+PASS: two statuses, both counters, 9 chapters, mastery guide, capstone template (template rendering only)
+tests/part21_render_test.js
+PASS: two statuses, both counters, 10 chapters, mastery guide, capstone template (template rendering only)
+tests/part22_render_test.js
+PASS: two statuses, both counters, 9 chapters, mastery guide, capstone template (template rendering only)
+tests/part23_render_test.js
+PASS: two statuses, both counters, 9 chapters, mastery guide, capstone template (template rendering only)
+tests/part24_render_test.js
+PASS: two statuses, both counters, 9 chapters, mastery guide, capstone template (template rendering only)
+tests/part25_render_test.js
+PASS: two statuses, both counters, 15 chapters, mastery guide, capstone template (template rendering only)
+tests/part26_render_test.js
+PASS: two statuses, both counters, 15 chapters, mastery guide, capstone template (template rendering only)
+tests/part27_render_test.js
+PASS: two statuses, both counters, 16 chapters, mastery guide, capstone template (template rendering only)
+tests/part28_render_test.js
+PASS: two statuses, both counters, 12 chapters, mastery guide, capstone template (template rendering only)
+tests/part29_render_test.js
+PASS: two statuses, both counters, 12 chapters, mastery guide, capstone template (template rendering only)
+tests/part30_render_test.js
+PASS: two statuses, both counters, 12 chapters, mastery guide, capstone template (template rendering only)

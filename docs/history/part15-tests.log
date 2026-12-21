@@ -1,0 +1,52 @@
+test_content (test_part15.Part15.test_content) ... ok
+test_references (test_part15.Part15.test_references) ... dbms-keys example PASS
+dbms-keys trace PASS
+dbms-keys coding PASS
+dbms-keys coding PASS
+dbms-keys coding PASS
+dbms-joins example PASS
+dbms-joins trace PASS
+dbms-joins coding PASS
+dbms-joins coding PASS
+dbms-joins coding PASS
+dbms-normalization example PASS
+dbms-normalization trace PASS
+dbms-normalization coding PASS
+dbms-normalization coding PASS
+dbms-normalization coding PASS
+dbms-index example PASS
+dbms-index trace PASS
+dbms-index coding PASS
+dbms-index coding PASS
+dbms-index coding PASS
+os-fcfs example PASS
+os-fcfs trace PASS
+os-fcfs coding PASS
+os-fcfs coding PASS
+os-fcfs coding PASS
+os-round-robin example PASS
+os-round-robin trace PASS
+os-round-robin coding PASS
+os-round-robin coding PASS
+os-round-robin coding PASS
+os-pages example PASS
+os-pages trace PASS
+os-pages coding PASS
+os-pages coding PASS
+
+  test_references (test_part15.Part15.test_references) (i='os-pages', kind='coding', inp='2\n') ... FAIL
+os-deadlock example PASS
+os-deadlock trace PASS
+os-deadlock coding PASS
+os-deadlock coding PASS
+os-deadlock coding PASS
+net-subnet example PASS
+net-subnet trace PASS
+net-subnet coding PASS
+net-subnet coding PASS
+net-subnet coding PASS
+net-delay example PASS
+net-delay trace PASS
+net-delay coding PASS
+net-delay coding PASS
+net-delay coding PASS

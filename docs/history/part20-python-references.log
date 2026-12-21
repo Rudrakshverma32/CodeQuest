@@ -1,0 +1,393 @@
+test_all_python_references (test_part20.Part20.test_all_python_references) ... py-hello example PASS
+py-hello trace PASS
+py-hello coding PASS
+py-vars example PASS
+py-vars trace PASS
+py-vars coding PASS
+py-vars coding PASS
+py-vars coding PASS
+py-vars coding PASS
+py-input example PASS
+py-input trace PASS
+py-input coding PASS
+py-input coding PASS
+py-input coding PASS
+py-numeric example PASS
+py-numeric trace PASS
+py-numeric coding PASS
+py-numeric coding PASS
+py-numeric coding PASS
+py-bits example PASS
+py-bits trace PASS
+py-bits coding PASS
+py-bits coding PASS
+py-bits coding PASS
+py-bool example PASS
+py-bool trace PASS
+py-bool coding PASS
+py-bool coding PASS
+py-bool coding PASS
+py-bool coding PASS
+py-if example PASS
+py-if trace PASS
+py-if coding PASS
+py-if coding PASS
+py-if coding PASS
+py-if coding PASS
+py-loop example PASS
+py-loop trace PASS
+py-loop coding PASS
+py-loop coding PASS
+py-loop coding PASS
+py-loop coding PASS
+py-loop coding PASS
+py-while example PASS
+py-while trace PASS
+py-while coding PASS
+py-while coding PASS
+FAIL ('py-while', 'coding', '', '0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 1, in <module>\n    vals=list(map(int,input().split()))\n                      ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 68, 'exit_code': 1})
+py-while coding PASS
+py-ranges example PASS
+py-ranges trace PASS
+py-ranges coding PASS
+py-ranges coding PASS
+py-ranges coding PASS
+py-functions example PASS
+py-functions trace PASS
+py-functions coding PASS
+py-functions coding PASS
+py-functions coding PASS
+py-arguments example PASS
+py-arguments trace PASS
+py-arguments coding PASS
+py-arguments coding PASS
+py-arguments coding PASS
+py-variadic example PASS
+py-variadic trace PASS
+py-variadic coding PASS
+FAIL ('py-variadic', 'coding', '', '0 0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 3, in <module>\n    nums=list(map(int,input().split()))\n                      ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 68, 'exit_code': 1})
+py-variadic coding PASS
+py-recursion example PASS
+py-recursion trace PASS
+py-recursion coding PASS
+py-recursion coding PASS
+py-recursion coding PASS
+py-lists example PASS
+py-lists trace PASS
+py-lists coding PASS
+py-lists coding PASS
+py-lists coding PASS
+py-string-methods example PASS
+py-string-methods trace PASS
+py-string-methods coding PASS
+py-string-methods coding PASS
+py-string-methods coding PASS
+py-slicing example PASS
+py-slicing trace PASS
+py-slicing coding PASS
+py-slicing coding PASS
+FAIL ('py-slicing', 'coding', '', 'EMPTY', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 1, in <module>\n    a=input().split()\n      ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 72, 'exit_code': 1})
+py-tuples example PASS
+py-tuples trace PASS
+py-tuples coding PASS
+py-tuples coding PASS
+py-tuples coding PASS
+py-dicts example PASS
+py-dicts trace PASS
+py-dicts coding PASS
+py-dicts coding PASS
+py-dicts coding PASS
+py-sets example PASS
+py-sets trace PASS
+py-sets coding PASS
+py-sets coding PASS
+py-sets coding PASS
+py-comprehensions example PASS
+py-comprehensions trace PASS
+py-comprehensions coding PASS
+py-comprehensions coding PASS
+FAIL ('py-comprehensions', 'coding', '', 'EMPTY', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 1, in <module>\n    values=map(int,input().split())\n                   ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 69, 'exit_code': 1})
+py-mutability example PASS
+py-mutability trace PASS
+py-mutability coding PASS
+py-mutability coding PASS
+py-mutability coding PASS
+py-sorting example PASS
+py-sorting trace PASS
+py-sorting coding PASS
+py-sorting coding PASS
+py-sorting coding PASS
+py-scope example PASS
+py-scope trace PASS
+py-scope coding PASS
+py-scope coding PASS
+py-scope coding PASS
+py-higher-order example PASS
+py-higher-order trace PASS
+py-higher-order coding PASS
+py-higher-order coding PASS
+py-higher-order coding PASS
+py-closures example PASS
+py-closures trace PASS
+py-closures coding PASS
+FAIL ('py-closures', 'coding', '', '0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 1, in <module>\n    vals=list(map(int,input().split()))\n                      ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 71, 'exit_code': 1})
+py-closures coding PASS
+py-iterators example PASS
+py-iterators trace PASS
+py-iterators coding PASS
+py-iterators coding PASS
+py-iterators coding PASS
+py-generator example PASS
+py-generator trace PASS
+py-generator coding PASS
+py-generator coding PASS
+py-generator coding PASS
+py-generator-pipeline example PASS
+py-generator-pipeline trace PASS
+py-generator-pipeline coding PASS
+py-generator-pipeline coding PASS
+py-generator-pipeline coding PASS
+py-decorators example PASS
+py-decorators trace PASS
+py-decorators coding PASS
+py-decorators coding PASS
+py-decorators coding PASS
+py-lru example PASS
+py-lru trace PASS
+py-lru coding PASS
+py-lru coding PASS
+py-lru coding PASS
+py-oop example PASS
+py-oop trace PASS
+py-oop coding PASS
+py-oop coding PASS
+py-oop coding PASS
+py-class-methods example PASS
+py-class-methods trace PASS
+py-class-methods coding PASS
+py-class-methods coding PASS
+py-class-methods coding PASS
+py-properties example PASS
+py-properties trace PASS
+py-properties coding PASS
+py-properties coding PASS
+py-properties coding PASS
+py-inheritance example PASS
+py-inheritance trace PASS
+py-inheritance coding PASS
+py-inheritance coding PASS
+py-inheritance coding PASS
+py-composition example PASS
+py-composition trace PASS
+py-composition coding PASS
+py-composition coding PASS
+py-composition coding PASS
+py-dunder example PASS
+py-dunder trace PASS
+py-dunder coding PASS
+py-dunder coding PASS
+py-dunder coding PASS
+py-dataclasses example PASS
+py-dataclasses trace PASS
+py-dataclasses coding PASS
+py-dataclasses coding PASS
+py-dataclasses coding PASS
+py-abc example PASS
+py-abc trace PASS
+py-abc coding PASS
+py-abc coding PASS
+py-abc coding PASS
+py-errors example PASS
+py-errors trace PASS
+py-errors coding PASS
+py-errors coding PASS
+py-errors coding PASS
+py-custom-errors example PASS
+py-custom-errors trace PASS
+py-custom-errors coding PASS
+py-custom-errors coding PASS
+py-custom-errors coding PASS
+py-context example PASS
+py-context trace PASS
+py-context coding PASS
+py-context coding PASS
+py-context coding PASS
+py-contextlib example PASS
+py-contextlib trace PASS
+py-contextlib coding PASS
+py-contextlib coding PASS
+py-contextlib coding PASS
+py-files example PASS
+py-files trace PASS
+py-files coding PASS
+py-files coding PASS
+py-files coding PASS
+py-pathlib example PASS
+py-pathlib trace PASS
+py-pathlib coding PASS
+FAIL ('py-pathlib', 'coding', '', '0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 3, in <module>\n    p.write_text(input(),encoding="utf-8")\n                 ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 78, 'exit_code': 1})
+py-pathlib coding PASS
+py-binary-bytes example PASS
+py-binary-bytes trace PASS
+py-binary-bytes coding PASS
+py-binary-bytes coding PASS
+py-binary-bytes coding PASS
+FAIL ('py-binary-bytes', 'coding', '', '0 0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 1, in <module>\n    s=input()\nEOFError: EOF when reading a line\n', 'ms': 71, 'exit_code': 1})
+py-json example PASS
+py-json trace PASS
+py-json coding PASS
+py-json coding PASS
+py-json coding PASS
+py-json coding PASS
+py-json coding PASS
+py-csv-dict example PASS
+py-csv-dict trace PASS
+py-csv-dict coding PASS
+py-csv-dict coding PASS
+py-csv-dict coding PASS
+py-regex example PASS
+py-regex trace PASS
+py-regex coding PASS
+py-regex coding PASS
+py-regex coding PASS
+py-regex coding PASS
+py-datetime example PASS
+py-datetime trace PASS
+py-datetime coding PASS
+py-datetime coding PASS
+py-datetime coding PASS
+py-decimal example PASS
+py-decimal trace PASS
+py-decimal coding PASS
+py-decimal coding PASS
+py-decimal coding PASS
+py-random example PASS
+py-random trace PASS
+py-random coding PASS
+py-random coding PASS
+py-random coding PASS
+py-collections-counter example PASS
+py-collections-counter trace PASS
+py-collections-counter coding PASS
+py-collections-counter coding PASS
+py-collections-counter coding PASS
+py-itertools example PASS
+py-itertools trace PASS
+py-itertools coding PASS
+FAIL ('py-itertools', 'coding', '', '0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 2, in <module>\n    a=list(map(int,input().split()))\n                   ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 67, 'exit_code': 1})
+py-itertools coding PASS
+py-statistics example PASS
+py-statistics trace PASS
+py-statistics coding PASS
+py-statistics coding PASS
+FAIL ('py-statistics', 'coding', '', 'EMPTY', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 2, in <module>\n    a=list(map(int,input().split()))\n                   ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 72, 'exit_code': 1})
+py-heap-topk example PASS
+py-heap-topk trace PASS
+py-heap-topk coding PASS
+py-heap-topk coding PASS
+py-heap-topk coding PASS
+py-sqlite example PASS
+py-sqlite trace PASS
+py-sqlite coding PASS
+py-sqlite coding PASS
+py-sqlite coding PASS
+py-type-hints example PASS
+py-type-hints trace PASS
+py-type-hints coding PASS
+py-type-hints coding PASS
+FAIL ('py-type-hints', 'coding', '', 'NONE', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 5, in <module>\n    a=first_even(list(map(int,input().split())))\n                              ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 68, 'exit_code': 1})
+py-protocols example PASS
+py-protocols trace PASS
+py-protocols coding PASS
+py-protocols coding PASS
+py-protocols coding PASS
+py-modules example PASS
+py-modules trace PASS
+py-modules coding PASS
+py-modules coding PASS
+py-modules coding PASS
+py-unittest example PASS
+py-unittest trace PASS
+py-unittest coding PASS
+py-unittest coding PASS
+py-unittest coding PASS
+py-unittest coding PASS
+py-logging example PASS
+py-logging trace PASS
+py-logging coding PASS
+py-logging coding PASS
+py-logging coding PASS
+py-argparse example PASS
+py-argparse trace PASS
+FAIL ('py-argparse', 'coding', '', '1', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 3, in <module>\n    print(p.parse_args(input().split()).count)\n                       ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 69, 'exit_code': 1})
+py-argparse coding PASS
+py-argparse coding PASS
+py-complexity example PASS
+py-complexity trace PASS
+py-complexity coding PASS
+py-complexity coding PASS
+FAIL ('py-complexity', 'coding', '1\n', '0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 2, in <module>\n    queries=map(int,input().split())\n                    ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 69, 'exit_code': 1})
+py-cache-complexity example PASS
+py-cache-complexity trace PASS
+py-cache-complexity coding PASS
+FAIL ('py-cache-complexity', 'coding', '', '0 0 0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 4, in <module>\n    for x in map(int,input().split()):f(x)\n                     ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 68, 'exit_code': 1})
+py-cache-complexity coding PASS
+py-backtrack example PASS
+py-backtrack trace PASS
+py-backtrack coding PASS
+py-backtrack coding PASS
+py-backtrack coding PASS
+py-parse-records example PASS
+py-parse-records trace PASS
+py-parse-records coding PASS
+py-parse-records coding PASS
+py-parse-records coding PASS
+py-parse-records coding PASS
+py-parse-records coding PASS
+py-patterns example PASS
+py-patterns trace PASS
+py-patterns coding PASS
+py-patterns coding PASS
+py-patterns coding PASS
+py-budget example PASS
+py-budget trace PASS
+py-budget coding PASS
+py-budget coding PASS
+py-budget coding PASS
+py-counter example PASS
+py-counter trace PASS
+py-counter coding PASS
+py-counter coding PASS
+py-counter coding PASS
+py-capstone-records example PASS
+py-capstone-records trace PASS
+py-capstone-records coding PASS
+py-capstone-records coding PASS
+py-capstone-records coding PASS
+FAIL
+
+======================================================================
+FAIL: test_all_python_references (test_part20.Part20.test_all_python_references)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/27b5938ce1e3/part20/CodeQuest/tests/test_part20.py", line 40, in test_all_python_references
+    self.assertFalse(failures,'\n'.join(failures));print('TOTAL VERIFIED',len(items),flush=True)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ['(\'py-while\', \'coding\', \'\', \'0\', {\'status\': \'Runtime Error\', \'stdout\': \'\', \'stderr\': \'Traceback (most recent call last):\\n  File "/work/main.py", line 1, in <module>\\n    vals=list(map(int,input().split()))\\n                      ~~~~~^^\\nEOFError: EOF when reading a line\\n\', \'ms\': 68, \'exit_code\': 1})', '(\'py-variadic\', \'coding\', \'\', \'0 0\', {\'status\': \'Runtime Error\', \'stdout\': \'\', \'stderr\': \'Traceback (most recent call last):\\n  File "/work/main.py", line 3, in <module>\\n    nums=list(map(int,input().split()))\\n                      ~~~~~^^\\nEOFError: EOF when reading a line\\n\', \'ms\': 68, \'exit_code\': 1})', '(\'py-slicing\', \'coding\', \'\', \'EMPTY\', {\'status\': \'Runtime Error\', \'stdout\': \'\', \'stderr\': \'Traceback (most recent call last):\\n  File "/work/main.py", line 1, in <module>\\n    a=input().split()\\n      ~~~~~^^\\nEOFError: EOF when reading a line\\n\', \'ms\': 72, \'exit_code\': 1})', '(\'py-comprehensions\', \'coding\', \'\', \'EMPTY\', {\'status\': \'Runtime Error\', \'stdout\': \'\', \'stderr\': \'Traceback (most recent call last):\\n  File "/work/main.py", line 1, in <module>\\n    values=map(int,input().split())\\n                   ~~~~~^^\\nEOFError: EOF when reading a line\\n\', \'ms\': 69, \'exit_code\': 1})', '(\'py-closures\', \'coding\', \'\', \'0\', {\'status\': \'Runtime Error\', \'stdout\': \'\', \'stderr\': \'Traceback (most recent call last):\\n  File "/work/main.py", line 1, in <module>\\n    vals=list(map(int,input().split()))\\n                      ~~~~~^^\\nEOFError: EOF when reading a line\\n\', \'ms\': 71, \'exit_code\': 1})', '(\'py-pathlib\', \'coding\', \'\', \'0\', {\'status\': \'Runtime Error\', \'stdout\': \'\', \'stderr\': \'Traceback (most recent call last):\\n  File "/work/main.py", line 3, in <module>\\n    p.write_text(input(),encoding="utf-8")\\n                 ~~~~~^^\\nEOFError: EOF when reading a line\\n\', \'ms\': 78, \'exit_code\': 1})', '(\'py-binary-bytes\', \'coding\', \'\', \'0 0\', {\'status\': \'Runtime Error\', \'stdout\': \'\', \'stderr\': \'Traceback (most recent call last):\\n  File "/work/main.py", line 1, in <module>\\n    s=input()\\nEOFError: EOF when reading a line\\n\', \'ms\': 71, \'exit_code\': 1})', '(\'py-itertools\', \'coding\', \'\', \'0\', {\'status\': \'Runtime Error\', \'stdout\': \'\', \'stderr\': \'Traceback (most recent call last):\\n  File "/work/main.py", line 2, in <module>\\n    a=list(map(int,input().split()))\\n                   ~~~~~^^\\nEOFError: EOF when reading a line\\n\', \'ms\': 67, \'exit_code\': 1})', '(\'py-statistics\', \'coding\', \'\', \'EMPTY\', {\'status\': \'Runtime Error\', \'stdout\': \'\', \'stderr\': \'Traceback (most recent call last):\\n  File "/work/main.py", line 2, in <module>\\n    a=list(map(int,input().split()))\\n                   ~~~~~^^\\nEOFError: EOF when reading a line\\n\', \'ms\': 72, \'exit_code\': 1})', '(\'py-type-hints\', \'coding\', \'\', \'NONE\', {\'status\': \'Runtime Error\', \'stdout\': \'\', \'stderr\': \'Traceback (most recent call last):\\n  File "/work/main.py", line 5, in <module>\\n    a=first_even(list(map(int,input().split())))\\n                              ~~~~~^^\\nEOFError: EOF when reading a line\\n\', \'ms\': 68, \'exit_code\': 1})', '(\'py-argparse\', \'coding\', \'\', \'1\', {\'status\': \'Runtime Error\', \'stdout\': \'\', \'stderr\': \'Traceback (most recent call last):\\n  File "/work/main.py", line 3, in <module>\\n    print(p.parse_args(input().split()).count)\\n                       ~~~~~^^\\nEOFError: EOF when reading a line\\n\', \'ms\': 69, \'exit_code\': 1})', '(\'py-complexity\', \'coding\', \'1\\n\', \'0\', {\'status\': \'Runtime Error\', \'stdout\': \'\', \'stderr\': \'Traceback (most recent call last):\\n  File "/work/main.py", line 2, in <module>\\n    queries=map(int,input().split())\\n                    ~~~~~^^\\nEOFError: EOF when reading a line\\n\', \'ms\': 69, \'exit_code\': 1})', '(\'py-cache-complexity\', \'coding\', \'\', \'0 0 0\', {\'status\': \'Runtime Error\', \'stdout\': \'\', \'stderr\': \'Traceback (most recent call last):\\n  File "/work/main.py", line 4, in <module>\\n    for x in map(int,input().split()):f(x)\\n                     ~~~~~^^\\nEOFError: EOF when reading a line\\n\', \'ms\': 68, \'exit_code\': 1})'] is not false : ('py-while', 'coding', '', '0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 1, in <module>\n    vals=list(map(int,input().split()))\n                      ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 68, 'exit_code': 1})
+('py-variadic', 'coding', '', '0 0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 3, in <module>\n    nums=list(map(int,input().split()))\n                      ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 68, 'exit_code': 1})
+('py-slicing', 'coding', '', 'EMPTY', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 1, in <module>\n    a=input().split()\n      ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 72, 'exit_code': 1})
+('py-comprehensions', 'coding', '', 'EMPTY', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 1, in <module>\n    values=map(int,input().split())\n                   ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 69, 'exit_code': 1})
+('py-closures', 'coding', '', '0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 1, in <module>\n    vals=list(map(int,input().split()))\n                      ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 71, 'exit_code': 1})
+('py-pathlib', 'coding', '', '0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 3, in <module>\n    p.write_text(input(),encoding="utf-8")\n                 ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 78, 'exit_code': 1})
+('py-binary-bytes', 'coding', '', '0 0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 1, in <module>\n    s=input()\nEOFError: EOF when reading a line\n', 'ms': 71, 'exit_code': 1})
+('py-itertools', 'coding', '', '0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 2, in <module>\n    a=list(map(int,input().split()))\n                   ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 67, 'exit_code': 1})
+('py-statistics', 'coding', '', 'EMPTY', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 2, in <module>\n    a=list(map(int,input().split()))\n                   ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 72, 'exit_code': 1})
+('py-type-hints', 'coding', '', 'NONE', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 5, in <module>\n    a=first_even(list(map(int,input().split())))\n                              ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 68, 'exit_code': 1})
+('py-argparse', 'coding', '', '1', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 3, in <module>\n    print(p.parse_args(input().split()).count)\n                       ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 69, 'exit_code': 1})
+('py-complexity', 'coding', '1\n', '0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 2, in <module>\n    queries=map(int,input().split())\n                    ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 69, 'exit_code': 1})
+('py-cache-complexity', 'coding', '', '0 0 0', {'status': 'Runtime Error', 'stdout': '', 'stderr': 'Traceback (most recent call last):\n  File "/work/main.py", line 4, in <module>\n    for x in map(int,input().split()):f(x)\n                     ~~~~~^^\nEOFError: EOF when reading a line\n', 'ms': 68, 'exit_code': 1})
+
+----------------------------------------------------------------------
+Ran 1 test in 16.438s
+
+FAILED (failures=1)

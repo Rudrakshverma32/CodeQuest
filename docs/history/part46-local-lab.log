@@ -1,0 +1,23 @@
+PASS 10 grader cases
+PASS 1536 overlap checks over all 512 keyword subsets
+PASS 5 weighted retrieval checks
+Overlap
+  Show sizing measurements -> REVIEW, expected A
+  Size guide -> REVIEW, expected A
+  Please send a chart for sizing -> REVIEW, expected A
+  Exchange rules -> REVIEW, expected B
+  Returns policy -> REVIEW, expected B
+  Can I get a refund? -> REVIEW, expected B
+  Tracking my parcel -> REVIEW, expected C
+  Shipment tracking -> REVIEW, expected C
+  do not track my order -> C, expected REVIEW
+Decisions 15/24   Coverage 33.3%   Selective accuracy 87.5%
+Weighted
+  Where is the size chart? -> REVIEW, expected A
+  Will this size fit? -> REVIEW, expected A
+  Please send a chart for sizing -> REVIEW, expected A
+  What is the refund policy? -> REVIEW, expected B
+  Can I get a refund? -> REVIEW, expected B
+  How do I track my delivery? -> REVIEW, expected C
+  refund refund -> B, expected REVIEW
+Decisions 17/24   Coverage 41.7%   Selective accuracy 90.0%

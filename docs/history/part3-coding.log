@@ -1,0 +1,12 @@
+test_cancel_and_busy (test_coding.CodingTests.test_cancel_and_busy) ... ok
+test_errors_and_limits (test_coding.CodingTests.test_errors_and_limits) ... ok
+test_hints_and_private_content (test_coding.CodingTests.test_hints_and_private_content) ... ok
+test_http_coding (test_coding.CodingTests.test_http_coding) ... ok
+test_isolation (test_coding.CodingTests.test_isolation) ... ok
+test_judging_and_persistence (test_coding.CodingTests.test_judging_and_persistence) ... ok
+test_reference_cases (test_coding.CodingTests.test_reference_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 104.723s
+
+OK

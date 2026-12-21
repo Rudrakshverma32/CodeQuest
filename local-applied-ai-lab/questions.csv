@@ -1,0 +1,25 @@
+expected,query
+A,Where is the size chart?
+A,Will this size fit?
+A,Show sizing measurements
+A,Size guide
+A,Please send a chart for sizing
+B,Return and refund policy
+B,What is the refund policy?
+B,Exchange rules
+B,Returns policy
+B,Can I get a refund?
+C,Track my order
+C,Order delivery
+C,Tracking my parcel
+C,Shipment tracking
+C,How do I track my delivery?
+REVIEW,hello
+REVIEW,size chart and refund policy
+REVIEW,do not track my order
+REVIEW,refund refund
+REVIEW,what is my balance
+REVIEW,fit return
+REVIEW,123
+REVIEW,please change my address
+REVIEW,track order and return policy
