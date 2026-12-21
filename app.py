@@ -129,7 +129,7 @@ def make_server(port=8765, db_path=None):
                 return self.send_data(coding.readiness(refresh=refresh))
             if path=='/api/health': return self.send_data({'status':'ok','version':VERSION})
             if path=='/api/profile': return self.send_data(transfer.export())
-            assets={'/':('index.html','text/html'),'/app.js':('app.js','text/javascript'),'/styles.css':('styles.css','text/css'),'/favicon.svg':('favicon.svg','image/svg+xml'),'/manifest.json':('manifest.json','application/manifest+json'),'/icons.js':('icons.js','text/javascript'),'/sw.js':('sw.js','text/javascript'),'/theme-init.js':('theme-init.js','text/javascript')}
+            assets={'/':('index.html','text/html'),'/app.js':('app.js','text/javascript'),'/styles.css':('styles.css','text/css'),'/favicon.svg':('favicon.svg','image/svg+xml'),'/manifest.json':('manifest.json','application/manifest+json'),'/icons.js':('icons.js','text/javascript'),'/sw.js':('sw.js','text/javascript'),'/theme-init.js':('theme-init.js','text/javascript'),'/liquid.js':('liquid.js','text/javascript'),'/course-transition.js':('course-transition.js','text/javascript'),'/scene3d.js':('scene3d.js','text/javascript'),'/vendor/three.module.min.js':('vendor/three.module.min.js','text/javascript')}
             if path in ('/datasets/sales.csv','/datasets/study-hours.csv'):
                 return self.send_data((ROOT/'static'/path.lstrip('/')).read_bytes(),content_type='text/csv; charset=utf-8',cacheable=True)
             for name in ('vendor/codemirror.js','editor.js','profile.js','runs.js','articles.json','datasets.json'):
