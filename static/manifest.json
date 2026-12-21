@@ -4,8 +4,8 @@
   "description": "Local-first interactive programming academy with 28 courses, 1,674 lessons, real code execution, and persistent SQLite progress.",
   "start_url": "/#home",
   "display": "standalone",
-  "background_color": "#10131f",
-  "theme_color": "#10131f",
+  "background_color": "#243B4A",
+  "theme_color": "#243B4A",
   "icons": [
     {
       "src": "/favicon.svg",
