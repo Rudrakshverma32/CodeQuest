@@ -1,5 +1,5 @@
 {
-  "name": "CodeQuest • Offline Academy",
+  "name": "CodeQuest",
   "short_name": "CodeQuest",
   "description": "Local-first interactive programming academy with 28 courses, 1,674 lessons, real code execution, and persistent SQLite progress.",
   "start_url": "/#home",
