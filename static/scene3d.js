@@ -132,14 +132,16 @@ function startScene() {
       varying vec3 vViewDir;
       vec3 icePalette(float t) {
         vec3 deepOcean  = vec3(0.141, 0.231, 0.290); // #243B4A
-        vec3 smokySlate = vec3(0.306, 0.302, 0.361); // #4E4D5C
+        vec3 cyanGlint  = vec3(0.408, 0.831, 0.973); // electric cyan refraction
         vec3 iceCrystal = vec3(0.529, 0.737, 0.871); // #87BCDE
-        vec3 iceBright  = vec3(0.84, 0.93, 0.98);    // crisp specular frost
-        float p = fract(t) * 4.0;
-        if (p < 1.0) return mix(iceCrystal, iceBright, p);
-        if (p < 2.0) return mix(iceBright, smokySlate, p - 1.0);
-        if (p < 3.0) return mix(smokySlate, iceCrystal, p - 2.0);
-        return mix(iceCrystal, mix(deepOcean, iceBright, 0.65), p - 3.0);
+        vec3 violetRim  = vec3(0.643, 0.573, 0.910); // subtle chromatic violet
+        vec3 iceBright  = vec3(0.92, 0.97, 1.00);    // specular frost
+        float p = fract(t) * 5.0;
+        if (p < 1.0) return mix(iceCrystal, cyanGlint, p);
+        if (p < 2.0) return mix(cyanGlint, iceBright, p - 1.0);
+        if (p < 3.0) return mix(iceBright, violetRim, p - 2.0);
+        if (p < 4.0) return mix(violetRim, iceCrystal, p - 3.0);
+        return mix(iceCrystal, mix(deepOcean, iceBright, 0.70), p - 4.0);
       }
       void main() {
         float ndotv = abs(dot(normalize(vNormalW), normalize(vViewDir)));

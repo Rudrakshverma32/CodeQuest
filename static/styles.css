@@ -55,23 +55,23 @@
   --z-modal: 90;
 
   /* Optical Blur */
-  --blur-1: blur(28px) saturate(145%);
-  --blur-2: blur(22px) saturate(135%);
-  --blur-3: blur(32px) saturate(155%);
+  --blur-1: blur(32px) saturate(170%) brightness(1.04);
+  --blur-2: blur(26px) saturate(158%) brightness(1.03);
+  --blur-3: blur(36px) saturate(180%) brightness(1.05);
 
-  /* Dark Theme — Deep Ocean canvas + Smoky Slate glass + Ice Crystal reflections */
-  --bg: #182934;
+  /* Dark Theme — Deep Ocean smoked Liquid Glass + prismatic Ice Crystal reflections */
+  --bg: #13222b;
   --bg-2: #243b4a;
-  --glass-1: rgba(78, 77, 92, 0.40);
-  --glass-2: rgba(78, 77, 92, 0.32);
-  --glass-2-hover: rgba(78, 77, 92, 0.46);
-  --glass-3: rgba(52, 56, 70, 0.80);
-  --glass-subtle: rgba(135, 188, 222, 0.06);
+  --glass-1: rgba(42, 48, 62, 0.34);
+  --glass-2: rgba(44, 52, 66, 0.25);
+  --glass-2-hover: rgba(58, 66, 84, 0.38);
+  --glass-3: rgba(34, 42, 56, 0.72);
+  --glass-subtle: rgba(135, 188, 222, 0.08);
 
-  --panel: rgba(78, 77, 92, 0.34);
-  --panel2: rgba(36, 59, 74, 0.46);
-  --code-bg: rgba(18, 30, 39, 0.94);
-  --shadow-color: rgba(10, 18, 24, 0.65);
+  --panel: rgba(44, 52, 66, 0.26);
+  --panel2: rgba(24, 41, 52, 0.44);
+  --code-bg: rgba(14, 24, 32, 0.94);
+  --shadow-color: rgba(6, 13, 20, 0.74);
 
   /* Text & Brand Aliases */
   --text: #f5f6f8;
@@ -82,46 +82,50 @@
   --gold-2: var(--ice-bright);
   --gold-ink: #10202b;
   --gold-tint: rgba(135, 188, 222, 0.16);
-  --gold-border: rgba(135, 188, 222, 0.44);
+  --gold-border: rgba(135, 188, 222, 0.48);
   --ivory: #f4f3ef;
   --green: #8ad6b4;
   --green-tint: rgba(138, 214, 180, 0.14);
   --red: #f29a9a;
   --red-tint: rgba(242, 154, 154, 0.14);
 
-  /* Borders & Ice Crystal Specular Rims */
-  --line: rgba(135, 188, 222, 0.16);
-  --line-strong: rgba(135, 188, 222, 0.28);
-  --rim-opacity: 0.48;
-  --rim-opacity-strong: 0.90;
-  --sheen-color: rgba(220, 238, 250, 0.14);
-  --cursor-sheen: rgba(135, 188, 222, 0.15);
+  /* Borders & Liquid Glass Chromatic Specular Rims */
+  --line: rgba(184, 220, 243, 0.18);
+  --line-strong: rgba(184, 220, 243, 0.34);
+  --rim-opacity: 0.70;
+  --rim-opacity-strong: 1;
+  --sheen-color: rgba(235, 248, 255, 0.22);
+  --cursor-sheen: rgba(135, 206, 242, 0.20);
 
   --lg-prism: conic-gradient(
     from var(--lg-angle),
-    rgba(135, 188, 222, 0.85) 0deg,
-    rgba(196, 228, 248, 0.78) 65deg,
-    rgba(78, 77, 92, 0.50) 135deg,
-    rgba(135, 188, 222, 0.72) 205deg,
-    rgba(36, 59, 74, 0.65) 265deg,
-    rgba(184, 220, 243, 0.88) 320deg,
-    rgba(135, 188, 222, 0.85) 360deg
+    rgba(135, 188, 222, 0.95) 0deg,
+    rgba(244, 251, 255, 0.96) 44deg,
+    rgba(104, 212, 248, 0.88) 92deg,
+    rgba(82, 134, 214, 0.72) 144deg,
+    rgba(164, 146, 232, 0.60) 198deg,
+    rgba(222, 174, 216, 0.36) 238deg,
+    rgba(128, 224, 198, 0.46) 284deg,
+    rgba(184, 220, 243, 0.96) 326deg,
+    rgba(135, 188, 222, 0.95) 360deg
   );
   --lg-prism-soft: linear-gradient(
     135deg,
-    rgba(135, 188, 222, 0.42),
-    rgba(255, 255, 255, 0.22) 45%,
-    rgba(78, 77, 92, 0.30) 72%,
-    rgba(135, 188, 222, 0.38)
+    rgba(244, 251, 255, 0.56),
+    rgba(135, 188, 222, 0.48) 26%,
+    rgba(164, 146, 232, 0.28) 54%,
+    rgba(128, 224, 198, 0.24) 76%,
+    rgba(184, 220, 243, 0.52)
   );
 
   --glass-inner:
-    inset 0 1px 0.5px rgba(235, 246, 253, 0.24),
-    inset 1px 0 0 rgba(135, 188, 222, 0.10),
-    inset 0 -1px 0 rgba(135, 188, 222, 0.06);
-  --shadow-1: 0 10px 30px -14px rgba(10, 18, 24, 0.68), 0 2px 6px rgba(10, 18, 24, 0.40);
-  --shadow-2: 0 20px 56px -18px rgba(10, 18, 24, 0.78), 0 4px 14px -4px rgba(10, 18, 24, 0.46);
-  --shadow-3: 0 32px 84px -14px rgba(10, 18, 24, 0.88), 0 8px 24px -6px rgba(10, 18, 24, 0.56);
+    inset 0 1.25px 0.75px rgba(244, 251, 255, 0.38),
+    inset 1px 0 0 rgba(184, 220, 243, 0.18),
+    inset 0 -1px 0 rgba(135, 188, 222, 0.12),
+    inset 0 0 22px -12px rgba(135, 188, 222, 0.18);
+  --shadow-1: 0 12px 34px -14px rgba(6, 13, 20, 0.72), 0 2px 8px rgba(6, 13, 20, 0.42), 0 0 20px -14px rgba(135, 188, 222, 0.28);
+  --shadow-2: 0 22px 60px -18px rgba(6, 13, 20, 0.82), 0 4px 16px -4px rgba(6, 13, 20, 0.50), 0 0 32px -16px rgba(135, 188, 222, 0.34);
+  --shadow-3: 0 34px 90px -14px rgba(6, 13, 20, 0.90), 0 8px 26px -6px rgba(6, 13, 20, 0.58), 0 0 46px -14px rgba(135, 188, 222, 0.38);
   --radius: var(--r-lg);
 }
 
@@ -155,11 +159,11 @@ body {
   pointer-events: none;
   display: block;
 }
-html.has-webgl-3d .lg-orb { opacity: 0.24; }
+html.has-webgl-3d .lg-orb { opacity: 0.30; }
 html.has-webgl-3d .sidebar,
-html.has-webgl-3d .workspace header { --glass-1: rgba(78, 77, 92, 0.34); }
+html.has-webgl-3d .workspace header { --glass-1: rgba(38, 46, 62, 0.28); }
 html.has-webgl-3d .card,
-html.has-webgl-3d .panel { --glass-2: rgba(78, 77, 92, 0.26); }
+html.has-webgl-3d .panel { --glass-2: rgba(42, 50, 66, 0.22); }
 
 .lg-ambient {
   position: fixed; inset: 0; z-index: var(--z-ambient);
@@ -202,17 +206,19 @@ html.has-webgl-3d .panel { --glass-2: rgba(78, 77, 92, 0.26); }
 .sidebar::before,
 .workspace header::before,
 .cq-dialog::before,
+.stat-grid .panel::before,
 a.card:hover::before,
 .card.lg-lit::before,
 .stat-grid .panel.lg-lit::before {
   background: var(--lg-prism);
-  animation: lgDrift 18s linear infinite;
+  animation: lgDrift 14s linear infinite;
 }
-.hero::before { opacity: var(--rim-opacity-strong); padding: 1.25px; }
-.sidebar::before, .workspace header::before { opacity: calc(var(--rim-opacity) + 0.14); animation-duration: 24s; }
-.cq-dialog::before { opacity: var(--rim-opacity-strong); padding: 1.25px; animation-duration: 18s; }
+.hero::before { opacity: var(--rim-opacity-strong); padding: 1.45px; }
+.sidebar::before, .workspace header::before { opacity: 0.86; padding: 1.25px; animation-duration: 18s; }
+.stat-grid .panel::before { opacity: 0.72; padding: 1.15px; animation-duration: 20s; }
+.cq-dialog::before { opacity: var(--rim-opacity-strong); padding: 1.4px; animation-duration: 14s; }
 a.card:hover::before, .card.lg-lit::before, .stat-grid .panel.lg-lit::before, .lesson-row:hover::before {
-  opacity: var(--rim-opacity-strong); padding: 1.2px;
+  opacity: var(--rim-opacity-strong); padding: 1.35px;
 }
 
 .hero::after, .card::after, .stat-grid .panel::after, .adventure-banner::after, .lesson-row::after {
@@ -415,7 +421,9 @@ main > .view-enter { animation: viewIn 220ms var(--ease); }
    ========================================================================== */
 .card, .panel {
   position: relative; isolation: isolate;
-  background: linear-gradient(155deg, rgba(184, 220, 243, 0.08) 0%, transparent 42%), var(--glass-2);
+  background:
+    linear-gradient(155deg, rgba(244, 251, 255, 0.12) 0%, rgba(135, 188, 222, 0.04) 28%, transparent 52%),
+    var(--glass-2);
   backdrop-filter: var(--blur-2); -webkit-backdrop-filter: var(--blur-2);
   border: 1px solid var(--line); border-radius: var(--r-lg); padding: 20px; min-width: 0;
   box-shadow: var(--glass-inner), var(--shadow-1);
