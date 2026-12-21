@@ -41,7 +41,7 @@ function enhanceEditor(field, language) {
       keymap.of(bindings),
       basicSetup,
       modes[mode]?.() || [],
-      document.body.classList.contains('light') ? [] : oneDark,
+      oneDark,
       EditorView.contentAttributes.of({
         'aria-label': label?.textContent || 'Project source',
         'aria-keyshortcuts': 'Control+Enter',
