@@ -429,7 +429,7 @@ main > .view-enter { animation: viewIn 220ms var(--ease); }
   box-shadow: var(--glass-inner), var(--shadow-1);
   transition: transform var(--t-med) var(--ease), background-color var(--t-fast) var(--ease), box-shadow var(--t-med) var(--ease);
 }
-.card { display: block; overflow: hidden; }
+.card { display: block; overflow: hidden; min-height: 204px; }
 a.card:hover {
   transform: translateY(-3px);
   background: linear-gradient(155deg, rgba(135, 188, 222, 0.14) 0%, transparent 48%), var(--glass-2-hover);
@@ -503,6 +503,7 @@ a.card:hover {
   backdrop-filter: var(--blur-2); -webkit-backdrop-filter: var(--blur-2);
   border-radius: var(--r-md); padding: 13px 16px;
   box-shadow: var(--glass-inner), var(--shadow-1);
+  content-visibility: auto; contain-intrinsic-size: 62px;
   transition: transform var(--t-fast) var(--ease), background-color var(--t-fast) var(--ease);
 }
 .lesson-row:hover { transform: translateX(3px); background: var(--glass-2-hover); }

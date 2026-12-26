@@ -86,6 +86,8 @@ def science_packages():
 def result(status,stderr=''): return dict(status=status,stdout='',stderr=stderr,ms=0,exit_code=None)
 def run(language,code,input_text='',cancel=None,*,files=None,entry=None):
     if sys.platform=="win32":
+        if os.environ.get('CQ_PUBLIC_MODE','0').strip() in ('1','true','yes'):
+            return result('Unavailable','Direct Windows execution is disabled in public mode. Use the isolated Linux namespace sandbox.')
         from . import runner_windows
         return runner_windows.run(language,code,input_text,cancel,files=files,entry=entry)
     if sys.platform!='linux' or not shutil.which('unshare') or not Path('/usr/bin/mount').exists(): return result('Unavailable','Use Linux or a WSL2 distribution with working user/mount/PID/network namespaces and libseccomp.')

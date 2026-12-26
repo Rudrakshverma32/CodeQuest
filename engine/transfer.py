@@ -81,6 +81,12 @@ def validate(table, row, lessons, cards, projects):
             check(projects[row['project']] <= 10)
 
 
+def _assert_table(table):
+    if table not in TABLES:
+        raise ValueError('Disallowed table name.')
+    return table
+
+
 class Transfer:
     def __init__(self, coding, lessons, cards):
         self.coding, self.lessons, self.cards = coding, lessons, cards
@@ -91,7 +97,7 @@ class Transfer:
     def export(self):
         with self.coding.store.connect() as db:
             db.execute('BEGIN')
-            tables = {t: [dict(r) for r in db.execute(f'SELECT * FROM {t} ORDER BY rowid')]
+            tables = {t: [dict(r) for r in db.execute(f'SELECT * FROM "{_assert_table(t)}" ORDER BY rowid')]
                       for t in TABLES}
         return dict(format='codequest-1', tables=tables)
 
@@ -131,7 +137,8 @@ class Transfer:
             db.execute('BEGIN IMMEDIATE')
             projects = {}
             for table in TABLES:
-                columns = [c[1] for c in db.execute(f'PRAGMA table_info({table})')]
+                t = _assert_table(table)
+                columns = [c[1] for c in db.execute(f'PRAGMA table_info("{t}")')]
                 rows = tables[table]
                 check(isinstance(rows, list))
                 if table == 'adventure_profile':
@@ -141,11 +148,12 @@ class Transfer:
                     validate(table, row, self.lessons, self.cards, projects)
             backup(store.path)
             for table in reversed(TABLES):
-                db.execute(f'DELETE FROM {table}')
+                db.execute(f'DELETE FROM "{_assert_table(table)}"')
             for table in TABLES:
-                columns = [c[1] for c in db.execute(f'PRAGMA table_info({table})')]
+                t = _assert_table(table)
+                columns = [c[1] for c in db.execute(f'PRAGMA table_info("{t}")')]
                 params = ','.join(':'+c for c in columns)
-                db.executemany(f'INSERT INTO {table} VALUES ({params})', tables[table])
+                db.executemany(f'INSERT INTO "{t}" VALUES ({params})', tables[table])
         return dict(web=web)
 
     def reset(self, payload):
@@ -159,7 +167,7 @@ class Transfer:
                 existing = {r[0] for r in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
                 for table in reversed(TABLES):
                     if table in existing:
-                        db.execute(f'DELETE FROM {table}')
+                        db.execute(f'DELETE FROM "{_assert_table(table)}"')
                 if 'adventure_profile' in existing:
                     db.execute('INSERT INTO adventure_profile(id) VALUES (1)')
         return dict(ok=True, reset=True)
