@@ -1,7 +1,7 @@
 'use strict';
 // Versioned network-first static cache.
 // Never intercepts or caches /api/*, non-GET, error, or no-store responses.
-const CACHE_VERSION = '2';
+const CACHE_VERSION = '6';
 const CACHE = 'cq-static-v' + CACHE_VERSION;
 const SHELL = [
   '/',
@@ -14,10 +14,6 @@ const SHELL = [
   '/runs.js',
   '/app.js',
   '/profile.js',
-  '/liquid.js',
-  '/course-transition.js',
-  '/scene3d.js',
-  '/vendor/three.module.min.js',
 ];
 
 self.addEventListener('install', event => {
