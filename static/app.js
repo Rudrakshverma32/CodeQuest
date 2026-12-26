@@ -6,20 +6,34 @@ const xp=()=>solved()*25+Object.values(codingProgress).filter(p=>p.solved).lengt
 function toast(msg){const el=document.querySelector('#toast');el.textContent=msg;el.style.display='block';clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.style.display='none',2400)}
 async function request(url,body,timeoutMs){
  const ms=timeoutMs||(url==='/api/bootstrap'?30000:15000);
- const ctrl=typeof AbortController==='function'?new AbortController():null;
- const timer=ctrl?setTimeout(()=>ctrl.abort(),ms):null;
- try{
-  const opts=body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{};
-  if(ctrl)opts.signal=ctrl.signal;
-  const r=await fetch(url,opts);
-  const ct=r.headers?.get?.('content-type')||'';
-  const data=ct.includes('json')?await r.json():await r.text();
-  if(!r.ok)throw Error((data&&typeof data==='object'&&data.error)||('Request failed (HTTP '+r.status+')'));
-  return data;
- }catch(e){
-  if(e?.name==='AbortError')throw Error('Request timed out. Make sure the local CodeQuest server is running.');
-  throw e;
- }finally{if(timer)clearTimeout(timer);}
+ const isGet=!body;
+ const maxAttempts=isGet?3:1;
+ for(let attempt=0;attempt<maxAttempts;attempt++){
+  const ctrl=typeof AbortController==='function'?new AbortController():null;
+  const timer=ctrl?setTimeout(()=>ctrl.abort(),ms):null;
+  try{
+   const opts=body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{};
+   if(ctrl)opts.signal=ctrl.signal;
+   const r=await fetch(url,opts);
+   const ct=r.headers?.get?.('content-type')||'';
+   const data=ct.includes('json')?await r.json():await r.text();
+   if(!r.ok){
+    if(isGet&&r.status>=502&&r.status<=504&&attempt+1<maxAttempts){
+     await new Promise(res=>setTimeout(res,300*Math.pow(3,attempt)));
+     continue;
+    }
+    throw Error((data&&typeof data==='object'&&data.error)||('Request failed (HTTP '+r.status+')'));
+   }
+   return data;
+  }catch(e){
+   if(e?.name==='AbortError')throw Error('Request timed out. Make sure the local CodeQuest server is running.');
+   if(isGet&&attempt+1<maxAttempts&&e?.name==='TypeError'){
+    await new Promise(res=>setTimeout(res,300*Math.pow(3,attempt)));
+    continue;
+   }
+   throw e;
+  }finally{if(timer)clearTimeout(timer);}
+ }
 }
 async function action(id,name,value){const result=await request('/api/action',{lesson:id,action:name,value});progress[id]=result.progress;if(result.solution)solutions[id]=result.solution;topstats();return result}
 function topstats(){document.querySelector('#top-xp').textContent=xp()+' XP';document.querySelector('#top-level').textContent='LVL '+(1+Math.floor(xp()/100))}
@@ -78,26 +92,41 @@ function debounce(fn,ms){let t;return (...args)=>{clearTimeout(t);t=setTimeout((
 const debouncedFilter=debounce(()=>filter(),150);
 const debouncedEliteFilter=debounce(()=>eliteFilter(),150);
 main.addEventListener('input',e=>{if(e.target.id==='search')debouncedFilter()});main.addEventListener('change',e=>{if(e.target.id==='filter')filter()});
-main.addEventListener('click',async e=>{let b=e.target.closest('button');if(!b)return;if(!b.dataset.act||busy)return;let id=location.hash.split('/')[1],name=b.dataset.act;let a=document.querySelector('#answer'),n=document.querySelector('#notes'),answer=a?.value,notes=n?.value;if(name==='solution'&&!(await cqConfirm({title:'Reveal solution?',message:'Reveal the full solution for this lesson? This will be recorded in your progress.',confirmLabel:'Reveal solution'})))return;busy=true;b.disabled=true;try{let result=await action(id,name,name==='submit'||name==='draft'?answer:name==='notes'?notes:undefined);if(location.hash==='#lesson/'+id){render();if(name!=='submit'&&name!=='draft')document.querySelector('#answer').value=answer;if(name!=='notes')document.querySelector('#notes').value=notes;if(name==='submit'){let f=document.querySelector('#feedback');f.textContent=result.correct?'Correct! Quest completed.':'Not quite. Check the exact output and try a hint.';f.className='feedback '+(result.correct?'good':'bad')}if(name==='notes'||name==='draft')toast('Saved locally');}}catch(err){toast(err.message);b.disabled=false}finally{busy=false}});
+main.addEventListener('click',async e=>{let b=e.target.closest('button');if(!b)return;if(!b.dataset.act||busy)return;let id=location.hash.split('/')[1],name=b.dataset.act;let a=document.querySelector('#answer'),n=document.querySelector('#notes'),answer=a?.value,notes=n?.value;if(name==='bookmark'){const prev=state(id).bookmark||0;progress[id]={...state(id),bookmark:prev?0:1};b.setAttribute('aria-pressed',String(!prev));b.textContent=!prev?'★ Bookmarked':'☆ Bookmark';try{const res=await action(id,name);b.setAttribute('aria-pressed',String(!!res.progress.bookmark));b.textContent=res.progress.bookmark?'★ Bookmarked':'☆ Bookmark';toast(res.progress.bookmark?'Bookmarked':'Bookmark removed');}catch(err){progress[id]={...state(id),bookmark:prev};b.setAttribute('aria-pressed',String(!!prev));b.textContent=prev?'★ Bookmarked':'☆ Bookmark';toast('Bookmark failed: '+err.message);}return;}if(name==='solution'&&!(await cqConfirm({title:'Reveal solution?',message:'Reveal the full solution for this lesson? This will be recorded in your progress.',confirmLabel:'Reveal solution'})))return;busy=true;b.disabled=true;try{let result=await action(id,name,name==='submit'||name==='draft'?answer:name==='notes'?notes:undefined);if(location.hash==='#lesson/'+id){render();if(name!=='submit'&&name!=='draft')document.querySelector('#answer').value=answer;if(name!=='notes')document.querySelector('#notes').value=notes;if(name==='submit'){let f=document.querySelector('#feedback');f.textContent=result.correct?'Correct! Quest completed.':'Not quite. Check the exact output and try a hint.';f.className='feedback '+(result.correct?'good':'bad')}if(name==='notes'||name==='draft')toast('Saved locally');}}catch(err){toast(err.message);b.disabled=false}finally{busy=false}});
 window.addEventListener('hashchange',()=>{render();main.focus();window.scrollTo(0,0)});
+let recoveryTimer=null;
+function stopRecovery(){if(recoveryTimer){clearInterval(recoveryTimer);recoveryTimer=null;}}
+function startRecovery(){
+ stopRecovery();
+ if(typeof setInterval!=='function'||typeof fetch!=='function')return;
+ recoveryTimer=setInterval(async()=>{
+  try{
+   const r=await fetch('/api/health',{cache:'no-store'});
+   if(r.ok){stopRecovery();bootApp();}
+  }catch{}
+ },4000);
+}
 function renderBootError(e){
  const detail=esc(e?.message||'Could not reach the local CodeQuest server.');
  main.innerHTML=`<section class="panel" role="alert" style="max-width:680px;margin:28px auto">
   <div class="eyebrow">CONNECTION ISSUE</div>
   <h1>Unable to load CodeQuest</h1>
   <p>${detail}</p>
-  <p class="small">Check that the local server is running with <code>npm run dev</code>, or try opening <code>http://127.0.0.1:3000</code>.</p>
+  <p class="small">Check that the local server is running with <code>npm run dev</code>, or try opening <code>http://127.0.0.1:3000</code>. This page retries automatically every 4 seconds.</p>
   <div class="actions">
    <button type="button" class="primary" id="btn-retry-load">Retry</button>
    <a class="button-link" href="/">Reload page</a>
   </div>
  </section>`;
  main.querySelector?.('#btn-retry-load')?.addEventListener('click',()=>{
+  stopRecovery();
   main.innerHTML='<div class="skeleton-wrap" aria-busy="true" aria-label="Retrying CodeQuest"><div class="skeleton skel-hero"></div><div class="stat-grid"><div class="skeleton skel-stat"></div><div class="skeleton skel-stat"></div><div class="skeleton skel-stat"></div></div></div>';
   bootApp();
  });
+ startRecovery();
 }
 async function bootApp(){
+ stopRecovery();
  try{
   document.documentElement?.classList?.remove('light');document.body?.classList?.remove('light');
   let d;

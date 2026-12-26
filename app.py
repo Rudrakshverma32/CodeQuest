@@ -1,6 +1,11 @@
 """CodeQuest local server. Standard-library server with opt-in isolated coding engine."""
-import argparse, gzip, hashlib, json, logging, os, socket, sqlite3, sys, threading, time, webbrowser
+import argparse, gzip, hashlib, json, logging, os, re, socket, sqlite3, sys, threading, time, uuid, webbrowser
 from collections import deque
+from datetime import datetime, timezone
+try:
+    import brotli as _brotli
+except ImportError:
+    _brotli = None
 from contextlib import contextmanager
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -138,7 +143,7 @@ _PUBLIC_EXERCISES = public_exercises()
 
 
 class GzipCache:
-    """Thread-safe bounded cache storing pre-compressed gzip bytes and ETags."""
+    """Thread-safe bounded cache storing pre-compressed gzip/brotli bytes and ETags."""
     def __init__(self, maxlen=64):
         self._store = {}
         self._lock = threading.Lock()
@@ -149,14 +154,57 @@ class GzipCache:
         with self._lock:
             hit = self._store.get(key)
             if hit and hit[0] == etag:
-                return hit  # (etag, raw_bytes, gz_bytes)
+                return hit  # (etag, raw_bytes, gz_bytes, br_bytes)
         gz_bytes = gzip.compress(raw_bytes, compresslevel=5) if len(raw_bytes) > 1024 else None
-        entry = (etag, raw_bytes, gz_bytes)
+        br_bytes = _brotli.compress(raw_bytes, quality=4) if (_brotli and len(raw_bytes) > 1024) else None
+        entry = (etag, raw_bytes, gz_bytes, br_bytes)
         with self._lock:
             if len(self._store) >= self._maxlen:
                 self._store.pop(next(iter(self._store)), None)
             self._store[key] = entry
         return entry
+
+
+class IdempotencyCache:
+    """Bounded TTL cache preventing duplicate state mutations on retried POST requests."""
+    def __init__(self, ttl=120.0, maxlen=1024):
+        self._ttl = ttl
+        self._maxlen = maxlen
+        self._items = {}
+        self._lock = threading.Lock()
+
+    def get(self, key):
+        now = time.monotonic()
+        with self._lock:
+            item = self._items.get(key)
+            if not item:
+                return None
+            exp, result = item
+            if exp < now:
+                del self._items[key]
+                return None
+            return result
+
+    def set(self, key, result):
+        now = time.monotonic()
+        with self._lock:
+            if len(self._items) >= self._maxlen:
+                expired = [k for k, (exp, _) in self._items.items() if exp < now]
+                for k in expired:
+                    del self._items[k]
+                if len(self._items) >= self._maxlen:
+                    self._items.pop(next(iter(self._items)), None)
+            self._items[key] = (now + self._ttl, result)
+
+
+_REDACT_KEYS = frozenset({'password', 'password_hash', 'cookie', 'set-cookie', 'authorization', 'csrf_token', 'x-csrf-token', 'token', 'secret'})
+_REQ_ID_RE = re.compile(r'^[A-Za-z0-9_-]{4,64}$')
+
+
+def redact_dict(data):
+    if not isinstance(data, dict):
+        return data
+    return {k: ('[REDACTED]' if str(k).lower() in _REDACT_KEYS else redact_dict(v)) for k, v in data.items()}
 
 class LocalServer(ThreadingHTTPServer):
     request_queue_size = 32
@@ -256,20 +304,31 @@ def make_server(port=8765, db_path=None):
     limiter=RateLimiter()
     latency=LatencyTracker()
     gz_cache=GzipCache()
+    idem_cache=IdempotencyCache()
     log_enabled=os.environ.get('CQ_LOG','0')=='1'
     class Handler(BaseHTTPRequestHandler):
         def log_message(self,*args): pass
+        def _req_id(self):
+            cached = getattr(self, '_current_req_id', None)
+            if cached:
+                return cached
+            raw = self.headers.get('X-Request-ID', '').strip()
+            rid = raw if _REQ_ID_RE.fullmatch(raw) else uuid.uuid4().hex[:16]
+            self._current_req_id = rid
+            return rid
         def _log_request(self, status, start_t, path):
             ms = round((time.perf_counter() - start_t) * 1000, 2)
             latency.record(ms)
             if log_enabled:
-                _http_log.info(json.dumps({
+                _http_log.info(json.dumps(redact_dict({
+                    'ts': datetime.now(timezone.utc).isoformat(),
+                    'request_id': self._req_id(),
                     'method': self.command,
                     'path': path,
                     'status': status,
                     'ms': ms,
                     'p95_ms': latency.p95(),
-                }))
+                })))
         def _session(self):
             cookies = parse_cookies(self.headers.get('Cookie', ''))
             raw = cookies.get(SESSION_COOKIE, '')
@@ -282,19 +341,32 @@ def make_server(port=8765, db_path=None):
             if not isinstance(data,bytes): data=json.dumps(data,ensure_ascii=False).encode()
             csp="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'self'; frame-src 'self'; manifest-src 'self'; worker-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
             etag=None
-            accept_gz='gzip' in self.headers.get('Accept-Encoding','') and not content_type.startswith('image/')
+            rid=self._req_id()
+            enc_hdr=self.headers.get('Accept-Encoding','')
+            accept_br=_brotli is not None and 'br' in enc_hdr and not content_type.startswith('image/')
+            accept_gz='gzip' in enc_hdr and not content_type.startswith('image/')
+            content_enc=None
             if cacheable and status==200:
-                etag, data, gz_cached = gz_cache.get_or_build(cache_key or content_type + ':' + str(len(data)) + ':' + str(hash(data[:64])), data)
+                etag, data, gz_cached, br_cached = gz_cache.get_or_build(cache_key or content_type + ':' + str(len(data)) + ':' + str(hash(data[:64])), data)
                 if self.headers.get('If-None-Match')==etag:
-                    self.send_response(304); self.send_header('ETag',etag); self.send_header('Cache-Control','public, max-age=300'); self.send_header('Vary','Accept-Encoding'); self.send_header('X-Content-Type-Options','nosniff'); self.send_header('Referrer-Policy','no-referrer'); self.end_headers(); return
-                use_gzip=accept_gz and gz_cached is not None
-                body=gz_cached if use_gzip else data
+                    self.send_response(304); self.send_header('ETag',etag); self.send_header('X-Request-ID',rid); self.send_header('Cache-Control','public, max-age=300'); self.send_header('Vary','Accept-Encoding'); self.send_header('X-Content-Type-Options','nosniff'); self.send_header('Referrer-Policy','no-referrer'); self.end_headers(); return
+                if accept_br and br_cached is not None:
+                    body=br_cached; content_enc='br'
+                elif accept_gz and gz_cached is not None:
+                    body=gz_cached; content_enc='gzip'
+                else:
+                    body=data
             else:
-                use_gzip=len(data)>1024 and accept_gz
-                body=gzip.compress(data,compresslevel=5) if use_gzip else data
+                if accept_br and len(data)>1024:
+                    body=_brotli.compress(data,quality=4); content_enc='br'
+                elif accept_gz and len(data)>1024:
+                    body=gzip.compress(data,compresslevel=5); content_enc='gzip'
+                else:
+                    body=data
             self.send_response(status); self.send_header('Content-Type',content_type); self.send_header('Content-Length',str(len(body)))
-            if use_gzip: self.send_header('Content-Encoding','gzip'); self.send_header('Vary','Accept-Encoding')
+            if content_enc: self.send_header('Content-Encoding',content_enc); self.send_header('Vary','Accept-Encoding')
             self.send_header('Cache-Control','public, max-age=300' if cacheable and status==200 else 'no-store')
+            self.send_header('X-Request-ID',rid)
             if etag: self.send_header('ETag',etag)
             if cfg.cookie_secure:
                 self.send_header('Strict-Transport-Security','max-age=31536000; includeSubDomains')
@@ -432,6 +504,12 @@ def make_server(port=8765, db_path=None):
                 if path=='/api/auth/logout':
                     auth.logout(raw_token)
                     return self.send_data({'ok':True},200,extra_headers=[('Set-Cookie',clear_session_cookie(secure=cfg.cookie_secure))])
+                idem_key = self.headers.get('Idempotency-Key', '').strip()
+                idem_full = (uid, path, idem_key) if idem_key and path in ('/api/action','/api/revision','/api/adventure/action') and _REQ_ID_RE.fullmatch(idem_key) else None
+                if idem_full:
+                    cached = idem_cache.get(idem_full)
+                    if cached is not None:
+                        return self.send_data(cached, extra_headers=[('X-Idempotency-Replayed','1')])
                 if path=='/api/action': result=store.action(payload['lesson'],payload['action'],payload.get('value'),user_id=uid)
                 elif path=='/api/revision': result=reviews.change(payload)
                 elif path=='/api/code/action': result=coding.change(payload['lesson'],payload['action'],payload.get('code'))
@@ -450,6 +528,8 @@ def make_server(port=8765, db_path=None):
                 elif path=='/api/adventure/action': result=adventure.change(payload)
                 elif path=='/api/mentor/ask': result=mentor.answer(payload)
                 else: result=coding.poll(payload['job'],path=='/api/code/stop')
+                if idem_full:
+                    idem_cache.set(idem_full, result)
                 self.send_data(result)
             except (ValueError,KeyError,TypeError,sqlite3.IntegrityError,RecursionError) as e: self.send_data({'error':str(e)},400)
     srv = LocalServer((cfg.bind_host, port), Handler)

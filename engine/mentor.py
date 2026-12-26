@@ -5,6 +5,7 @@ import ast
 import json
 import re
 import threading
+import time
 import urllib.request
 from pathlib import Path
 
@@ -15,17 +16,50 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs):
         raise ValueError('Local model redirected the request; refused.')
 
+class CircuitBreaker:
+    """Trips open after consecutive failures so unavailable Ollama fails fast."""
+    def __init__(self, threshold=3, cooldown=30.0):
+        self.threshold = threshold
+        self.cooldown = cooldown
+        self.failures = 0
+        self.open_until = 0.0
+        self._lock = threading.Lock()
+
+    def allow(self):
+        with self._lock:
+            return time.monotonic() >= self.open_until
+
+    def record_success(self):
+        with self._lock:
+            self.failures = 0
+            self.open_until = 0.0
+
+    def record_failure(self):
+        with self._lock:
+            self.failures += 1
+            if self.failures >= self.threshold:
+                self.open_until = time.monotonic() + self.cooldown
+
+
 class LocalModel:
     def __init__(self):
         self.lock=threading.Lock()
+        self.breaker=CircuitBreaker()
         self.opener=urllib.request.build_opener(urllib.request.ProxyHandler({}),NoRedirect())
     def call(self,path,payload=None,timeout=3):
         if path not in ('/api/tags','/api/generate'): raise ValueError('Invalid model route')
+        if not self.breaker.allow(): raise OSError('Local model circuit breaker open; retry shortly.')
         req=urllib.request.Request('http://127.0.0.1:11434'+path,data=json.dumps(payload).encode() if payload is not None else None,headers={'Content-Type':'application/json'})
-        with self.opener.open(req,timeout=timeout) as response:
-            data=response.read(262145)
-            if len(data)>262144: raise ValueError('Model response too large')
-            return json.loads(data)
+        try:
+            with self.opener.open(req,timeout=timeout) as response:
+                data=response.read(262145)
+                if len(data)>262144: raise ValueError('Model response too large')
+                parsed=json.loads(data)
+            self.breaker.record_success()
+            return parsed
+        except (OSError, ValueError):
+            self.breaker.record_failure()
+            raise
     def models(self):
         rows=self.call('/api/tags').get('models',[])
         return sorted({m['name'] for m in rows if isinstance(m,dict) and isinstance(m.get('name'),str) and len(m['name'])<=150 and re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_./:-]*',m['name']) and 'cloud' not in m['name'].lower() and not m['name'].startswith('http')})[:50]
